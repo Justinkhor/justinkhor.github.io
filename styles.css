@@ -9,11 +9,12 @@
 :root {
   --bg: #0a0a0a;
   --surface: #141414;
-  --border: #222;
-  --text: #e5e5e5;
-  --text-muted: #888;
-  --accent: #7c3aed;
-  --accent-hover: #a78bfa;
+  --border: #262d38;
+  --text: #e8ecf3;
+  --text-muted: #a0a8b4;
+  --accent: #6ea8ff;
+  --accent-hover: #9ac0ff;
+  --nav-bg: rgba(10, 10, 10, 0.85);
 }
 
 html {
@@ -43,7 +44,7 @@ nav {
   position: fixed;
   top: 0;
   width: 100%;
-  background: rgba(10, 10, 10, 0.85);
+  background: var(--nav-bg);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border);
   z-index: 100;
@@ -154,28 +155,13 @@ section:first-of-type {
 .hero .subtitle {
   font-size: 1.1rem;
   color: var(--text-muted);
-  max-width: 640px;
   line-height: 1.7;
   margin-bottom: 1.5rem;
 }
 
 /* Experience */
 .role {
-  border-left: 2px solid var(--border);
-  padding-left: 1.5rem;
   margin-bottom: 1.75rem;
-  position: relative;
-}
-
-.role::before {
-  content: "";
-  position: absolute;
-  left: -5px;
-  top: 8px;
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--accent);
 }
 
 .role-header {
@@ -200,6 +186,15 @@ section:first-of-type {
   font-size: 0.85rem;
   color: var(--text-muted);
   white-space: nowrap;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.role-sub {
+  font-size: 0.9rem;
+  font-style: italic;
+  color: var(--text-muted);
+  margin-top: -0.25rem;
 }
 
 .role ul {
@@ -216,59 +211,40 @@ section:first-of-type {
 }
 
 .role ul li::before {
-  content: ">";
+  content: "•";
   position: absolute;
   left: 0;
-  color: var(--border);
+  color: var(--accent);
   font-weight: 600;
 }
 
 /* Skills */
-.skills-grid {
+.skills-list {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  gap: 0.7rem;
+}
+
+.skill-row {
+  display: grid;
+  grid-template-columns: 170px 1fr;
   gap: 1rem;
+  align-items: baseline;
 }
 
-.skill-card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  padding: 1.25rem 1.5rem;
-}
-
-.skill-card h3 {
-  font-size: 0.8rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
+.skill-label {
   color: var(--accent);
-  margin-bottom: 0.5rem;
+  font-weight: 600;
+  font-size: 0.9rem;
 }
 
-.skill-card p {
+.skill-val {
   color: var(--text-muted);
-  font-size: 0.9rem;
-  line-height: 1.6;
+  font-size: 0.95rem;
 }
 
 /* Education */
 .edu-item {
   margin-bottom: 1.25rem;
-  position: relative;
-  padding-left: 1.5rem;
-  border-left: 2px solid var(--border);
-}
-
-.edu-item::before {
-  content: "";
-  position: absolute;
-  left: -5px;
-  top: 8px;
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--accent);
 }
 
 .edu-header {
@@ -364,8 +340,9 @@ footer {
     padding: 2rem 1.25rem 1rem;
   }
 
-  .skills-grid {
+  .skill-row {
     grid-template-columns: 1fr;
+    gap: 0.2rem;
   }
 
   .hero {

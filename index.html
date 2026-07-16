@@ -37,10 +37,10 @@
       <h1>Justin Khor</h1>
       <p class="tagline">Building systems from zero to production</p>
       <p class="subtitle">
-        Senior Software Engineer with 4+ years of experience building and scaling
-        backend systems, cloud infrastructure, and ML pipelines. Led the full
-        technical stack at Adravision from founding stage through production scale,
-        including a complete GCP-to-AWS migration.
+        Full-stack engineer with production ownership from Django backend and React
+        frontend down to AWS infrastructure-as-code. Employee #2 at a health-tech
+        startup — built the backend from zero, led a company-wide GCP → AWS migration,
+        and now manages the software stack serving 100 dental clinics.
       </p>
     </section>
 
@@ -53,12 +53,12 @@
           <span class="role-title">Senior Software Engineer — <a href="https://adra.ai" target="_blank" class="role-company">Adravision</a></span>
           <span class="role-dates">Dec 2024 &ndash; Present</span>
         </div>
+        <p class="role-sub">AI dental diagnostics platform — reads X-rays with ML to automate dental workflows. 100 clinics · ~3,000 X-rays/day.</p>
         <ul>
-          <li>Lead a cross-functional engineering team, owning technical direction across frontend (React), backend (Django/PostgreSQL), and cloud infrastructure (AWS, Pulumi)</li>
-          <li>Architect and deliver full-stack features end-to-end, managing multiple frontend apps and backend microservices across the platform</li>
-          <li>Design cloud infrastructure using Pulumi IaC and maintain CI/CD pipelines with GitLab CI and AWS Amplify for multi-environment deployments</li>
-          <li>Deploy and serve ML models in production using Modal, enabling real-time inference at scale</li>
-          <li>Integrate with third-party CMS and external services (Twilio, Sentry) while enforcing code quality with Playwright E2E testing and pre-commit hooks</li>
+          <li>Sole engineer owning the full stack — React frontends, Django/PostgreSQL backend, and AWS infrastructure (Pulumi IaC) — for a platform serving 100 clinics at 99.9% uptime</li>
+          <li>Right-sized an over-fragmented architecture — consolidated 5 per-integration microservices into a single service, eliminating 4 redundant load balancers and idle always-on compute</li>
+          <li>Built GitLab CI/CD pipelines and enforced quality with Playwright E2E tests and pre-commit hooks</li>
+          <li>Integrated 4 external practice-management systems, normalizing disparate patient data into one internal model</li>
         </ul>
       </div>
 
@@ -67,12 +67,13 @@
           <span class="role-title">Founding Software Engineer — <a href="https://adra.ai" target="_blank" class="role-company">Adravision</a></span>
           <span class="role-dates">Dec 2021 &ndash; Dec 2024</span>
         </div>
+        <p class="role-sub">Employee #2, joined at seed stage; sole infrastructure engineer as the platform grew to 100 clinics.</p>
         <ul>
-          <li>Built the entire backend from zero &mdash; designed and shipped Django microservices and PostgreSQL data layer that powered the core product</li>
-          <li>Planned and executed a full infrastructure migration from GCP to AWS with zero extended downtime, re-architecting services for AWS-native patterns</li>
-          <li>Deployed machine learning models to production using BentoML, bridging the gap between research and reliable inference serving</li>
-          <li>Owned all deployments, CI/CD pipelines, cloud infrastructure (Pulumi IaC), and data pipelines as the sole infrastructure engineer</li>
-          <li>Established engineering practices and tooling foundations that the team continues to build on</li>
+          <li>Built the entire backend from zero &mdash; designed and shipped Django services and the PostgreSQL data layer</li>
+          <li>Led a full GCP → AWS migration with zero extended downtime — moved services to ECS Fargate and storage to S3, and migrated to RDS with zero data loss</li>
+          <li>Owned 100% of deployments, CI/CD, cloud infrastructure (Pulumi IaC), and data pipelines as the sole infrastructure engineer</li>
+          <li>Deployed ML models to production with BentoML, bridging research and reliable inference serving</li>
+          <li>Established the engineering foundations (IaC, deploy process, testing) the team still builds on</li>
         </ul>
       </div>
 
@@ -93,23 +94,10 @@
     <!-- Skills -->
     <section id="skills">
       <p class="section-title">Skills</p>
-      <div class="skills-grid">
-        <div class="skill-card">
-          <h3>Core</h3>
-          <p>Python, Django, PostgreSQL, React, TypeScript</p>
-        </div>
-        <div class="skill-card">
-          <h3>Cloud & Infrastructure</h3>
-          <p>AWS, GCP, Pulumi (IaC), Modal, Docker, GitLab CI/CD</p>
-        </div>
-        <div class="skill-card">
-          <h3>Data & ML</h3>
-          <p>PyTorch, TensorFlow, Spark, Kafka, MongoDB</p>
-        </div>
-        <div class="skill-card">
-          <h3>Practices</h3>
-          <p>Solutions Architecture, System Design, Microservices, CI/CD Pipelines, Cloud Migration, Technical Leadership</p>
-        </div>
+      <div class="skills-list">
+        <div class="skill-row"><span class="skill-label">Languages</span><span class="skill-val">Python, Django, PostgreSQL, React, TypeScript</span></div>
+        <div class="skill-row"><span class="skill-label">Cloud & DevOps</span><span class="skill-val">AWS (ECS Fargate, RDS, S3, IAM), Pulumi (IaC), Docker, Modal, GitLab CI/CD, GCP</span></div>
+        <div class="skill-row"><span class="skill-label">Practices</span><span class="skill-val">Solutions Architecture, System Design, Microservices, Cloud Migration, Third-party Integrations</span></div>
       </div>
     </section>
 
@@ -153,7 +141,7 @@
 
     <!-- Leadership & Activities -->
     <section id="leadership">
-      <p class="section-title">Leadership & Activities</p>
+      <p class="section-title">Leadership & Achievements</p>
 
       <div class="role">
         <div class="role-header">
