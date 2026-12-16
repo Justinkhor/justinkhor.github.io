@@ -37,12 +37,11 @@
       <h1>Justin Khor</h1>
       <p class="tagline">Building systems from zero to production</p>
       <p class="subtitle">
-        Lead engineer who single-handedly built and runs an AI dental-imaging platform
-        end-to-end — the computer-vision product, the revenue-intelligence analytics,
-        multiple partner integrations, and the AWS infrastructure-as-code beneath it.
-        Employee #2 at a health-tech startup: built the backend from zero, led a
-        company-wide GCP → AWS migration, and run the full stack behind 100 clinics at
-        99.9% uptime.
+        Lead engineer who designed, built and owns an AI dental-imaging platform
+        end-to-end — the computer-vision product, multiple partner integrations, and the
+        AWS infrastructure-as-code beneath it. Employee #2 at a health-tech startup: built
+        the backend and infrastructure from zero, led a company-wide GCP → AWS migration,
+        and run the full stack behind 100 clinics at 99.9% uptime.
       </p>
     </section>
 
@@ -58,13 +57,13 @@
         <p class="role-sub">AI dental diagnostics platform — reads X-rays with ML to automate dental workflows. 100 clinics · ~3,000 X-rays/day.</p>
         <ul>
           <li><strong>Sole engineer</strong> owning and operating the full stack — React frontends, Django/PostgreSQL backend and AWS (Pulumi IaC) — keeping a platform of 100 clinics and 500 users daily, processing ~3,000 X-rays a day</li>
-          <li><strong>Built the clinical-intelligence and treatment-planning layer</strong> — auto-generated costed treatment plans from AI findings, plus analytics surfacing untreated pathology, revenue leakage and provider performance — turning diagnoses into booked treatment</li>
-          <li><strong>Built internal tooling for the product and ML teams</strong> — a cross-tenant admin console and model-review / annotation tools to manage customers, inspect diagnoses and validate model outputs across every clinic</li>
-          <li><strong>Automated the build, test and deploy pipeline and instrumented the platform</strong> — GitLab CI/CD, Playwright E2E and pre-commit gates, plus Sentry, CloudWatch and PostHog for errors, infra metrics and product analytics — shipping features every quarter with zero extended downtime</li>
           <li><strong>AI-augmented engineering</strong> — use Claude and LLM coding tools day-to-day to ship faster and harden security (AI-assisted code and security review), keeping a one-person team at a larger team&rsquo;s output</li>
-          <li><strong>Right-sized an over-fragmented architecture</strong> — consolidated 5 per-integration microservices into one and eliminated 4 redundant load balancers and always-on idle compute, cutting monthly AWS spend while simplifying every deploy</li>
+          <li><strong>Automated the build, test and deploy pipeline and instrumented the platform</strong> — GitLab CI/CD, Playwright E2E and pre-commit gates, plus Sentry, CloudWatch and PostHog for errors, infra metrics and product analytics — shipping features every quarter with zero extended downtime</li>
+          <li><strong>Secured a platform handling patient health data</strong>: encryption at rest and in transit, scoped IAM roles, secrets management and 2FA</li>
           <li><strong>Engineered the integration layer end-to-end</strong> — connected to multiple management systems behind one internal model, embedded the product inside partner systems and shipped a desktop uploader that auto-syncs X-rays off clinic machines — so clinics adopt without leaving their existing software</li>
           <li><strong>Forward-deployed on clinic and partner rollouts</strong> — tailored each onboarding to the client&rsquo;s existing systems and data: bespoke per-clinic configuration (tooth-numbering schemes, pixel calibration, report formats), hands-on production data migration, and export contracts to partner systems</li>
+          <li><strong>Right-sized an over-fragmented architecture</strong> — consolidated 5 per-integration microservices into one and eliminated 4 redundant load balancers and always-on idle compute, cutting monthly AWS spend while simplifying every deploy</li>
+          <li><strong>Built internal tooling for the product and ML teams</strong> — a cross-tenant admin console and model-review / annotation tools to manage customers, inspect diagnoses and validate model outputs across every clinic</li>
         </ul>
       </div>
 
@@ -77,20 +76,19 @@
         <ul>
           <li><strong>Architected and built the entire backend from zero</strong> — delivered the Django services and PostgreSQL data layer the product runs on, taking the company from no platform to serving its first clinics</li>
           <li><strong>Designed the multi-tenant clinical data model</strong> — the schema for patients, radiographs, diagnoses and treatment plans, with the tenant isolation the whole platform still runs on</li>
-          <li><strong>Designed and orchestrated a full GCP → AWS migration</strong> single-handedly — re-architected and re-platformed onto ECS Fargate, S3 and RDS with zero extended downtime and zero data loss, onto infrastructure that scaled cleanly from a handful of clinics to 100</li>
           <li><strong>Owned deployments and infrastructure end-to-end</strong> — 100% of CI/CD and cloud infrastructure; shipped ML to production via Modal and BentoML</li>
           <li><strong>Established the engineering foundations</strong> — IaC, deploy process and testing — that kept the platform shippable as it grew and that the team still builds on today</li>
+          <li><strong>Designed and orchestrated a full GCP → AWS migration</strong> single-handedly — re-architected and re-platformed onto ECS Fargate, S3 and RDS with zero extended downtime and zero data loss, onto infrastructure that scaled cleanly from a handful of clinics to 100</li>
         </ul>
       </div>
 
       <div class="role">
         <div class="role-header">
           <span class="role-title">Backend Engineer Intern — <a href="https://500.co" target="_blank" class="role-company">500 Startups</a></span>
-          <span class="role-dates">Jun 2021 &ndash; Sep 2021</span>
+          <span class="role-dates">Jun &ndash; Sep 2021</span>
         </div>
         <ul>
-          <li><strong>Built internal data tooling</strong> — no-SQL query tools that let the Data Team pull investment data without writing SQL, plus serverless GCP pipelines that automated manual data work</li>
-          <li>Developed web-scraping pipelines to source angel-investor contacts and portfolio-company details at scale</li>
+          <li><strong>Developed internal data tooling</strong> — no-SQL query tools that let the Data team pull investment data without writing SQL, plus serverless GCP pipelines that automated manual data work</li>
           <li><strong>Proposed an ML approach</strong> for predicting investment outcomes — initiative beyond the intern scope</li>
         </ul>
       </div>
@@ -101,12 +99,12 @@
     <section id="skills">
       <p class="section-title">Skills</p>
       <div class="skills-list">
-        <div class="skill-row"><span class="skill-label">Backend</span><span class="skill-val">Python Django, Ruby on Rails, PostgreSQL, REST API design, multi-tenancy, auth (OAuth2 / JWT / 2FA), serverless (AWS Lambda), webhooks, S3 data pipelines</span></div>
-        <div class="skill-row"><span class="skill-label">Frontend</span><span class="skill-val">React, TypeScript, JavaScript, data visualization</span></div>
-        <div class="skill-row"><span class="skill-label">Cloud</span><span class="skill-val">AWS (ECS Fargate, RDS, S3, Lambda, IAM, Secrets Manager, Auto Scaling, ALB, CloudWatch, ACM), GCP</span></div>
-        <div class="skill-row"><span class="skill-label">DevOps &amp; IaC</span><span class="skill-val">Pulumi, Terraform, Docker, GitLab CI/CD, GitHub Actions, Playwright E2E, pre-commit</span></div>
-        <div class="skill-row"><span class="skill-label">Data &amp; ML</span><span class="skill-val">Modal, BentoML, model-serving pipelines, computer vision (OpenCV), medical imaging (DICOM / pydicom), ETL / data pipelines</span></div>
-        <div class="skill-row"><span class="skill-label">Practices</span><span class="skill-val">System design, microservices, cloud migration, forward-deployed delivery, third-party &amp; partner integrations, API design, security, observability (Sentry, CloudWatch, PostHog), code review, AI-assisted development (Claude)</span></div>
+        <div class="skill-row"><span class="skill-label">Backend</span><span class="skill-val">Python Django, Ruby on Rails, PostgreSQL, REST APIs</span></div>
+        <div class="skill-row"><span class="skill-label">Frontend</span><span class="skill-val">React, TypeScript, JavaScript</span></div>
+        <div class="skill-row"><span class="skill-label">Cloud</span><span class="skill-val">AWS (ECS Fargate, RDS, S3, Lambda, IAM, Auto Scaling, ALB, CloudWatch), GCP</span></div>
+        <div class="skill-row"><span class="skill-label">DevOps &amp; IaC</span><span class="skill-val">Pulumi, Terraform, Docker, GitLab CI/CD, GitHub Actions, Playwright E2E, Pre-commit</span></div>
+        <div class="skill-row"><span class="skill-label">Data &amp; ML</span><span class="skill-val">Modal, BentoML, ML model serving, Image processing (OpenCV), Data pipelines</span></div>
+        <div class="skill-row"><span class="skill-label">Practices</span><span class="skill-val">System design, Microservices, Cloud migration, Third-party &amp; partner integrations, API design, Security, Observability (Sentry, CloudWatch, PostHog), Code review, AI-assisted development (Claude)</span></div>
       </div>
     </section>
 
@@ -116,11 +114,11 @@
 
       <div class="edu-item">
         <div class="edu-header">
-          <h3>Bachelor of Computer Science in Data Science</h3>
+          <h3>Bachelor of Computer Science (Data Science)</h3>
           <span class="role-dates">2019 &ndash; 2021</span>
         </div>
         <p class="school">Monash University Malaysia</p>
-        <p class="detail">WAM: 82 / CGPA: 3.9</p>
+        <p class="detail">WAM 82 · CGPA 3.9</p>
       </div>
 
       <div class="edu-item">
@@ -133,10 +131,11 @@
 
       <div class="edu-item">
         <div class="edu-header">
-          <h3>Certified Full Stack Web Developer</h3>
+          <h3>Full-Stack Web Development (Certified)</h3>
           <span class="role-dates">2017</span>
         </div>
         <p class="school">Next Academy Kuala Lumpur</p>
+        <p class="detail">Intensive full-stack bootcamp — first hands-on shipping of web apps end to end.</p>
       </div>
 
       <div class="edu-item">
@@ -144,61 +143,44 @@
           <h3>Malaysian Certificate of Education (SPM)</h3>
           <span class="role-dates">2012 &ndash; 2016</span>
         </div>
-        <p class="school">Methodist Boys' Secondary School Kuala Lumpur</p>
+        <p class="school">Methodist Boys' School Kuala Lumpur</p>
       </div>
     </section>
 
     <!-- Leadership & Activities -->
     <section id="leadership">
-      <p class="section-title">Leadership & Achievements</p>
+      <p class="section-title">Leadership &amp; Achievements</p>
 
       <div class="role">
         <div class="role-header">
-          <span class="role-title">Developer Student Club — Monash University Malaysia</span>
+          <span class="role-title">Tech Lead — Google Developer Student Club, Monash</span>
           <span class="role-dates">2019 &ndash; 2021</span>
         </div>
-        <ul>
-          <li>Tech Lead (Core Team) for Web Development</li>
-          <li>Pioneer club member under Google Developers</li>
-          <li>Quest Facilitator for DSCMUM Google Cloud Study Jam 2019</li>
-        </ul>
+        <p class="ach">Led the web-development track as a pioneer member; ran Google Cloud Study Jams as a Quest Facilitator.</p>
       </div>
 
       <div class="role">
         <div class="role-header">
-          <span class="role-title">MBSSKL Scrabble Club</span>
+          <span class="role-title">President — MBSSKL Scrabble Club</span>
           <span class="role-dates">2014 &ndash; 2016</span>
         </div>
-        <ul>
-          <li>Pioneer club member &mdash; founded the club and rose to President (2016), Vice President (2015)</li>
-          <li>Represented Malaysia in the 10th WESPA-UWA World Youth Scrabble Championship in Perth, Australia</li>
-          <li>Participated in ASTAR Scrabble Challenge International for three consecutive years (best: 11th place)</li>
-          <li>Participated in various national Scrabble competitions (best: 2nd Runner Up)</li>
-          <li>Organized the 1st MBSSKL Scrabble Open in 2016</li>
-        </ul>
+        <p class="ach">Founded the club (President 2016, VP 2015); represented <strong>Malaysia at the WESPA World Youth Scrabble Championship</strong> (Perth) and organized the 1st MBSSKL Scrabble Open.</p>
       </div>
 
       <div class="role">
         <div class="role-header">
-          <span class="role-title">MBSSKL Leaderonomics Club</span>
+          <span class="role-title">Microsoft Coding Program — MBSSKL Leaderonomics Club</span>
           <span class="role-dates">2012 &ndash; 2014</span>
         </div>
-        <ul>
-          <li>Represented the club in a Microsoft coding program to build a website</li>
-          <li>The project was presented to U.S. President Barack Obama during the opening of the Malaysian Global Innovation and Creativity Centre (MaGIC) in 2014</li>
-        </ul>
+        <p class="ach">Built a website that was presented to <strong>U.S. President Barack Obama</strong> at the opening of the Malaysian Global Innovation &amp; Creativity Centre (MaGIC), 2014.</p>
       </div>
 
       <div class="role">
         <div class="role-header">
-          <span class="role-title">1st Kuala Lumpur Boys' Brigade Company</span>
+          <span class="role-title">Concert Band — 1st Kuala Lumpur Boys' Brigade Company</span>
           <span class="role-dates">2012 &ndash; 2016</span>
         </div>
-        <ul>
-          <li>Achieved the rank of Lance Corporal</li>
-          <li>National Concert Band Champion at the 21st Boys' Brigade Pesta and Convention (2014)</li>
-          <li>Boys' Brigade Concert Band Festival 2013 Gold Medalist</li>
-        </ul>
+        <p class="ach">National Concert Band Champion (21st BB Pesta, 2014) and Gold Medalist (BB Concert Band Festival, 2013).</p>
       </div>
     </section>
 
