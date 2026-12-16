@@ -37,10 +37,12 @@
       <h1>Justin Khor</h1>
       <p class="tagline">Building systems from zero to production</p>
       <p class="subtitle">
-        Full-stack engineer with production ownership from Django backend and React
-        frontend down to AWS infrastructure-as-code. Employee #2 at a health-tech
-        startup — built the backend from zero, led a company-wide GCP → AWS migration,
-        and now manages the software stack serving 100 dental clinics.
+        Lead engineer who single-handedly built and runs an AI dental-imaging platform
+        end-to-end — the computer-vision product, the revenue-intelligence analytics,
+        multiple partner integrations, and the AWS infrastructure-as-code beneath it.
+        Employee #2 at a health-tech startup: built the backend from zero, led a
+        company-wide GCP → AWS migration, and run the full stack behind 100 clinics at
+        99.9% uptime.
       </p>
     </section>
 
@@ -50,15 +52,19 @@
 
       <div class="role">
         <div class="role-header">
-          <span class="role-title">Senior Software Engineer — <a href="https://adra.ai" target="_blank" class="role-company">Adravision</a></span>
+          <span class="role-title">Lead Software Engineer — <a href="https://adra.ai" target="_blank" class="role-company">Adravision</a></span>
           <span class="role-dates">Dec 2024 &ndash; Present</span>
         </div>
         <p class="role-sub">AI dental diagnostics platform — reads X-rays with ML to automate dental workflows. 100 clinics · ~3,000 X-rays/day.</p>
         <ul>
-          <li>Sole engineer owning the full stack — React frontends, Django/PostgreSQL backend, and AWS infrastructure (Pulumi IaC) — for a platform serving 100 clinics at 99.9% uptime</li>
-          <li>Right-sized an over-fragmented architecture — consolidated 5 per-integration microservices into a single service, eliminating 4 redundant load balancers and idle always-on compute</li>
-          <li>Built GitLab CI/CD pipelines and enforced quality with Playwright E2E tests and pre-commit hooks</li>
-          <li>Integrated 4 external practice-management systems, normalizing disparate patient data into one internal model</li>
+          <li><strong>Sole engineer</strong> owning and operating the full stack — React frontends, Django/PostgreSQL backend and AWS (Pulumi IaC) — keeping a platform of 100 clinics and 500 users daily, processing ~3,000 X-rays a day</li>
+          <li><strong>Built the clinical-intelligence and treatment-planning layer</strong> — auto-generated costed treatment plans from AI findings, plus analytics surfacing untreated pathology, revenue leakage and provider performance — turning diagnoses into booked treatment</li>
+          <li><strong>Built internal tooling for the product and ML teams</strong> — a cross-tenant admin console and model-review / annotation tools to manage customers, inspect diagnoses and validate model outputs across every clinic</li>
+          <li><strong>Automated the build, test and deploy pipeline and instrumented the platform</strong> — GitLab CI/CD, Playwright E2E and pre-commit gates, plus Sentry, CloudWatch and PostHog for errors, infra metrics and product analytics — shipping features every quarter with zero extended downtime</li>
+          <li><strong>AI-augmented engineering</strong> — use Claude and LLM coding tools day-to-day to ship faster and harden security (AI-assisted code and security review), keeping a one-person team at a larger team&rsquo;s output</li>
+          <li><strong>Right-sized an over-fragmented architecture</strong> — consolidated 5 per-integration microservices into one and eliminated 4 redundant load balancers and always-on idle compute, cutting monthly AWS spend while simplifying every deploy</li>
+          <li><strong>Engineered the integration layer end-to-end</strong> — connected to multiple management systems behind one internal model, embedded the product inside partner systems and shipped a desktop uploader that auto-syncs X-rays off clinic machines — so clinics adopt without leaving their existing software</li>
+          <li><strong>Forward-deployed on clinic and partner rollouts</strong> — tailored each onboarding to the client&rsquo;s existing systems and data: bespoke per-clinic configuration (tooth-numbering schemes, pixel calibration, report formats), hands-on production data migration, and export contracts to partner systems</li>
         </ul>
       </div>
 
@@ -69,11 +75,11 @@
         </div>
         <p class="role-sub">Employee #2, joined at seed stage; sole infrastructure engineer as the platform grew to 100 clinics.</p>
         <ul>
-          <li>Built the entire backend from zero &mdash; designed and shipped Django services and the PostgreSQL data layer</li>
-          <li>Led a full GCP → AWS migration with zero extended downtime — moved services to ECS Fargate and storage to S3, and migrated to RDS with zero data loss</li>
-          <li>Owned 100% of deployments, CI/CD, cloud infrastructure (Pulumi IaC), and data pipelines as the sole infrastructure engineer</li>
-          <li>Deployed ML models to production with BentoML, bridging research and reliable inference serving</li>
-          <li>Established the engineering foundations (IaC, deploy process, testing) the team still builds on</li>
+          <li><strong>Architected and built the entire backend from zero</strong> — delivered the Django services and PostgreSQL data layer the product runs on, taking the company from no platform to serving its first clinics</li>
+          <li><strong>Designed the multi-tenant clinical data model</strong> — the schema for patients, radiographs, diagnoses and treatment plans, with the tenant isolation the whole platform still runs on</li>
+          <li><strong>Designed and orchestrated a full GCP → AWS migration</strong> single-handedly — re-architected and re-platformed onto ECS Fargate, S3 and RDS with zero extended downtime and zero data loss, onto infrastructure that scaled cleanly from a handful of clinics to 100</li>
+          <li><strong>Owned deployments and infrastructure end-to-end</strong> — 100% of CI/CD and cloud infrastructure; shipped ML to production via Modal and BentoML</li>
+          <li><strong>Established the engineering foundations</strong> — IaC, deploy process and testing — that kept the platform shippable as it grew and that the team still builds on today</li>
         </ul>
       </div>
 
@@ -83,9 +89,9 @@
           <span class="role-dates">Jun 2021 &ndash; Sep 2021</span>
         </div>
         <ul>
-          <li>Built internal tools for the Data Team to query investment data without SQL, and deployed serverless applications on GCP to automate data pipelines</li>
-          <li>Developed web scraping pipelines to source angel investor contacts and portfolio company details at scale</li>
-          <li>Proposed a machine learning approach for predicting investment outcomes, demonstrating initiative beyond the intern scope</li>
+          <li><strong>Built internal data tooling</strong> — no-SQL query tools that let the Data Team pull investment data without writing SQL, plus serverless GCP pipelines that automated manual data work</li>
+          <li>Developed web-scraping pipelines to source angel-investor contacts and portfolio-company details at scale</li>
+          <li><strong>Proposed an ML approach</strong> for predicting investment outcomes — initiative beyond the intern scope</li>
         </ul>
       </div>
 
@@ -95,9 +101,12 @@
     <section id="skills">
       <p class="section-title">Skills</p>
       <div class="skills-list">
-        <div class="skill-row"><span class="skill-label">Languages</span><span class="skill-val">Python, Django, PostgreSQL, React, TypeScript</span></div>
-        <div class="skill-row"><span class="skill-label">Cloud & DevOps</span><span class="skill-val">AWS (ECS Fargate, RDS, S3, IAM), Pulumi (IaC), Docker, Modal, GitLab CI/CD, GCP</span></div>
-        <div class="skill-row"><span class="skill-label">Practices</span><span class="skill-val">Solutions Architecture, System Design, Microservices, Cloud Migration, Third-party Integrations</span></div>
+        <div class="skill-row"><span class="skill-label">Backend</span><span class="skill-val">Python Django, Ruby on Rails, PostgreSQL, REST API design, multi-tenancy, auth (OAuth2 / JWT / 2FA), serverless (AWS Lambda), webhooks, S3 data pipelines</span></div>
+        <div class="skill-row"><span class="skill-label">Frontend</span><span class="skill-val">React, TypeScript, JavaScript, data visualization</span></div>
+        <div class="skill-row"><span class="skill-label">Cloud</span><span class="skill-val">AWS (ECS Fargate, RDS, S3, Lambda, IAM, Secrets Manager, Auto Scaling, ALB, CloudWatch, ACM), GCP</span></div>
+        <div class="skill-row"><span class="skill-label">DevOps &amp; IaC</span><span class="skill-val">Pulumi, Terraform, Docker, GitLab CI/CD, GitHub Actions, Playwright E2E, pre-commit</span></div>
+        <div class="skill-row"><span class="skill-label">Data &amp; ML</span><span class="skill-val">Modal, BentoML, model-serving pipelines, computer vision (OpenCV), medical imaging (DICOM / pydicom), ETL / data pipelines</span></div>
+        <div class="skill-row"><span class="skill-label">Practices</span><span class="skill-val">System design, microservices, cloud migration, forward-deployed delivery, third-party &amp; partner integrations, API design, security, observability (Sentry, CloudWatch, PostHog), code review, AI-assisted development (Claude)</span></div>
       </div>
     </section>
 
@@ -132,7 +141,7 @@
 
       <div class="edu-item">
         <div class="edu-header">
-          <h3>Sijil Pelajaran Malaysia (SPM)</h3>
+          <h3>Malaysian Certificate of Education (SPM)</h3>
           <span class="role-dates">2012 &ndash; 2016</span>
         </div>
         <p class="school">Methodist Boys' Secondary School Kuala Lumpur</p>
@@ -189,7 +198,6 @@
           <li>Achieved the rank of Lance Corporal</li>
           <li>National Concert Band Champion at the 21st Boys' Brigade Pesta and Convention (2014)</li>
           <li>Boys' Brigade Concert Band Festival 2013 Gold Medalist</li>
-          <li>Performed at various events including a Band Concert in Bangkok, Thailand</li>
         </ul>
       </div>
     </section>
