@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Justin Khor</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <nav>
+      <div class="nav-inner">
+        <a class="logo" href="index.html" aria-label="Back to portfolio">JK</a>
+        <ul>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#leadership">Leadership</a></li>
+        </ul>
+        <div class="nav-socials">
+          <a href="mailto:khorchengee@gmail.com" title="Email">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 4l-10 8L2 4"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/justinkhor/" target="_blank" title="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="https://github.com/Justinkhor" target="_blank" title="GitHub">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+          <a href="https://gitlab.com/justinkhor" target="_blank" rel="noopener" title="GitLab">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="m23.6 9.59-.03-.09L20.3.98a.85.85 0 0 0-.34-.4.87.87 0 0 0-1 .05.87.87 0 0 0-.29.44l-2.2 6.75H7.54L5.33 1.07a.86.86 0 0 0-.29-.44.87.87 0 0 0-1-.05.86.86 0 0 0-.34.4L.43 9.5l-.03.09a6.07 6.07 0 0 0 2.01 7.01l.01.01.03.02 4.98 3.73 2.46 1.86 1.5 1.13a1.01 1.01 0 0 0 1.22 0l1.5-1.13 2.46-1.86 5.01-3.75.01-.01a6.07 6.07 0 0 0 2.01-7z"/></svg>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+      <h1>Justin Khor</h1>
+      <p class="tagline">Building systems from zero to production</p>
+      <p class="subtitle">
+        Lead engineer who designed, built and owns an AI dental-imaging platform
+        end-to-end — the computer-vision product, multiple partner integrations, and the
+        AWS infrastructure-as-code beneath it. Employee #2 at a health-tech startup: built
+        the backend and infrastructure from zero, led a company-wide GCP → AWS migration,
+        and run the full stack behind 100 clinics at 99.9% uptime.
+      </p>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+      <p class="section-title">Experience</p>
+
+      <div class="role">
+        <div class="role-header">
+          <span class="role-title">Lead Software Engineer — <a href="https://adra.ai" target="_blank" class="role-company">Adravision</a></span>
+          <span class="role-dates">Dec 2024 &ndash; Present</span>
+        </div>
+        <p class="role-sub">AI dental diagnostics platform — reads X-rays with ML to automate dental workflows. 100 clinics · ~3,000 X-rays/day.</p>
+        <ul>
+          <li><strong>Sole engineer</strong> owning and operating the full stack — React frontends, Django/PostgreSQL backend and AWS (Pulumi IaC) — keeping a platform of 100 clinics and 500 users daily, processing ~3,000 X-rays a day</li>
+          <li><strong>AI-augmented engineering</strong> — use Claude and LLM coding tools day-to-day to ship faster and harden security (AI-assisted code and security review), keeping a one-person team at a larger team&rsquo;s output</li>
+          <li><strong>Automated the build, test and deploy pipeline and instrumented the platform</strong> — GitLab CI/CD, Playwright E2E and pre-commit gates, plus Sentry, CloudWatch and PostHog for errors, infra metrics and product analytics — shipping features every quarter with zero extended downtime</li>
+          <li><strong>Secured a platform handling patient health data</strong>: encryption at rest and in transit, scoped IAM roles, secrets management and 2FA</li>
+          <li><strong>Engineered the integration layer end-to-end</strong> — connected to multiple management systems behind one internal model, embedded the product inside partner systems and shipped a desktop uploader that auto-syncs X-rays off clinic machines — so clinics adopt without leaving their existing software</li>
+          <li><strong>Forward-deployed on clinic and partner rollouts</strong> — tailored each onboarding to the client&rsquo;s existing systems and data: bespoke per-clinic configuration (tooth-numbering schemes, pixel calibration, report formats), hands-on production data migration, and export contracts to partner systems</li>
+          <li><strong>Right-sized an over-fragmented architecture</strong> — consolidated 5 per-integration microservices into one and eliminated 4 redundant load balancers and always-on idle compute, cutting monthly AWS spend while simplifying every deploy</li>
+          <li><strong>Built internal tooling for the product and ML teams</strong> — a cross-tenant admin console and model-review / annotation tools to manage customers, inspect diagnoses and validate model outputs across every clinic</li>
+        </ul>
+      </div>
+
+      <div class="role">
+        <div class="role-header">
+          <span class="role-title">Founding Software Engineer — <a href="https://adra.ai" target="_blank" class="role-company">Adravision</a></span>
+          <span class="role-dates">Dec 2021 &ndash; Dec 2024</span>
+        </div>
+        <p class="role-sub">Employee #2, joined at seed stage.</p>
+        <ul>
+          <li><strong>Architected and built the entire backend from zero</strong> — delivered the Django services and PostgreSQL data layer the product runs on, taking the company from no platform to serving its first clinics</li>
+          <li><strong>Designed the multi-tenant clinical data model</strong> — the schema for patients, radiographs, diagnoses and treatment plans, with the tenant isolation the whole platform still runs on</li>
+          <li><strong>Owned deployments and infrastructure end-to-end</strong> — 100% of CI/CD and cloud infrastructure; shipped ML to production via Modal and BentoML</li>
+          <li><strong>Established the engineering foundations</strong> — IaC, deploy process and testing — that kept the platform shippable as it grew and that the team still builds on today</li>
+          <li><strong>Designed and orchestrated a full GCP → AWS migration</strong> — re-architected and re-platformed onto ECS Fargate, S3 and RDS with zero extended downtime and zero data loss, onto infrastructure that scaled cleanly from a handful of clinics to 100</li>
+        </ul>
+      </div>
+
+      <div class="role">
+        <div class="role-header">
+          <span class="role-title">Backend Engineer Intern — <a href="https://500.co" target="_blank" class="role-company">500 Startups</a></span>
+          <span class="role-dates">Jun &ndash; Sep 2021</span>
+        </div>
+        <p class="role-sub">Investments data team.</p>
+        <ul>
+          <li><strong>Developed internal data tooling</strong> — no-SQL query tools that let the Data team pull investment data without writing SQL, plus serverless GCP pipelines that automated manual data work</li>
+          <li><strong>Proposed an ML approach</strong> for predicting investment outcomes — initiative beyond the intern scope</li>
+        </ul>
+      </div>
+
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <p class="section-title">Skills</p>
+      <div class="skills-list">
+        <div class="skill-row"><span class="skill-label">Backend</span><span class="skill-val">Python Django, Ruby on Rails, PostgreSQL, REST APIs</span></div>
+        <div class="skill-row"><span class="skill-label">Frontend</span><span class="skill-val">React, TypeScript, JavaScript</span></div>
+        <div class="skill-row"><span class="skill-label">Cloud</span><span class="skill-val">AWS (ECS Fargate, RDS, S3, Lambda, IAM, Auto Scaling, ALB, CloudWatch), GCP</span></div>
+        <div class="skill-row"><span class="skill-label">DevOps &amp; IaC</span><span class="skill-val">Pulumi, Terraform, Docker, GitLab CI/CD, GitHub Actions, Playwright E2E, Pre-commit</span></div>
+        <div class="skill-row"><span class="skill-label">Data &amp; ML</span><span class="skill-val">Modal, BentoML, ML model serving, Image processing (OpenCV), Data pipelines</span></div>
+        <div class="skill-row"><span class="skill-label">Practices</span><span class="skill-val">System design, Microservices, Cloud migration, Third-party &amp; partner integrations, API design, Security, Observability (Sentry, CloudWatch, PostHog), Code review, AI-assisted development (Claude)</span></div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+      <p class="section-title">Education</p>
+
+      <div class="edu-item">
+        <div class="edu-header">
+          <h3>Bachelor of Computer Science (Data Science)</h3>
+          <span class="role-dates">2019 &ndash; 2021</span>
+        </div>
+        <p class="school">Monash University Malaysia</p>
+        <p class="detail">WAM 82 · CGPA 3.9</p>
+      </div>
+
+      <div class="edu-item">
+        <div class="edu-header">
+          <h3>Cambridge A-Levels</h3>
+          <span class="role-dates">2017 &ndash; 2018</span>
+        </div>
+        <p class="school">Methodist College Kuala Lumpur</p>
+      </div>
+
+      <div class="edu-item">
+        <div class="edu-header">
+          <h3>Full-Stack Web Development (Certified)</h3>
+          <span class="role-dates">2017</span>
+        </div>
+        <p class="school">Next Academy Kuala Lumpur</p>
+        <p class="detail">Intensive full-stack bootcamp — hands-on shipping web apps end to end.</p>
+      </div>
+
+      <div class="edu-item">
+        <div class="edu-header">
+          <h3>Malaysian Certificate of Education (SPM)</h3>
+          <span class="role-dates">2012 &ndash; 2016</span>
+        </div>
+        <p class="school">Methodist Boys' School Kuala Lumpur</p>
+      </div>
+    </section>
+
+    <!-- Leadership & Activities -->
+    <section id="leadership">
+      <p class="section-title">Leadership &amp; Achievements</p>
+
+      <div class="role">
+        <div class="role-header">
+          <span class="role-title">Tech Lead — Google Developer Student Club, Monash</span>
+          <span class="role-dates">2019 &ndash; 2021</span>
+        </div>
+        <p class="ach">Led the web-development track as a pioneer member; ran Google Cloud Study Jams as a Quest Facilitator.</p>
+      </div>
+
+      <div class="role">
+        <div class="role-header">
+          <span class="role-title">President — MBSSKL Scrabble Club</span>
+          <span class="role-dates">2014 &ndash; 2016</span>
+        </div>
+        <p class="ach">Founded the club (President 2016, VP 2015); represented <strong>Malaysia at the WESPA World Youth Scrabble Championship</strong> (Perth) and organized the 1st MBSSKL Scrabble Open.</p>
+      </div>
+
+      <div class="role">
+        <div class="role-header">
+          <span class="role-title">Microsoft Coding Program — MBSSKL Leaderonomics Club</span>
+          <span class="role-dates">2012 &ndash; 2014</span>
+        </div>
+        <p class="ach">Built a website that was presented to <strong>U.S. President Barack Obama</strong> at the opening of the Malaysian Global Innovation &amp; Creativity Centre (MaGIC), 2014.</p>
+      </div>
+
+      <div class="role">
+        <div class="role-header">
+          <span class="role-title">Concert Band — 1st Kuala Lumpur Boys' Brigade Company</span>
+          <span class="role-dates">2012 &ndash; 2016</span>
+        </div>
+        <p class="ach">National Concert Band Champion (21st BB Pesta, 2014) and Gold Medalist (BB Concert Band Festival, 2013).</p>
+      </div>
+    </section>
+
+    <footer>
+      Justin Khor &copy; <script>document.write(Math.max(2027,new Date().getFullYear()))</script>
+    </footer>
+  </body>
+</html>

@@ -1,191 +1,801 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Justin Khor</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Justin Khor — Lead Software Engineer</title>
+<meta name="description" content="Employee #2 at a health-tech startup. I designed and built the AI dental-imaging platform behind 100 clinics: backend, AWS infrastructure, integrations and frontend." />
+<link rel="canonical" href="https://justinkhor.github.io/" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://justinkhor.github.io/" />
+<meta property="og:title" content="Justin Khor — Lead Software Engineer" />
+<meta property="og:description" content="Employee #2 at a health-tech startup. I designed and built the AI dental-imaging platform behind 100 clinics: backend, AWS infrastructure, integrations and frontend." />
+<meta property="og:image" content="https://justinkhor.github.io/og.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Justin Khor, Lead Software Engineer. Built from scratch. Running at scale." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Justin Khor — Lead Software Engineer" />
+<meta name="twitter:description" content="Employee #2 at a health-tech startup. I designed and built the AI dental-imaging platform behind 100 clinics: backend, AWS infrastructure, integrations and frontend." />
+<meta name="twitter:image" content="https://justinkhor.github.io/og.png" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+<meta name="theme-color" content="#0b0d10" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Caveat:wght@500;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#000;--grid:#161a1f;--line:#1f242b;--line2:#2a3038;--panel:#0f1215;--panel2:#13171b;
+  --ink:#e8ebee;--mid:#aab2bc;--muted:#6f7883;--teal:#3fd0c4;
+  --be:#d7a6ff;--fe:#ffa057;--inf:#f2c25b;--ml:#ff8fb1;--int:#8ec2ff;--ops:#a6df6f;
+  --sans:'Inter',-apple-system,'Helvetica Neue',Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+/* nav jumps: land the section heading just under the sticky nav, not under the section's top padding */
+section[id]{scroll-margin-top:-50px}
+#work{scroll-margin-top:-34px}
+@media (max-width:640px){section[id]{scroll-margin-top:-34px}}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased;line-height:1.5}
+main,header{position:relative;z-index:1}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:#262c33;border-radius:10px;border:2px solid var(--bg)}
+::-webkit-scrollbar-thumb:hover{background:#353c45}
+html{scrollbar-color:#262c33 var(--bg);scrollbar-width:thin}
+a{color:inherit;text-decoration:none}
+a[data-go]{cursor:pointer}
+.wrap{max-width:1140px;margin:0 auto;padding:0 40px}
 
-  <body>
-    <nav>
-      <div class="nav-inner">
-        <span class="logo">JK</span>
-        <ul>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#education">Education</a></li>
-          <li><a href="#leadership">Leadership</a></li>
-        </ul>
-        <div class="nav-socials">
-          <a href="mailto:khorchengee@gmail.com" title="Email">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 4l-10 8L2 4"/></svg>
-          </a>
-          <a href="https://www.linkedin.com/in/justinkhor/" target="_blank" title="LinkedIn">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-          </a>
-          <a href="https://github.com/Justinkhor" target="_blank" title="GitHub">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-          </a>
-        </div>
-      </div>
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:transparent;border-bottom:1px solid transparent;transition:background .25s,border-color .25s}
+.nav.scrolled{background:rgba(0,0,0,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+.lg{font-weight:800;color:var(--teal);letter-spacing:.5px;font-size:17px}
+.brand{display:flex;align-items:center;gap:11px}
+.brand .lg{width:32px;height:32px;border-radius:9px;display:flex;align-items:center;justify-content:center;background:#0f2a27;border:1px solid #1f4642;font-size:13px}
+.brand .nm{font-size:14.5px;font-weight:700;letter-spacing:-.2px}
+.brand .nm small{display:block;font-size:11.5px;font-weight:500;color:var(--muted);letter-spacing:0;margin-top:-1px}
+.right{display:flex;align-items:center;gap:16px}
+.pill{display:flex;gap:4px}
+.pill a{padding:7px 13px;border-radius:8px;font-size:13.5px;color:var(--mid);font-weight:500;transition:color .15s,background .15s}
+.pill a:hover{color:var(--teal);background:#12191b}
+.pill a.on{color:var(--teal);background:#12191b}
+.vsep{width:1px;height:20px;background:var(--line2)}
+.soc{display:flex;gap:6px}
+.soc a{width:32px;height:32px;border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--mid);transition:color .15s,background .15s}
+.soc a:hover{color:var(--teal);background:#12191b}
+.soc a{position:relative}
+.soc a[data-tip]:after{content:attr(data-tip);position:absolute;top:calc(100% + 8px);left:50%;transform:translate(-50%,-3px);padding:5px 9px;border-radius:7px;background:#14181c;border:1px solid var(--line2);color:var(--ink);font-size:12px;font-weight:600;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .15s,transform .15s}
+.soc a[data-tip]:hover:after,.soc a[data-tip]:focus-visible:after{opacity:1;transform:translate(-50%,0)}
+@media (hover:none){.soc a[data-tip]:after{display:none}}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.12fr .92fr;gap:48px;align-items:center;padding:36px 0 0}
+.tag{font-size:12px;font-weight:600;letter-spacing:1.2px;color:var(--teal);display:flex;gap:9px;align-items:center;text-transform:uppercase}
+.tag i{width:7px;height:7px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px rgba(63,208,196,.15);animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 7px rgba(63,208,196,.05)}}
+h1{font-size:clamp(44px,4.5vw,58px);line-height:1.05;letter-spacing:-2px;font-weight:800;margin:0 0 18px}
+h1 em{font-style:normal;color:var(--teal)}
+h1 .nb{white-space:nowrap;display:inline-block}
+.lead{font-size:17px;line-height:1.6;color:var(--mid);max-width:480px}
+.ctas{display:flex;gap:10px;margin-top:28px;flex-wrap:wrap}
+.b{font-size:13.5px;font-weight:600;padding:11px 18px;border-radius:9px;border:1px solid var(--line2);color:var(--ink);background:#121519;display:inline-flex;gap:8px;align-items:center;transition:transform .15s,border-color .15s}
+.b:hover{transform:translateY(-1px);border-color:#3a424c}
+.b.p{background:var(--teal);color:#05201d;border-color:var(--teal)}
+
+/* window frame */
+.film{position:relative;border-radius:14px;overflow:hidden;background:#0a0a0b;
+  border:1px solid rgba(255,255,255,.08);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.05),0 40px 90px -50px rgba(63,208,196,.28),0 20px 40px -30px rgba(0,0,0,.9);
+  transition:border-color .3s,box-shadow .3s}
+.film:hover,.work.lit .film{border-color:rgba(63,208,196,.22);box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 40px 100px -45px rgba(63,208,196,.4),0 20px 40px -30px rgba(0,0,0,.9)}
+.wbar{position:relative;display:flex;align-items:center;justify-content:center;height:38px;padding:0 14px;
+  background:linear-gradient(180deg,#141416,#0f0f11);border-bottom:1px solid rgba(255,255,255,.06)}
+.wd{position:absolute;left:14px;display:flex;gap:7px}
+.wd i{width:10px;height:10px;border-radius:50%;background:#2a2a2e;transition:background .25s}
+.film:hover .wd i:nth-child(1),.work.lit .wd i:nth-child(1){background:#ff5f57}.film:hover .wd i:nth-child(2),.work.lit .wd i:nth-child(2){background:#febc2e}.film:hover .wd i:nth-child(3),.work.lit .wd i:nth-child(3){background:#28c840}
+.wt1{font-size:12.5px;font-weight:500;color:#8b9097;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:calc(100% - 120px)}
+.film svg{display:block;width:100%;height:auto}
+.legend{display:flex;gap:7px;flex-wrap:wrap;margin-top:14px}
+.ch{font-size:11.5px;font-weight:600;padding:3px 9px;border-radius:5px;white-space:nowrap}
+.cbe{background:#2c1b40;color:var(--be)}.cfe{background:#3a2210;color:var(--fe)}.cinf{background:#3a2c12;color:var(--inf)}.cml{background:#3d1726;color:var(--ml)}.cint{background:#152538;color:var(--int)}.cops{background:#1d2c14;color:var(--ops)}
+
+.strip{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:12px;background:rgba(14,17,20,.88);margin:26px 0 0;overflow:hidden}
+.strip div{padding:18px 20px;border-right:1px solid var(--line)}
+.strip div:last-child{border-right:none}
+.strip b{font-size:28px;font-weight:800;letter-spacing:-.5px}
+.strip b span{color:var(--teal)}
+.strip small{display:block;font-size:11px;font-weight:600;letter-spacing:1px;color:var(--muted);margin-top:3px;text-transform:uppercase}
+
+
+/* draw my life card */
+.dml{border:1px solid #1d1d1f;border-radius:18px;background:#0a0a0a;padding:16px 20px 14px;box-shadow:0 30px 80px -40px rgba(63,208,196,.18);transition:border-color .3s,box-shadow .3s}
+.dml:hover,.dml.lit{border-color:rgba(63,208,196,.22);box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 40px 100px -45px rgba(63,208,196,.4),0 20px 40px -30px rgba(0,0,0,.9)}
+.dml-top{display:flex;justify-content:space-between;font-size:11px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#5d636a}
+.dml-top span:last-child{display:flex;gap:10px;align-items:center;letter-spacing:.5px;color:#7a8088}
+.dml-top b{font-weight:700}
+.dml-stage{margin:6px -4px 0;aspect-ratio:400/240}
+.dml-svg{width:100%;height:100%;display:block}
+.dml-svg .scene{display:none}
+.dml-svg .scene.on{display:inline}
+.dml-svg .d{fill:none;stroke:#ececec;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1}
+.dml-svg .d.a{stroke:var(--teal)}
+.dml-svg .d.g{stroke:#3a3a3d}
+.dml-svg .d.dash{stroke-dasharray:.02 .025}
+.dml-svg .t{font-family:'Caveat',cursive;font-weight:700;fill:#ececec;opacity:0}
+.dml-svg .t.a{fill:var(--teal)}
+.dml-svg .scene.on .d{animation:draw .7s ease forwards;animation-delay:var(--dl,0s)}
+.dml-svg .scene.on .d.dash{animation:none;stroke-dashoffset:0;opacity:0;animation:fadein .5s ease forwards;animation-delay:var(--dl,0s)}
+.dml-svg .scene.on .t{animation:fadein .5s ease forwards;animation-delay:var(--dl,0s)}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes fadein{to{opacity:1}}
+.dml-cap{font-family:'Caveat',cursive;font-size:25px;line-height:1.2;color:#f1f1f1;min-height:60px;margin:2px 0 8px;transition:opacity .3s}
+.dml-cap.fade{opacity:0}
+.dml-ctl{display:flex;justify-content:space-between;align-items:center;padding-top:10px;border-top:1px solid #1a1a1c}
+.dml-dots{display:flex;gap:0;margin-left:-3px}
+.dml-dots button{width:13px;height:28px;border:none;background:none;cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center;transition:width .2s}
+.dml-dots button:after{content:"";width:7px;height:7px;border-radius:4px;background:#2c2c30;transition:background .2s,width .2s}
+.dml-dots button.on{width:26px}.dml-dots button.on:after{width:20px;background:var(--teal)}
+.dml-btns{display:flex;gap:4px}
+.dml-btns button{width:32px;height:32px;border-radius:8px;border:1px solid #222226;background:#111113;color:#b5bac0;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:color .15s,border-color .15s}
+.dml-btns button:hover{color:var(--teal);border-color:#244a46}
+
+/* sections */
+section{padding:72px 0 0}
+#work{padding-top:56px}
+.sh{display:flex;align-items:baseline;gap:16px;margin-bottom:40px}
+.sh h2{font-size:13px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:var(--teal)}
+.sh .ln{flex:1;height:1px;background:var(--line)}
+.sh .ct{font-size:12px;color:var(--muted);font-weight:600}
+
+/* work items */
+.work{display:grid;grid-template-columns:.82fr 1.18fr;gap:52px;align-items:center;margin-bottom:72px}
+.work:last-of-type{margin-bottom:0}
+section>:last-child,section>:last-child>:last-child{margin-bottom:0}
+.cta{margin-top:72px!important}
+.work.flip{grid-template-columns:1.18fr .82fr}
+.work.flip .wt{order:2}
+.wt .no{font-size:12px;font-weight:700;letter-spacing:1.4px;color:var(--muted);text-transform:uppercase}
+.wt .no span{color:var(--teal);margin-right:8px}
+.wt h3{font-size:32px;line-height:1.12;letter-spacing:-.9px;font-weight:800;margin:12px 0 14px}
+.wt p{color:var(--mid);font-size:15.5px;line-height:1.65}
+.wt ul{list-style:none;margin:18px 0 0;display:flex;flex-direction:column;gap:9px}
+.wt li{display:flex;gap:10px;color:var(--mid);font-size:14.5px;line-height:1.5}
+.wt li:before{content:"";flex:none;width:6px;height:6px;border-radius:2px;background:var(--teal);margin-top:8px}
+.wt .legend{margin-top:20px}
+.dgs{position:relative}
+.dg .bi{opacity:0;transition:opacity .5s ease}
+.dg.play .bi{opacity:1;transition-delay:var(--d,0s)}
+
+/* svg diagram text */
+.dg text{font-family:'Plus Jakarta Sans',var(--sans)}
+.dg .t1{font-size:13px;font-weight:600;fill:#e8ebee}
+.dg .t2{font-size:11px;font-weight:500;fill:#8a929c}
+.dg .t3{font-size:11px;font-weight:700;letter-spacing:1.2px;fill:#6f7883}
+.dg .flow{stroke-dasharray:5 6;animation:dash 1.2s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-22}}
+
+/* experience */
+.role{border:1px solid var(--line);border-radius:14px;background:rgba(15,18,21,.92);padding:24px 26px;margin-bottom:16px}
+.rh{display:flex;justify-content:space-between;align-items:baseline;gap:6px 16px;flex-wrap:wrap}
+.rh .dt{color:var(--teal);font-weight:700;font-size:12.5px;letter-spacing:.6px;text-transform:uppercase;white-space:nowrap}
+.bd{font-size:10.5px;padding:2px 7px;border-radius:4px;font-weight:800;letter-spacing:.6px}
+.bd.lead{background:#13283f;color:#7fb4ff}.bd.fnd{background:#3a1717;color:#ff8a8a}.bd.int{background:#3a3214;color:#f2cf5b}
+.role h4{font-size:20px;font-weight:700;letter-spacing:-.3px;margin:0 0 2px}
+.role .co{color:var(--muted);font-size:14px}
+.role .co a{color:var(--mid);border-bottom:1px solid var(--line2)}
+.role .co a:hover{color:var(--teal);border-color:var(--teal)}
+.role ul{list-style:none;margin-top:16px;display:flex;flex-direction:column;gap:10px}
+.role li{display:flex;gap:12px;color:var(--mid);font-size:14.5px;line-height:1.6}
+.role li:before{content:"";flex:none;width:5px;height:5px;border-radius:50%;background:#3d4650;margin-top:9px}
+.role li strong{color:var(--ink);font-weight:600}
+.rstack{display:flex;gap:16px;align-items:flex-start;margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+.rstack .k{font-size:11px;font-weight:700;letter-spacing:1.2px;color:var(--muted);text-transform:uppercase;padding-top:4px;flex:none;width:44px}
+.dml-top,.sh h2,.wt .no,.rh .dt,.rstack .k{font-family:'Plus Jakarta Sans',sans-serif}
+.rstack .legend{margin-top:0}
+.legend.grp{gap:10px 16px}
+.legend.grp .g{display:flex;flex-wrap:wrap;gap:6px}
+
+/* stack */
+.stack{border:1px solid var(--line);border-radius:14px;background:rgba(15,18,21,.92);overflow:hidden}
+.srow{display:grid;grid-template-columns:170px 1fr;gap:20px;padding:18px 24px;border-top:1px solid var(--line);align-items:start}
+.srow:first-child{border-top:none}
+.srow .lb{font-size:13px;font-weight:700;display:flex;align-items:center;gap:9px;padding-top:3px}
+.srow .lb i{width:9px;height:9px;border-radius:3px}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chips .ch{font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:6px}
+
+/* edu + leadership */
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{border:1px solid var(--line);border-radius:14px;background:rgba(15,18,21,.92);padding:20px 22px}
+.card .top{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.card h4{font-size:16px;font-weight:700;letter-spacing:-.2px}
+.card .yr{font-size:12.5px;color:var(--teal);font-weight:700;letter-spacing:.6px;white-space:nowrap;font-family:'Plus Jakarta Sans',sans-serif}
+.card .sc{color:var(--mid);font-size:14px;margin-top:4px}
+.card .gr{display:inline-block;margin-top:10px;font-size:12px;font-weight:700;color:var(--teal);background:#0f2a27;padding:3px 9px;border-radius:5px}
+.card .ds{color:var(--mid);font-size:13.5px;line-height:1.6;margin-top:10px}
+.card .ds strong{color:var(--ink,#ececec);font-weight:600}
+.card ul{list-style:none;margin-top:10px;display:flex;flex-direction:column;gap:6px}
+.card li{display:flex;gap:10px;color:var(--mid);font-size:13.5px;line-height:1.55}
+.card li:before{content:"";flex:none;width:5px;height:5px;border-radius:50%;background:#3d4650;margin-top:8px}
+
+/* contact */
+.cta{margin:80px 0 0;border:1px solid var(--line);border-radius:18px;background:radial-gradient(80% 140% at 85% 0%,rgba(63,208,196,.12),transparent 60%),rgba(15,18,21,.95);padding:56px 48px;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.cta h2{font-size:40px;font-weight:800;letter-spacing:-1.2px;line-height:1.1}
+.cta p{color:var(--mid);margin-top:10px;font-size:15.5px}
+footer{padding:40px 0 50px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:960px){
+  .hero,.work,.work.flip{grid-template-columns:1fr;gap:30px}
+  .work.flip .wt{order:0}
+  h1{font-size:48px}
+  .pill,.vsep{display:none}
+}
+@media (max-width:640px){
+  .wrap{padding:0 20px}
+  h1{font-size:38px;letter-spacing:-1.2px}
+  h1 .nb{white-space:normal;display:inline}
+  .strip{grid-template-columns:1fr 1fr}
+  .strip div:nth-child(2){border-right:none}
+  .strip div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .srow{grid-template-columns:1fr;gap:10px}
+  .g2{grid-template-columns:1fr}
+  .wt h3{font-size:26px}
+  .cta{padding:36px 26px}
+  .cta h2{font-size:30px}
+  section{padding-top:56px}
+  .work{margin-bottom:56px}
+  .work,.work.flip{gap:24px}
+  .wt h3{margin:10px 0 12px}
+  /* diagrams: keep readable, swipe sideways inside the window */
+  .dgs{overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .dgs::-webkit-scrollbar{display:none}
+  .dgs svg{width:600px;max-width:none}
+  .film.sx .wbar:after{content:"";position:absolute;right:12px;width:16px;height:16px;opacity:.55;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238b9097' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 7l-5 5 5 5M16 7l5 5-5 5M3 12h18'/%3E%3C/svg%3E") center/contain no-repeat}
+  .film:after{content:"";position:absolute;right:0;top:35px;bottom:0;width:44px;background:linear-gradient(90deg,rgba(10,10,11,0),#0a0a0b);pointer-events:none;opacity:0;transition:opacity .3s}
+  .film.sx:after{opacity:1}.film.sx.end:after{opacity:0}
+  .wbar{height:35px;justify-content:flex-start;padding-left:62px}
+  .wd{gap:5px}.wd i{width:8px;height:8px}
+  .wt1{font-size:11.5px;max-width:calc(100% - 26px)}
+  .role{padding:20px 18px}
+  .role li{font-size:14px}
+  .rstack{flex-direction:column;gap:10px}
+  .rstack .k{width:auto;padding-top:0}
+  .card{padding:18px}
+  .srow{padding:16px 18px}
+}
+@media (prefers-reduced-motion:reduce){
+  .dg .flow,.tag i,.ph .st i{animation:none}
+  .slab{animation:none;opacity:1;transform:none}.trk b.now{animation:none}
+  .rv{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a data-go="#top" role="link" tabindex="0" class="brand"><span class="lg">JK</span><span class="nm">Justin Khor<small>Lead Software Engineer</small></span></a>
+    <div class="right">
+    <nav class="pill" id="pill">
+      <a data-go="#work" role="link" tabindex="0">Work</a>
+      <a data-go="#experience" role="link" tabindex="0">Experience</a>
+      <a data-go="#skills" role="link" tabindex="0">Skills</a>
+      <a data-go="#education" role="link" tabindex="0">Education</a>
     </nav>
+    <span class="vsep"></span>
+    <div class="soc">
+      <a href="cv.html" aria-label="CV" data-tip="CV"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></a>
+      <a href="mailto:khorchengee@gmail.com" aria-label="Email" data-tip="Email"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg></a>
+      <a href="https://www.linkedin.com/in/justinkhor/" target="_blank" rel="noopener" aria-label="LinkedIn" data-tip="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+      <a href="https://github.com/Justinkhor" target="_blank" rel="noopener" aria-label="GitHub" data-tip="GitHub"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a>
+      <a href="https://gitlab.com/justinkhor" target="_blank" rel="noopener" aria-label="GitLab" data-tip="GitLab"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.65 14.39L12 22.13 1.35 14.39a.84.84 0 0 1-.3-.94l1.22-3.78 2.44-7.51A.42.42 0 0 1 4.82 2a.43.43 0 0 1 .58 0 .42.42 0 0 1 .11.18l2.44 7.49h8.1l2.44-7.51A.42.42 0 0 1 18.6 2a.43.43 0 0 1 .58 0 .42.42 0 0 1 .11.18l2.44 7.51L23 13.45a.84.84 0 0 1-.35.94z"/></svg></a>
+    </div>
+    </div>
+  </div>
+</header>
 
-    <!-- Hero -->
-    <section class="hero">
-      <h1>Justin Khor</h1>
-      <p class="tagline">Building systems from zero to production</p>
-      <p class="subtitle">
-        Lead engineer who designed, built and owns an AI dental-imaging platform
-        end-to-end — the computer-vision product, multiple partner integrations, and the
-        AWS infrastructure-as-code beneath it. Employee #2 at a health-tech startup: built
-        the backend and infrastructure from zero, led a company-wide GCP → AWS migration,
-        and run the full stack behind 100 clinics at 99.9% uptime.
-      </p>
-    </section>
+<main class="wrap" id="top">
 
-    <!-- Experience -->
-    <section id="experience">
-      <p class="section-title">Experience</p>
-
-      <div class="role">
-        <div class="role-header">
-          <span class="role-title">Lead Software Engineer — <a href="https://adra.ai" target="_blank" class="role-company">Adravision</a></span>
-          <span class="role-dates">Dec 2024 &ndash; Present</span>
+  <!-- HERO -->
+  <div class="hero">
+    <div>
+      <h1><span class="nb">Built from scratch.</span> <em class="nb">Running at scale.</em></h1>
+      <p class="lead">Employee #2 at a health-tech startup. I designed and built the platform, and I own all of it: backend, infrastructure, integrations, deployments, and now the frontend.</p>
+      <div class="ctas">
+        <a class="b p" data-go="#work" role="link" tabindex="0">See the work</a>
+        <a class="b" data-go="#contact" role="link" tabindex="0">Get in touch</a>
+      </div>
+    </div>
+    <div class="dml" id="dml" aria-label="Draw my life: a short illustrated story">
+      <div class="dml-top"><span>Draw my life</span><span><b id="dmlN">01 / 10</b></span></div>
+      <div class="dml-stage"><svg viewBox="0 0 400 240" class="dml-svg" aria-hidden="true"><defs><filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="2.6"/></filter></defs><g class="scene on" filter="url(#rough)"><text class="t a" x="22" y="38" style="font-size:26px">2014</text><path class="d g" d="M18 224 Q120 220 200 223 T382 222"/><circle class="d" cx="92" cy="158" r="11"/><path class="d" d="M92 169 V202"/><path class="d" d="M92 202 L81 222 M92 202 L103 222"/><path class="d" d="M92 180 L77 193 M92 180 L107 193"/><rect class="d" x="120" y="140" width="74" height="48" rx="4"/><path class="d" d="M110 191 H204"/><path class="d a" d="M144 155 l-8 8 l8 8 M170 155 l8 8 l-8 8 M161 151 l-8 24"/><circle class="d" cx="318" cy="158" r="11"/><path class="d" d="M318 169 V202"/><path class="d" d="M318 202 L307 222 M318 202 L329 222"/><path class="d" d="M318 180 L303 193 M318 180 L333 193"/><path class="d a" d="M318 172 l-4 9 l4 9 l4 -9 z"/><path class="d" d="M262 64 h104 q10 0 10 10 v28 q0 10 -10 10 h-58 l-14 16 l2 -16 h-34 q-10 0 -10 -10 v-28 q0 -10 10 -10 z"/><text class="t " x="314" y="96" text-anchor="middle" style="font-size:24px">Nice work!</text></g><g class="scene" filter="url(#rough)"><text class="t a" x="22" y="38" style="font-size:26px">2017</text><path class="d g" d="M18 224 Q120 220 200 223 T382 222"/><circle class="d" cx="80" cy="158" r="11"/><path class="d" d="M80 169 V202"/><path class="d" d="M80 202 L69 222 M80 202 L91 222"/><path class="d" d="M80 180 L65 193 M80 180 L95 193"/><rect class="d" x="130" y="58" width="150" height="104" rx="6"/><path class="d" d="M130 78 H280"/><circle class="d" cx="142" cy="68" r="3"/><circle class="d" cx="152" cy="68" r="3"/><circle class="d" cx="162" cy="68" r="3"/><path class="d a" d="M150 98 H214 M150 112 H250 M150 126 H230 M150 140 H200"/><path class="d" d="M106 186 Q118 170 130 150"/><g transform="translate(328,104)"><circle class="d a" cx="0" cy="0" r="22"/><path class="d a" d="M-12 18 L-18 46 L-4 38 L4 50 L10 22 M12 18 L18 46"/><path class="d a" d="M-8 0 l6 6 l11 -12"/></g></g><g class="scene" filter="url(#rough)"><text class="t a" x="22" y="38" style="font-size:26px">2019 – 21</text><path class="d g" d="M18 224 Q120 220 200 223 T382 222"/><circle class="d" cx="130" cy="158" r="11"/><path class="d" d="M130 169 V202"/><path class="d" d="M130 202 L119 222 M130 202 L141 222"/><path class="d" d="M130 180 L115 193 M130 180 L145 193"/><g transform="translate(130,146) scale(.62)"><path class="d a" d="M0 -20 L40 -5 L0 10 L-40 -5 Z"/><path class="d a" d="M-24 1 V14 Q0 26 24 14 V1"/><path class="d a" d="M40 -5 V16"/></g><path class="d" d="M236 104 h104 v52 h-104 z"/><path class="d" d="M236 104 q-10 0 -10 26 q0 26 10 26 M340 104 q10 0 10 26 q0 26 -10 26"/><text class="t a" x="288" y="142" text-anchor="middle" style="font-size:36px">3.9</text><path class="d" d="M250 178 Q290 172 330 178"/></g><g class="scene" filter="url(#rough)"><text class="t a" x="22" y="38" style="font-size:26px">2021</text><path class="d g" d="M18 224 Q120 220 200 223 T382 222"/><circle class="d" cx="80" cy="158" r="11"/><path class="d" d="M80 169 V202"/><path class="d" d="M80 202 L69 222 M80 202 L91 222"/><path class="d" d="M80 180 L65 193 M80 180 L95 193"/><rect class="d" x="108" y="140" width="74" height="48" rx="4"/><path class="d" d="M98 191 H192"/><path class="d a" d="M132 155 l-8 8 l8 8 M158 155 l8 8 l-8 8 M149 151 l-8 24"/><rect class="d" x="126" y="64" width="32" height="22" rx="4"/><rect class="d" x="176" y="64" width="32" height="22" rx="4"/><rect class="d" x="226" y="64" width="32" height="22" rx="4"/><path class="d" d="M160 75 h14 M210 75 h14"/><path class="d" d="M168 71 l6 4 l-6 4 M218 71 l6 4 l-6 4"/><g transform="translate(316,118)"><path class="d a" d="M-12 24 V-16 Q0 -46 12 -16 V24 Z"/><circle class="d a" cx="0" cy="-8" r="5"/><path class="d a" d="M-12 12 L-24 30 L-12 24 M12 12 L24 30 L12 24"/><path class="d" d="M-6 28 Q0 46 6 28"/></g><circle class="d" cx="300" cy="190" r="8"/><circle class="d" cx="318" cy="198" r="10"/><circle class="d" cx="338" cy="190" r="7"/></g><g class="scene" filter="url(#rough)"><text class="t a" x="22" y="38" style="font-size:26px">2021</text><path class="d g" d="M18 224 Q120 220 200 223 T382 222"/><circle class="d" cx="70" cy="158" r="11"/><path class="d" d="M70 169 V202"/><path class="d" d="M70 202 L59 222 M70 202 L81 222"/><path class="d" d="M70 180 L55 193 M70 180 L85 193"/><circle class="d" cx="140" cy="158" r="11"/><path class="d" d="M140 169 V202"/><path class="d" d="M140 202 L129 222 M140 202 L151 222"/><path class="d" d="M140 180 L125 193 M140 180 L155 193"/><circle class="d a" cx="140" cy="186" r="10"/><text class="t a" x="140" y="192" text-anchor="middle" style="font-size:16px">#2</text><path class="d a" transform="translate(298,112) scale(1.9)" d="M-20 -20 Q-24 -36 -8 -34 Q0 -30 8 -34 Q24 -36 20 -20 Q18 0 14 18 Q10 30 6 18 L2 4 L-2 4 L-6 18 Q-10 30 -14 18 Q-18 0 -20 -20 Z"/><text class="t " x="214" y="80" text-anchor="start" style="font-size:30px">{ }</text><path class="d" d="M252 196 Q298 186 344 196"/></g><g class="scene" filter="url(#rough)"><text class="t a" x="22" y="38" style="font-size:26px">Initial onboarding</text><path class="d g" d="M18 224 Q120 220 200 223 T382 222"/><circle class="d" cx="64" cy="158" r="11"/><path class="d" d="M64 169 V202"/><path class="d" d="M64 202 L53 222 M64 202 L75 222"/><path class="d" d="M64 180 L52 194 M64 180 L92 176"/><path class="d" d="M88 150 H138 V180 H88 Z M80 184 H146"/><path class="d a" d="M98 172 L106 162 L114 168 L126 156"/><path class="d a" d="M150 176 H178 L186 160 L195 192 L204 166 L211 178 H254"/><path class="d" transform="translate(262,168) scale(1.8)" d="M0 30 V6 L19 -10 L38 6 V30 Z M15 14 H23 M19 10 V18"/><path class="d" d="M296 150 V104"/><path class="d a" d="M296 104 L330 113 L296 124"/><text class="t a" x="338" y="120" text-anchor="start" style="font-size:22px">live!</text></g><g class="scene" filter="url(#rough)"><text class="t a" x="22" y="38" style="font-size:26px">GCP → AWS</text><path class="d g" d="M18 224 Q120 220 200 223 T382 222"/><path class="d " transform="translate(44,74)" d="M0 34 Q-22 34 -22 16 Q-22 0 -2 0 Q2 -18 24 -18 Q44 -18 50 -2 Q72 -2 72 16 Q72 34 50 34 Z"/><text class="t " x="70" y="100" text-anchor="middle" style="font-size:22px">GCP</text><path class="d a" transform="translate(274,74)" d="M0 34 Q-22 34 -22 16 Q-22 0 -2 0 Q2 -18 24 -18 Q44 -18 50 -2 Q72 -2 72 16 Q72 34 50 34 Z"/><text class="t a" x="300" y="100" text-anchor="middle" style="font-size:22px">AWS</text><path class="d dash" d="M134 90 Q200 46 262 88"/><path class="d" d="M252 80 l10 8 l-12 4"/><circle class="d" cx="198" cy="158" r="11"/><path class="d" d="M198 169 V202"/><path class="d" d="M198 202 L187 222 M198 202 L209 222"/><path class="d" d="M198 180 L183 193 M198 180 L213 193"/><rect class="d a" x="205" y="164" width="28" height="24" rx="3"/><path class="d a" d="M205 172 H233"/></g><g class="scene" filter="url(#rough)"><text class="t a" x="22" y="38" style="font-size:26px">Integrations</text><path class="d g" d="M18 224 Q120 220 200 223 T382 222"/><rect class="d a" x="160" y="88" width="80" height="58" rx="10"/><text class="t a" x="200" y="122" text-anchor="middle" style="font-size:20px">one model</text><rect class="d" x="40" y="58" width="46" height="32" rx="4"/><path class="d" d="M55 98 H71 M63 90 V98"/><rect class="d" x="40" y="150" width="46" height="32" rx="4"/><path class="d" d="M55 190 H71 M63 182 V190"/><rect class="d" x="314" y="58" width="46" height="32" rx="4"/><path class="d" d="M329 98 H345 M337 90 V98"/><rect class="d" x="314" y="150" width="46" height="32" rx="4"/><path class="d" d="M329 190 H345 M337 182 V190"/><path class="d dash" d="M86 74 Q130 80 160 104 M86 166 Q130 160 160 132 M314 74 Q270 80 240 104 M314 166 Q270 160 240 132"/></g><g class="scene" filter="url(#rough)"><text class="t a" x="22" y="38" style="font-size:26px">On site</text><path class="d g" d="M18 224 Q120 220 200 223 T382 222"/><circle class="d" cx="56" cy="158" r="11"/><path class="d" d="M56 169 V202"/><path class="d" d="M56 202 L45 222 M56 202 L67 222"/><path class="d" d="M56 180 L42 193 M56 180 L76 170"/><path class="d" d="M18 88 H112 Q118 88 118 94 V118 Q118 124 112 124 H70 L60 136 L60 124 H24 Q18 124 18 118 V94 Q18 88 24 88 Z"/><text class="t " x="68" y="113" text-anchor="middle" style="font-size:19px">how we work…</text><circle class="d" cx="138" cy="158" r="11"/><path class="d" d="M138 169 V202"/><path class="d" d="M138 202 L127 222 M138 202 L149 222"/><path class="d" d="M138 180 L124 193 M138 180 L156 176"/><path class="d" d="M156 160 H176 V190 H156 Z M161 168 H171 M161 175 H171 M161 182 H168"/><path class="d a" d="M190 168 H220 M212 161 L220 168 L212 175"/><path class="d" d="M234 98 H372 V206 H234 Z"/><path class="d" d="M250 126 H356 M250 152 H356 M250 178 H356"/><circle class="d a" cx="296" cy="126" r="6"/><circle class="d a" cx="336" cy="152" r="6"/><circle class="d a" cx="270" cy="178" r="6"/></g><g class="scene" filter="url(#rough)"><text class="t a" x="22" y="38" style="font-size:26px">Today</text><path class="d g" d="M18 224 Q120 220 200 223 T382 222"/><rect class="d a" x="152" y="56" width="96" height="76" rx="6"/><path class="d a" transform="translate(200,96) scale(0.9)" d="M-20 -20 Q-24 -36 -8 -34 Q0 -30 8 -34 Q24 -36 20 -20 Q18 0 14 18 Q10 30 6 18 L2 4 L-2 4 L-6 18 Q-10 30 -14 18 Q-18 0 -20 -20 Z"/><rect class="d a" x="180" y="70" width="40" height="52"/><path class="d" transform="translate(24,176)" d="M0 30 V6 L19 -10 L38 6 V30 Z M15 14 H23 M19 10 V18"/><path class="d" transform="translate(92,176)" d="M0 30 V6 L19 -10 L38 6 V30 Z M15 14 H23 M19 10 V18"/><path class="d" transform="translate(250,176)" d="M0 30 V6 L19 -10 L38 6 V30 Z M15 14 H23 M19 10 V18"/><path class="d" transform="translate(318,176)" d="M0 30 V6 L19 -10 L38 6 V30 Z M15 14 H23 M19 10 V18"/><path class="d dash" d="M43 172 Q90 140 152 120 M111 172 Q130 150 160 132 M269 172 Q260 150 240 132 M337 172 Q300 140 248 120"/><text class="t " x="200" y="206" text-anchor="middle" style="font-size:22px">100 clinics</text></g></svg></div>
+      <p class="dml-cap" id="dmlCap" aria-live="polite">Built a website in a Microsoft coding program. It got shown to President Obama.</p>
+      <div class="dml-ctl">
+        <div class="dml-dots" id="dmlDots"><button aria-label="Scene 1" class="on"></button><button aria-label="Scene 2"></button><button aria-label="Scene 3"></button><button aria-label="Scene 4"></button><button aria-label="Scene 5"></button><button aria-label="Scene 6"></button><button aria-label="Scene 7"></button><button aria-label="Scene 8"></button><button aria-label="Scene 9"></button><button aria-label="Scene 10"></button></div>
+        <div class="dml-btns">
+          <button id="dmlPrev" title="Previous" aria-label="Previous scene"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button>
+          <button id="dmlPlay" title="Pause" aria-label="Pause"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path class="ip" d="M9 5v14M15 5v14"/></svg></button>
+          <button id="dmlNext" title="Next" aria-label="Next scene"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></button>
         </div>
-        <p class="role-sub">AI dental diagnostics platform — reads X-rays with ML to automate dental workflows. 100 clinics · ~3,000 X-rays/day.</p>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- WORK -->
+  <section id="work">
+    <div class="sh"><h2>Selected work</h2><span class="ln"></span></div>
+
+    <!-- 01 life of an x-ray -->
+    <div class="work rv">
+      <div class="wt">
+        <div class="no"><span>01</span>Platform</div>
+        <h3>The life of an X-ray</h3>
+        <p>Every film follows the same path, about 3,000 times a day. It comes off the clinic's machine, runs through the ML models, and goes back into the software the clinic already uses as findings, a treatment plan and a report.</p>
         <ul>
-          <li><strong>Sole engineer</strong> owning and operating the full stack — React frontends, Django/PostgreSQL backend and AWS (Pulumi IaC) — keeping a platform of 100 clinics and 500 users daily, processing ~3,000 X-rays a day</li>
-          <li><strong>AI-augmented engineering</strong> — use Claude and LLM coding tools day-to-day to ship faster and harden security (AI-assisted code and security review), keeping a one-person team at a larger team&rsquo;s output</li>
-          <li><strong>Automated the build, test and deploy pipeline and instrumented the platform</strong> — GitLab CI/CD, Playwright E2E and pre-commit gates, plus Sentry, CloudWatch and PostHog for errors, infra metrics and product analytics — shipping features every quarter with zero extended downtime</li>
-          <li><strong>Secured a platform handling patient health data</strong>: encryption at rest and in transit, scoped IAM roles, secrets management and 2FA</li>
-          <li><strong>Engineered the integration layer end-to-end</strong> — connected to multiple management systems behind one internal model, embedded the product inside partner systems and shipped a desktop uploader that auto-syncs X-rays off clinic machines — so clinics adopt without leaving their existing software</li>
-          <li><strong>Forward-deployed on clinic and partner rollouts</strong> — tailored each onboarding to the client&rsquo;s existing systems and data: bespoke per-clinic configuration (tooth-numbering schemes, pixel calibration, report formats), hands-on production data migration, and export contracts to partner systems</li>
-          <li><strong>Right-sized an over-fragmented architecture</strong> — consolidated 5 per-integration microservices into one and eliminated 4 redundant load balancers and always-on idle compute, cutting monthly AWS spend while simplifying every deploy</li>
-          <li><strong>Built internal tooling for the product and ML teams</strong> — a cross-tenant admin console and model-review / annotation tools to manage customers, inspect diagnoses and validate model outputs across every clinic</li>
+          <li>An uploader syncs X-rays straight off clinic machines</li>
+          <li>Models served on Modal</li>
+          <li>Results exported back into partner systems</li>
         </ul>
+        <div class="legend"><span class="ch cbe">Backend</span><span class="ch cml">ML</span><span class="ch cint">Integrations</span></div>
       </div>
+      <div class="film"><div class="wbar"><span class="wd"><i></i><i></i><i></i></span><span class="wt1">Clinic → models → back to the clinic</span></div>
+        <div class="dgs"><svg viewBox="0 0 740 340" class="dg" data-flow="1" role="img" aria-label="Diagram: clinic machine, uploader, S3 storage, ingest, ML inference, findings, clinician viewer, plan and report, partner system, chairside">
+        <defs><linearGradient id="ng" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#171b21"/><stop offset="1" stop-color="#111418"/></linearGradient><radialGradient id="cg"><stop offset="0" stop-color="#3fd0c4" stop-opacity=".16"/><stop offset="1" stop-color="#3fd0c4" stop-opacity="0"/></radialGradient><filter id="glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+        <rect width="740" height="340" fill="#0a0a0b"/>
+        <ellipse cx="370.0" cy="170.0" rx="190" ry="78" fill="url(#cg)"/>
+        <path id="loop" d="M91.0 59.0 H649.0 V281.0 H91.0 Z" fill="none" stroke="#252b32" stroke-width="1.6"/>
+        <path d="M91.0 59.0 H649.0 V281.0 H91.0 Z" fill="none" stroke="#3fd0c4" stroke-width="1.6" class="flow" opacity=".35"/>
+        <circle r="4.5" fill="#7ff0e4" filter="url(#glow)" opacity="1"><animateMotion dur="10s" begin="0.00s" repeatCount="indefinite"><mpath href="#loop"/></animateMotion></circle>
+        <circle r="4.5" fill="#7ff0e4" filter="url(#glow)" opacity="0.55"><animateMotion dur="10s" begin="-3.33s" repeatCount="indefinite"><mpath href="#loop"/></animateMotion></circle>
+        <circle r="4.5" fill="#7ff0e4" filter="url(#glow)" opacity="0.3"><animateMotion dur="10s" begin="-6.66s" repeatCount="indefinite"><mpath href="#loop"/></animateMotion></circle>
+        <path d="M-3.5 -4.5 L2 0 L-3.5 4.5" transform="translate(183.0,59.0) rotate(0)" fill="none" stroke="#5c6670" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-3.5 -4.5 L2 0 L-3.5 4.5" transform="translate(183.0,281.0) rotate(180)" fill="none" stroke="#5c6670" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-3.5 -4.5 L2 0 L-3.5 4.5" transform="translate(367.0,59.0) rotate(0)" fill="none" stroke="#5c6670" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-3.5 -4.5 L2 0 L-3.5 4.5" transform="translate(367.0,281.0) rotate(180)" fill="none" stroke="#5c6670" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-3.5 -4.5 L2 0 L-3.5 4.5" transform="translate(554.0,59.0) rotate(0)" fill="none" stroke="#5c6670" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-3.5 -4.5 L2 0 L-3.5 4.5" transform="translate(554.0,281.0) rotate(180)" fill="none" stroke="#5c6670" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-3.5 -4.5 L2 0 L-3.5 4.5" transform="translate(649.0,114.5) rotate(90)" fill="none" stroke="#5c6670" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-3.5 -4.5 L2 0 L-3.5 4.5" transform="translate(649.0,225.5) rotate(90)" fill="none" stroke="#5c6670" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-3.5 -4.5 L2 0 L-3.5 4.5" transform="translate(91.0,225.5) rotate(-90)" fill="none" stroke="#5c6670" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M-3.5 -4.5 L2 0 L-3.5 4.5" transform="translate(91.0,114.5) rotate(-90)" fill="none" stroke="#5c6670" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <g><rect x="8" y="30" width="166" height="58" rx="13" fill="url(#ng)" stroke="#8ec2ff" stroke-opacity=".45" stroke-width="1.2"/><rect x="20" y="45" width="28" height="28" rx="8" fill="#8ec2ff" fill-opacity=".13"/><g transform="translate(27,52) scale(.58)" fill="none" stroke="#8ec2ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></g><text x="60" y="56" class="t1">Clinic machine</text><text x="60" y="72" class="t2">X-ray captured</text></g>
+        <g><rect x="192" y="30" width="166" height="58" rx="13" fill="url(#ng)" stroke="#8ec2ff" stroke-opacity=".45" stroke-width="1.2"/><rect x="204" y="45" width="28" height="28" rx="8" fill="#8ec2ff" fill-opacity=".13"/><g transform="translate(211,52) scale(.58)" fill="none" stroke="#8ec2ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4M7 9l5-5 5 5M4 20h16"/></g><text x="244" y="56" class="t1">Uploader</text><text x="244" y="72" class="t2">desktop auto-sync</text></g>
+        <g><rect x="376" y="30" width="166" height="58" rx="13" fill="url(#ng)" stroke="#f2c25b" stroke-opacity=".45" stroke-width="1.2"/><rect x="388" y="45" width="28" height="28" rx="8" fill="#f2c25b" fill-opacity=".13"/><g transform="translate(395,52) scale(.58)" fill="none" stroke="#f2c25b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></g><text x="428" y="56" class="t1">S3 storage</text><text x="428" y="72" class="t2">image + metadata</text></g>
+        <g><rect x="566" y="30" width="166" height="58" rx="13" fill="url(#ng)" stroke="#d7a6ff" stroke-opacity=".45" stroke-width="1.2"/><rect x="578" y="45" width="28" height="28" rx="8" fill="#d7a6ff" fill-opacity=".13"/><g transform="translate(585,52) scale(.58)" fill="none" stroke="#d7a6ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16l-6 8v6l-4 2v-8z"/></g><text x="618" y="56" class="t1">Ingest</text><text x="618" y="72" class="t2">validate · prepare</text></g>
+        <g><rect x="566" y="141" width="166" height="58" rx="13" fill="url(#ng)" stroke="#ff8fb1" stroke-opacity=".45" stroke-width="1.2"/><rect x="578" y="156" width="28" height="28" rx="8" fill="#ff8fb1" fill-opacity=".13"/><g transform="translate(585,163) scale(.58)" fill="none" stroke="#ff8fb1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></g><text x="618" y="167" class="t1">ML inference</text><text x="618" y="183" class="t2">served on Modal</text></g>
+        <g><rect x="566" y="252" width="166" height="58" rx="13" fill="url(#ng)" stroke="#d7a6ff" stroke-opacity=".45" stroke-width="1.2"/><rect x="578" y="267" width="28" height="28" rx="8" fill="#d7a6ff" fill-opacity=".13"/><g transform="translate(585,274) scale(.58)" fill="none" stroke="#d7a6ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 012-2h2M17 3h2a2 2 0 012 2v2M21 17v2a2 2 0 01-2 2h-2M7 21H5a2 2 0 01-2-2v-2"/><rect x="8" y="8" width="8" height="8" rx="1"/></g><text x="618" y="278" class="t1">Findings</text><text x="618" y="294" class="t2">per tooth</text></g>
+        <g><rect x="376" y="252" width="166" height="58" rx="13" fill="url(#ng)" stroke="#ffa057" stroke-opacity=".45" stroke-width="1.2"/><rect x="388" y="267" width="28" height="28" rx="8" fill="#ffa057" fill-opacity=".13"/><g transform="translate(395,274) scale(.58)" fill="none" stroke="#ffa057" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></g><text x="428" y="278" class="t1">Clinician viewer</text><text x="428" y="294" class="t2">review · edit</text></g>
+        <g><rect x="192" y="252" width="166" height="58" rx="13" fill="url(#ng)" stroke="#d7a6ff" stroke-opacity=".45" stroke-width="1.2"/><rect x="204" y="267" width="28" height="28" rx="8" fill="#d7a6ff" fill-opacity=".13"/><g transform="translate(211,274) scale(.58)" fill="none" stroke="#d7a6ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 00-2 2v14a2 2 0 002 2h12a2 2 0 002-2V9zM14 3v6h6M8 13h8M8 17h5"/></g><text x="244" y="278" class="t1">Plan + report</text><text x="244" y="294" class="t2">per patient</text></g>
+        <g><rect x="8" y="252" width="166" height="58" rx="13" fill="url(#ng)" stroke="#8ec2ff" stroke-opacity=".45" stroke-width="1.2"/><rect x="20" y="267" width="28" height="28" rx="8" fill="#8ec2ff" fill-opacity=".13"/><g transform="translate(27,274) scale(.58)" fill="none" stroke="#8ec2ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a5 5 0 007 0l3-3a5 5 0 00-7-7l-1 1M14 10a5 5 0 00-7 0l-3 3a5 5 0 007 7l1-1"/></g><text x="60" y="278" class="t1">Partner system</text><text x="60" y="294" class="t2">export back</text></g>
+        <g><rect x="8" y="141" width="166" height="58" rx="13" fill="url(#ng)" stroke="#ffa057" stroke-opacity=".45" stroke-width="1.2"/><rect x="20" y="156" width="28" height="28" rx="8" fill="#ffa057" fill-opacity=".13"/><g transform="translate(27,163) scale(.58)" fill="none" stroke="#ffa057" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></g><text x="60" y="167" class="t1">Chairside</text><text x="60" y="183" class="t2">shown to the patient</text></g>
+        <text x="370.0" y="176.0" text-anchor="middle" style="font-size:40px;font-weight:800;fill:#eef1f3;letter-spacing:-1.4px">~3,000</text>
+        <text x="370.0" y="200.0" text-anchor="middle" class="t3">X-RAYS A DAY, END TO END</text></svg></div>
+      </div>
+    </div>
 
-      <div class="role">
-        <div class="role-header">
-          <span class="role-title">Founding Software Engineer — <a href="https://adra.ai" target="_blank" class="role-company">Adravision</a></span>
-          <span class="role-dates">Dec 2021 &ndash; Dec 2024</span>
-        </div>
-        <p class="role-sub">Employee #2, joined at seed stage; sole infrastructure engineer as the platform grew to 100 clinics.</p>
+    <!-- 02 migration -->
+    <div class="work flip rv">
+      <div class="wt">
+        <div class="no"><span>02</span>Infrastructure</div>
+        <h3>GCP → AWS migration</h3>
+        <p>I re-architected the company's platform and moved it onto ECS Fargate, RDS and S3, all defined in Pulumi. There was no extended downtime and no data loss, and the new infrastructure scaled cleanly from a handful of clinics to 100.</p>
         <ul>
-          <li><strong>Architected and built the entire backend from zero</strong> — delivered the Django services and PostgreSQL data layer the product runs on, taking the company from no platform to serving its first clinics</li>
-          <li><strong>Designed the multi-tenant clinical data model</strong> — the schema for patients, radiographs, diagnoses and treatment plans, with the tenant isolation the whole platform still runs on</li>
-          <li><strong>Owned deployments and infrastructure end-to-end</strong> — 100% of CI/CD and cloud infrastructure; shipped ML to production via Modal and BentoML</li>
-          <li><strong>Established the engineering foundations</strong> — IaC, deploy process and testing — that kept the platform shippable as it grew and that the team still builds on today</li>
-          <li><strong>Designed and orchestrated a full GCP → AWS migration</strong> single-handedly — re-architected and re-platformed onto ECS Fargate, S3 and RDS with zero extended downtime and zero data loss, onto infrastructure that scaled cleanly from a handful of clinics to 100</li>
+          <li>Designed and orchestrated end to end</li>
+          <li>Every resource defined as code in Pulumi</li>
+          <li>Cut over with the platform live</li>
         </ul>
+        <div class="legend"><span class="ch cinf">Infrastructure</span><span class="ch cbe">Backend</span></div>
       </div>
+      <div class="film"><div class="wbar"><span class="wd"><i></i><i></i><i></i></span><span class="wt1">Migrated in Pulumi, zero data loss</span></div>
+        <div class="dgs"><svg viewBox="0 0 720 360" class="dg" role="img" aria-label="Diagram: platform moved from GCP to AWS in six phases">
+          <rect width="720" height="360" fill="#0a0a0b"/>
+          <!-- GCP -->
+          <rect x="24" y="30" width="196" height="160" rx="12" fill="#0f1215" stroke="#3a424c" stroke-dasharray="5 5"/>
+          <text x="44" y="58" class="t3">BEFORE · GCP</text>
+          <g opacity=".55">
+            <rect x="44" y="74" width="156" height="30" rx="7" fill="#161a1f" stroke="#2a3038"/><text x="58" y="94" class="t2">Cloud Run</text>
+            <rect x="44" y="110" width="156" height="30" rx="7" fill="#161a1f" stroke="#2a3038"/><text x="58" y="130" class="t2">Cloud SQL</text>
+            <rect x="44" y="146" width="156" height="30" rx="7" fill="#161a1f" stroke="#2a3038"/><text x="58" y="166" class="t2">Cloud Storage</text>
+          </g>
+          <!-- arrow -->
+          <path d="M232 110 H378" stroke="#f2c25b" stroke-width="2" class="flow" fill="none"/>
+          <path d="M372 103 L382 110 L372 117" fill="none" stroke="#f2c25b" stroke-width="2"/>
+          <text x="305" y="98" text-anchor="middle" class="t2">migrate</text>
+          <!-- AWS -->
+          <rect x="392" y="30" width="304" height="160" rx="12" fill="#14110a" stroke="#f2c25b" stroke-width="1.5"/>
+          <text x="412" y="58" class="t3" style="fill:#f2c25b">AFTER · AWS</text>
+          <g>
+            <rect x="412" y="74" width="126" height="30" rx="7" fill="#1b170c" stroke="#5a4a22"/><text x="426" y="94" class="t1" style="font-size:12px">ECS Fargate</text>
+            <rect x="550" y="74" width="126" height="30" rx="7" fill="#1b170c" stroke="#5a4a22"/><text x="564" y="94" class="t1" style="font-size:12px">RDS PostgreSQL</text>
+            <rect x="412" y="110" width="126" height="30" rx="7" fill="#1b170c" stroke="#5a4a22"/><text x="426" y="130" class="t1" style="font-size:12px">S3</text>
+            <rect x="550" y="110" width="126" height="30" rx="7" fill="#1b170c" stroke="#5a4a22"/><text x="564" y="130" class="t1" style="font-size:12px">ALB · ACM</text>
+            <rect x="412" y="146" width="126" height="30" rx="7" fill="#1b170c" stroke="#5a4a22"/><text x="426" y="166" class="t1" style="font-size:12px">Secrets Manager</text>
+            <rect x="550" y="146" width="126" height="30" rx="7" fill="#1b170c" stroke="#5a4a22"/><text x="564" y="166" class="t1" style="font-size:12px">CloudWatch</text>
+          </g>
+          <text x="696" y="210" text-anchor="end" class="t2">defined in Pulumi</text>
+          <!-- phases -->
+          <line x1="70" y1="262" x2="650" y2="262" stroke="#2a3038" stroke-width="2"/>
+          <line x1="70" y1="262" x2="650" y2="262" stroke="#f2c25b" stroke-width="2" stroke-dasharray="580" stroke-dashoffset="580"><animate attributeName="stroke-dashoffset" values="580;0;0" keyTimes="0;.75;1" dur="6s" repeatCount="indefinite"/></line>
+          <g>
+            <circle cx="70" cy="262" r="13" fill="#0a0a0b" stroke="#f2c25b" stroke-width="2"/><text x="70" y="267" text-anchor="middle" class="t1" style="font-size:12px">1</text>
+            <circle cx="186" cy="262" r="13" fill="#0a0a0b" stroke="#f2c25b" stroke-width="2"/><text x="186" y="267" text-anchor="middle" class="t1" style="font-size:12px">2</text>
+            <circle cx="302" cy="262" r="13" fill="#0a0a0b" stroke="#f2c25b" stroke-width="2"/><text x="302" y="267" text-anchor="middle" class="t1" style="font-size:12px">3</text>
+            <circle cx="418" cy="262" r="13" fill="#0a0a0b" stroke="#f2c25b" stroke-width="2"/><text x="418" y="267" text-anchor="middle" class="t1" style="font-size:12px">4</text>
+            <circle cx="534" cy="262" r="13" fill="#0a0a0b" stroke="#f2c25b" stroke-width="2"/><text x="534" y="267" text-anchor="middle" class="t1" style="font-size:12px">5</text>
+            <circle cx="650" cy="262" r="13" fill="#f2c25b" stroke="#f2c25b" stroke-width="2"/><text x="650" y="267" text-anchor="middle" style="font-size:12px;font-weight:800;fill:#1a1405">6</text>
+          </g>
+          <g text-anchor="middle">
+            <text x="70" y="296" class="t1" style="font-size:12px">Audit</text><text x="70" y="312" class="t2">map every service</text>
+            <text x="186" y="296" class="t1" style="font-size:12px">Codify</text><text x="186" y="312" class="t2">Pulumi IaC</text>
+            <text x="302" y="296" class="t1" style="font-size:12px">Replicate</text><text x="302" y="312" class="t2">data + images</text>
+            <text x="418" y="296" class="t1" style="font-size:12px">Verify</text><text x="418" y="312" class="t2">side by side</text>
+            <text x="534" y="296" class="t1" style="font-size:12px">Cut over</text><text x="534" y="312" class="t2">DNS switch</text>
+            <text x="650" y="296" class="t1" style="font-size:12px">Retire</text><text x="650" y="312" class="t2">GCP shut down</text>
+          </g>
+        </svg></div>
+      </div>
+    </div>
 
-      <div class="role">
-        <div class="role-header">
-          <span class="role-title">Backend Engineer Intern — <a href="https://500.co" target="_blank" class="role-company">500 Startups</a></span>
-          <span class="role-dates">Jun &ndash; Sep 2021</span>
-        </div>
+    <!-- 03 pipeline -->
+    <div class="work rv">
+      <div class="wt">
+        <div class="no"><span>03</span>Delivery</div>
+        <h3>A pipeline a one-person team can trust</h3>
+        <p>Every change goes through pre-commit checks, GitLab CI and Playwright end-to-end tests before Pulumi and ECS roll it out. Sentry, CloudWatch and PostHog watch production, so I ship every quarter without extended downtime.</p>
         <ul>
-          <li><strong>Developed internal data tooling</strong> — no-SQL query tools that let the Data team pull investment data without writing SQL, plus serverless GCP pipelines that automated manual data work</li>
-          <li><strong>Proposed an ML approach</strong> for predicting investment outcomes — initiative beyond the intern scope</li>
+          <li>Gated at commit, at CI and at end-to-end tests</li>
+          <li>Infrastructure changes ship through the same pipeline</li>
+          <li>Errors, infra metrics and product analytics in one view</li>
         </ul>
+        <div class="legend"><span class="ch cinf">Infrastructure</span><span class="ch cfe">Frontend</span><span class="ch cbe">Backend</span></div>
       </div>
-
-    </section>
-
-    <!-- Skills -->
-    <section id="skills">
-      <p class="section-title">Skills</p>
-      <div class="skills-list">
-        <div class="skill-row"><span class="skill-label">Backend</span><span class="skill-val">Python Django, Ruby on Rails, PostgreSQL, REST APIs</span></div>
-        <div class="skill-row"><span class="skill-label">Frontend</span><span class="skill-val">React, TypeScript, JavaScript</span></div>
-        <div class="skill-row"><span class="skill-label">Cloud</span><span class="skill-val">AWS (ECS Fargate, RDS, S3, Lambda, IAM, Auto Scaling, ALB, CloudWatch), GCP</span></div>
-        <div class="skill-row"><span class="skill-label">DevOps &amp; IaC</span><span class="skill-val">Pulumi, Terraform, Docker, GitLab CI/CD, GitHub Actions, Playwright E2E, Pre-commit</span></div>
-        <div class="skill-row"><span class="skill-label">Data &amp; ML</span><span class="skill-val">Modal, BentoML, ML model serving, Image processing (OpenCV), Data pipelines</span></div>
-        <div class="skill-row"><span class="skill-label">Practices</span><span class="skill-val">System design, Microservices, Cloud migration, Third-party &amp; partner integrations, API design, Security, Observability (Sentry, CloudWatch, PostHog), Code review, AI-assisted development (Claude)</span></div>
+      <div class="film"><div class="wbar"><span class="wd"><i></i><i></i><i></i></span><span class="wt1">Every merge gated, tested, deployed</span></div>
+        <div class="dgs"><svg viewBox="0 0 720 270" class="dg" role="img" aria-label="Diagram: commit, pre-commit, CI build, end-to-end tests, Pulumi, ECS deploy, monitored by Sentry, CloudWatch and PostHog">
+          <rect width="720" height="270" fill="#0a0a0b"/>
+          <text x="24" y="40" class="t3">OBSERVABILITY</text>
+          <g>
+            <rect x="24" y="54" width="208" height="44" rx="10" fill="#1a1016" stroke="#ff8fb1" stroke-width="1.3"/><circle cx="44" cy="76" r="4" fill="#ff8fb1"/><text x="56" y="73" class="t1">Sentry</text><text x="56" y="89" class="t2">errors</text>
+            <rect x="256" y="54" width="208" height="44" rx="10" fill="#14110a" stroke="#f2c25b" stroke-width="1.3"/><circle cx="276" cy="76" r="4" fill="#f2c25b"/><text x="288" y="73" class="t1">CloudWatch</text><text x="288" y="89" class="t2">infra metrics</text>
+            <rect x="488" y="54" width="208" height="44" rx="10" fill="#141020" stroke="#ffa057" stroke-width="1.3"/><circle cx="508" cy="76" r="4" fill="#ffa057"/><text x="520" y="73" class="t1">PostHog</text><text x="520" y="89" class="t2">product analytics</text>
+          </g>
+          <path d="M128 98 V120 H646 V160" fill="none" stroke="#3a424c" class="flow" stroke-width="1.5"/>
+          <path d="M360 98 V120" stroke="#3a424c" stroke-width="1.5"/>
+          <path d="M592 98 V120" stroke="#3a424c" stroke-width="1.5"/>
+          <!-- stages -->
+          <g id="stages">
+            <path id="rail" d="M70 196 H650" stroke="#2a3038" stroke-width="2"/>
+          </g>
+          <g>
+            <rect x="12" y="164" width="104" height="64" rx="10" fill="#111418" stroke="#3a424c"/><text x="26" y="190" class="t1">Commit</text><text x="26" y="208" class="t2">GitLab</text>
+            <rect x="128" y="164" width="104" height="64" rx="10" fill="#111418" stroke="#3a424c"/><text x="142" y="190" class="t1">Pre-commit</text><text x="142" y="208" class="t2">lint · checks</text>
+            <rect x="244" y="164" width="104" height="64" rx="10" fill="#111418" stroke="#3a424c"/><text x="258" y="190" class="t1">CI build</text><text x="258" y="208" class="t2">GitLab CI</text>
+            <rect x="360" y="164" width="104" height="64" rx="10" fill="#141020" stroke="#ffa057" stroke-width="1.3"/><text x="374" y="190" class="t1">E2E tests</text><text x="374" y="208" class="t2">Playwright</text>
+            <rect x="476" y="164" width="104" height="64" rx="10" fill="#14110a" stroke="#f2c25b" stroke-width="1.3"/><text x="490" y="190" class="t1">Infra</text><text x="490" y="208" class="t2">Pulumi up</text>
+            <rect x="592" y="164" width="116" height="64" rx="10" fill="#0f2422" stroke="#3fd0c4" stroke-width="1.6"/><text x="606" y="190" class="t1">Deploy</text><text x="606" y="208" class="t2">ECS Fargate</text>
+          </g>
+          <g fill="#3fd0c4">
+            <circle cx="116" cy="164" r="7" stroke="#0a0a0b" stroke-width="2"/><circle cx="232" cy="164" r="7" stroke="#0a0a0b" stroke-width="2"/><circle cx="348" cy="164" r="7" stroke="#0a0a0b" stroke-width="2"/><circle cx="464" cy="164" r="7" stroke="#0a0a0b" stroke-width="2"/><circle cx="580" cy="164" r="7" stroke="#0a0a0b" stroke-width="2"/>
+          </g>
+          <g stroke="#0a0a0b" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M113.5 164 l2 2 l3.5-4"/><path d="M229.5 164 l2 2 l3.5-4"/><path d="M345.5 164 l2 2 l3.5-4"/><path d="M461.5 164 l2 2 l3.5-4"/><path d="M577.5 164 l2 2 l3.5-4"/>
+          </g>
+          <circle r="5" fill="#3fd0c4"><animateMotion dur="4s" repeatCount="indefinite" path="M64 240 H656"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.92;1" dur="4s" repeatCount="indefinite"/></circle>
+          <path d="M64 240 H656" stroke="#1f242b" stroke-width="2"/>
+          
+        </svg></div>
       </div>
-    </section>
+    </div>
 
-    <!-- Education -->
-    <section id="education">
-      <p class="section-title">Education</p>
-
-      <div class="edu-item">
-        <div class="edu-header">
-          <h3>Bachelor of Computer Science (Data Science)</h3>
-          <span class="role-dates">2019 &ndash; 2021</span>
-        </div>
-        <p class="school">Monash University Malaysia</p>
-        <p class="detail">WAM 82 · CGPA 3.9</p>
+    <!-- 04 integrations -->
+    <div class="work flip rv">
+      <div class="wt">
+        <div class="no"><span>04</span>Integrations</div>
+        <h3>One model, many systems</h3>
+        <p>Several management systems map onto one internal model. That lets the product sit inside partner software, so clinics adopt it without leaving the tools they already use.</p>
+        <ul>
+          <li>Each new system plugs into the same internal model</li>
+          <li>The product runs embedded inside partner systems</li>
+          <li>Export contracts send results back out</li>
+        </ul>
+        <div class="legend"><span class="ch cint">Integrations</span><span class="ch cbe">Backend</span></div>
       </div>
-
-      <div class="edu-item">
-        <div class="edu-header">
-          <h3>Cambridge A-Levels</h3>
-          <span class="role-dates">2017 &ndash; 2018</span>
-        </div>
-        <p class="school">Methodist College Kuala Lumpur</p>
+      <div class="film"><div class="wbar"><span class="wd"><i></i><i></i><i></i></span><span class="wt1">Many systems in, one model, results out</span></div>
+        <div class="dgs"><svg viewBox="0 0 720 340" class="dg" role="img" aria-label="Diagram: a desktop uploader, management systems and partner webhooks feed one internal model, which feeds embedded partner systems, reports and export contracts">
+          <rect width="720" height="340" fill="#0a0a0b"/>
+          <text x="24" y="34" class="t3">INBOUND</text>
+          <text x="696" y="34" text-anchor="end" class="t3">OUTBOUND</text>
+          <!-- curves -->
+          <g fill="none" stroke-width="1.6">
+            <path d="M196 82 C270 82 260 170 286 170" stroke="#8ec2ff" class="flow"/>
+            <path d="M196 170 H286" stroke="#8ec2ff" class="flow"/>
+            <path d="M196 258 C270 258 260 170 286 170" stroke="#8ec2ff" class="flow"/>
+            <path d="M434 170 C460 170 450 82 524 82" stroke="#d7a6ff" class="flow"/>
+            <path d="M434 170 H524" stroke="#d7a6ff" class="flow"/>
+            <path d="M434 170 C460 170 450 258 524 258" stroke="#d7a6ff" class="flow"/>
+          </g>
+          <!-- left -->
+          <g>
+            <rect x="30" y="60" width="166" height="46" rx="10" fill="#0f1620" stroke="#8ec2ff" stroke-width="1.3"/><text x="46" y="80" class="t1">Desktop uploader</text><text x="46" y="96" class="t2">X-rays off clinic PCs</text>
+            <rect x="24" y="142" width="166" height="46" rx="10" fill="#0f1620" stroke="#2b4560" stroke-width="1"/>
+            <rect x="30" y="148" width="166" height="46" rx="10" fill="#0f1620" stroke="#8ec2ff" stroke-width="1.3"/><text x="46" y="168" class="t1">Management systems</text><text x="46" y="184" class="t2">multiple vendors</text>
+            <rect x="30" y="236" width="166" height="46" rx="10" fill="#0f1620" stroke="#8ec2ff" stroke-width="1.3"/><text x="46" y="256" class="t1">Partner webhooks</text><text x="46" y="272" class="t2">events pushed in</text>
+          </g>
+          <!-- hub -->
+          <rect x="286" y="118" width="148" height="104" rx="18" fill="#0f2422" stroke="#3fd0c4" stroke-width="2"/>
+          <rect x="278" y="110" width="164" height="120" rx="22" fill="none" stroke="#3fd0c4" stroke-opacity=".25"/>
+          <text x="360" y="160" text-anchor="middle" class="t1" style="font-size:14px;font-weight:700">One internal model</text>
+          <text x="360" y="180" text-anchor="middle" class="t2">patients · X-rays</text>
+          <text x="360" y="196" text-anchor="middle" class="t2">findings · plans</text>
+          <!-- right -->
+          <g>
+            <rect x="524" y="60" width="172" height="46" rx="10" fill="#1a1424" stroke="#d7a6ff" stroke-width="1.3"/><text x="540" y="80" class="t1">Embedded in partners</text><text x="540" y="96" class="t2">inside their software</text>
+            <rect x="524" y="148" width="172" height="46" rx="10" fill="#1a1424" stroke="#d7a6ff" stroke-width="1.3"/><text x="540" y="168" class="t1">Reports and plans</text><text x="540" y="184" class="t2">for patients</text>
+            <rect x="524" y="236" width="172" height="46" rx="10" fill="#1a1424" stroke="#d7a6ff" stroke-width="1.3"/><text x="540" y="256" class="t1">Export contracts</text><text x="540" y="272" class="t2">results pushed back</text>
+          </g>
+          <text x="360" y="318" text-anchor="middle" class="t2">Clinics adopt without leaving their existing software</text>
+        </svg></div>
       </div>
+    </div>
 
-      <div class="edu-item">
-        <div class="edu-header">
-          <h3>Full-Stack Web Development (Certified)</h3>
-          <span class="role-dates">2017</span>
-        </div>
-        <p class="school">Next Academy Kuala Lumpur</p>
-        <p class="detail">Intensive full-stack bootcamp — first hands-on shipping of web apps end to end.</p>
+    <!-- 05 right-sizing -->
+    <div class="work rv">
+      <div class="wt">
+        <div class="no"><span>05</span>Product</div>
+        <h3>One platform, every user</h3>
+        <p>On the same data I built an app for each person around an X-ray: the clinician reviewing it, the owner running the clinic, the patient it belongs to, the insurer processing the claim, and my own team keeping it all running.</p>
+        <ul>
+          <li>Clinician viewer, owner dashboard and patient app</li>
+          <li>Insurance claim narratives with CDT codes, X-rays attached</li>
+          <li>Internal console for customers and model review</li>
+        </ul>
+        <div class="legend"><span class="ch cfe">Frontend</span><span class="ch cbe">Backend</span><span class="ch cint">Integrations</span></div>
       </div>
-
-      <div class="edu-item">
-        <div class="edu-header">
-          <h3>Malaysian Certificate of Education (SPM)</h3>
-          <span class="role-dates">2012 &ndash; 2016</span>
-        </div>
-        <p class="school">Methodist Boys' School Kuala Lumpur</p>
+      <div class="film"><div class="wbar"><span class="wd"><i></i><i></i><i></i></span><span class="wt1">Five apps on one source of truth</span></div>
+        <div class="dgs"><svg viewBox="0 0 720 336" class="dg" role="img" aria-label="Diagram: one platform on top; below it, in the clinic, a clinician viewer, owner dashboard and patient app, and behind the scenes, insurance claims and an internal console">
+          <defs><linearGradient id="ng7" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#171b21"/><stop offset="1" stop-color="#111418"/></linearGradient></defs>
+          <rect width="720" height="336" fill="#0a0a0b"/>
+          <rect x="20" y="20" width="680" height="56" rx="14" fill="#0f2422" stroke="#3fd0c4" stroke-width="1.6"/>
+          <text x="40" y="45" class="t1" style="font-size:14px;font-weight:700">One platform</text>
+          <text x="40" y="62" class="t2">one data model under every app</text>
+          <text x="680" y="53" text-anchor="end" class="t2">patients · X-rays · findings · plans · claims</text>
+          <path d="M195 76 V104" stroke="#3fd0c4" stroke-width="1.6" fill="none" class="flow"/><circle cx="195" cy="76" r="3.5" fill="#3fd0c4"/><circle cx="195" cy="104" r="3.5" fill="#3fd0c4"/><path d="M541 76 V104" stroke="#3fd0c4" stroke-width="1.6" fill="none" class="flow"/><circle cx="541" cy="76" r="3.5" fill="#3fd0c4"/><circle cx="541" cy="104" r="3.5" fill="#3fd0c4"/>
+          <rect x="20" y="104" width="350" height="212" rx="14" fill="#0d0f12" stroke="#1c2027"/><text x="36" y="128" class="t3">IN THE CLINIC</text><rect x="382" y="104" width="318" height="212" rx="14" fill="#0d0f12" stroke="#1c2027"/><text x="398" y="128" class="t3">BEHIND THE SCENES</text><g><rect x="32" y="142.0" width="326" height="48.666666666666664" rx="11" fill="url(#ng7)" stroke="#ffa057" stroke-opacity=".45" stroke-width="1.1"/><rect x="44" y="152.33333333333334" width="28" height="28" rx="8" fill="#ffa057" fill-opacity=".13"/><g transform="translate(51,159.33333333333334) scale(.58)" fill="none" stroke="#ffa057" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></g><text x="84" y="163.33333333333334" class="t1">Clinician viewer</text><text x="84" y="179.33333333333334" class="t2">findings, charts and plans for dentists</text></g><g><rect x="32" y="198.66666666666666" width="326" height="48.666666666666664" rx="11" fill="url(#ng7)" stroke="#ffa057" stroke-opacity=".45" stroke-width="1.1"/><rect x="44" y="209.0" width="28" height="28" rx="8" fill="#ffa057" fill-opacity=".13"/><g transform="translate(51,216.0) scale(.58)" fill="none" stroke="#ffa057" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V11M10 20V5M16 20v-6M21 20H3"/></g><text x="84" y="220.0" class="t1">Owner dashboard</text><text x="84" y="236.0" class="t2">clinic performance at a glance</text></g><g><rect x="32" y="255.33333333333331" width="326" height="48.666666666666664" rx="11" fill="url(#ng7)" stroke="#ffa057" stroke-opacity=".45" stroke-width="1.1"/><rect x="44" y="265.66666666666663" width="28" height="28" rx="8" fill="#ffa057" fill-opacity=".13"/><g transform="translate(51,272.66666666666663) scale(.58)" fill="none" stroke="#ffa057" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></g><text x="84" y="276.66666666666663" class="t1">Patient app</text><text x="84" y="292.66666666666663" class="t2">their own records and visits</text></g><g><rect x="394" y="142.0" width="294" height="77.0" rx="11" fill="url(#ng7)" stroke="#8ec2ff" stroke-opacity=".45" stroke-width="1.1"/><rect x="406" y="166.5" width="28" height="28" rx="8" fill="#8ec2ff" fill-opacity=".13"/><g transform="translate(413,173.5) scale(.58)" fill="none" stroke="#8ec2ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></g><text x="446" y="177.5" class="t1">Insurance claims</text><text x="446" y="193.5" class="t2">CDT-coded narratives, X-rays attached</text></g><g><rect x="394" y="227.0" width="294" height="77.0" rx="11" fill="url(#ng7)" stroke="#d7a6ff" stroke-opacity=".45" stroke-width="1.1"/><rect x="406" y="251.5" width="28" height="28" rx="8" fill="#d7a6ff" fill-opacity=".13"/><g transform="translate(413,258.5) scale(.58)" fill="none" stroke="#d7a6ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></g><text x="446" y="262.5" class="t1">Internal console</text><text x="446" y="278.5" class="t2">customers and model review for my team</text></g>
+        </svg></div>
       </div>
-    </section>
+    </div>
 
-    <!-- Leadership & Activities -->
-    <section id="leadership">
-      <p class="section-title">Leadership &amp; Achievements</p>
-
-      <div class="role">
-        <div class="role-header">
-          <span class="role-title">Tech Lead — Google Developer Student Club, Monash</span>
-          <span class="role-dates">2019 &ndash; 2021</span>
-        </div>
-        <p class="ach">Led the web-development track as a pioneer member; ran Google Cloud Study Jams as a Quest Facilitator.</p>
+    <div class="work flip rv">
+      <div class="wt">
+        <div class="no"><span>06</span>Cost</div>
+        <h3>Five services down to one</h3>
+        <p>I consolidated five per-integration microservices into one service and removed four redundant load balancers and the idle compute that ran around the clock. The result was a lower monthly AWS bill and one deploy instead of five.</p>
+        <ul>
+          <li>Five services became one</li>
+          <li>Four load balancers removed</li>
+          <li>Compute scales with load instead of idling</li>
+        </ul>
+        <div class="legend"><span class="ch cinf">Infrastructure</span><span class="ch cint">Integrations</span></div>
       </div>
-
-      <div class="role">
-        <div class="role-header">
-          <span class="role-title">President — MBSSKL Scrabble Club</span>
-          <span class="role-dates">2014 &ndash; 2016</span>
-        </div>
-        <p class="ach">Founded the club (President 2016, VP 2015); represented <strong>Malaysia at the WESPA World Youth Scrabble Championship</strong> (Perth) and organized the 1st MBSSKL Scrabble Open.</p>
+      <div class="film"><div class="wbar"><span class="wd"><i></i><i></i><i></i></span><span class="wt1">Five services and load balancers down to one</span></div>
+        <div class="dgs"><svg viewBox="0 0 720 340" class="dg" role="img" aria-label="Diagram: before, five integrations each with its own load balancer and an always-on service; after, one load balancer in front of one service that runs every integration on tasks that scale with load">
+          <rect width="720" height="340" fill="#0a0a0b"/>
+          <text x="20" y="32" class="t3">BEFORE</text>
+          <rect x="20" y="46" width="46" height="28" rx="7" fill="#121519" stroke="#2a3038"/><text x="43" y="64" text-anchor="middle" class="t2" style="font-weight:700">LB</text><path d="M66 60 H80" stroke="#2a3038"/><rect x="80" y="46" width="150" height="28" rx="7" fill="#121519" stroke="#2a3038"/><text x="92" y="64" class="t2" style="fill:#aab2bb">Integration A</text><rect x="238" y="51" width="70" height="18" rx="9" fill="#1a1d22"/><circle cx="249" cy="60" r="3" fill="#6f7883"/><text x="257" y="64" class="t2" style="font-size:10px">idle 24/7</text>
+          <rect x="20" y="84" width="46" height="28" rx="7" fill="#121519" stroke="#2a3038"/><text x="43" y="102" text-anchor="middle" class="t2" style="font-weight:700">LB</text><path d="M66 98 H80" stroke="#2a3038"/><rect x="80" y="84" width="150" height="28" rx="7" fill="#121519" stroke="#2a3038"/><text x="92" y="102" class="t2" style="fill:#aab2bb">Integration B</text><rect x="238" y="89" width="70" height="18" rx="9" fill="#1a1d22"/><circle cx="249" cy="98" r="3" fill="#6f7883"/><text x="257" y="102" class="t2" style="font-size:10px">idle 24/7</text>
+          <rect x="20" y="122" width="46" height="28" rx="7" fill="#121519" stroke="#2a3038"/><text x="43" y="140" text-anchor="middle" class="t2" style="font-weight:700">LB</text><path d="M66 136 H80" stroke="#2a3038"/><rect x="80" y="122" width="150" height="28" rx="7" fill="#121519" stroke="#2a3038"/><text x="92" y="140" class="t2" style="fill:#aab2bb">Integration C</text><rect x="238" y="127" width="70" height="18" rx="9" fill="#1a1d22"/><circle cx="249" cy="136" r="3" fill="#6f7883"/><text x="257" y="140" class="t2" style="font-size:10px">idle 24/7</text>
+          <rect x="20" y="160" width="46" height="28" rx="7" fill="#121519" stroke="#2a3038"/><text x="43" y="178" text-anchor="middle" class="t2" style="font-weight:700">LB</text><path d="M66 174 H80" stroke="#2a3038"/><rect x="80" y="160" width="150" height="28" rx="7" fill="#121519" stroke="#2a3038"/><text x="92" y="178" class="t2" style="fill:#aab2bb">Integration D</text><rect x="238" y="165" width="70" height="18" rx="9" fill="#1a1d22"/><circle cx="249" cy="174" r="3" fill="#6f7883"/><text x="257" y="178" class="t2" style="font-size:10px">idle 24/7</text>
+          <rect x="20" y="198" width="46" height="28" rx="7" fill="#121519" stroke="#2a3038"/><text x="43" y="216" text-anchor="middle" class="t2" style="font-weight:700">LB</text><path d="M66 212 H80" stroke="#2a3038"/><rect x="80" y="198" width="150" height="28" rx="7" fill="#121519" stroke="#2a3038"/><text x="92" y="216" class="t2" style="fill:#aab2bb">Integration E</text><rect x="238" y="203" width="70" height="18" rx="9" fill="#1a1d22"/><circle cx="249" cy="212" r="3" fill="#6f7883"/><text x="257" y="216" class="t2" style="font-size:10px">idle 24/7</text>
+          <path d="M318 140 H362" stroke="#3fd0c4" stroke-width="1.6" fill="none" class="flow"/><path d="M356 134 L364 140 L356 146" stroke="#3fd0c4" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="380" y="32" class="t3" style="fill:#3fd0c4">AFTER</text>
+          <rect x="380" y="122" width="46" height="36" rx="8" fill="#0f2422" stroke="#3fd0c4" stroke-width="1.4"/><text x="403" y="144.5" text-anchor="middle" class="t1" style="font-size:12px">LB</text><path d="M426 140 H440" stroke="#3fd0c4" stroke-width="1.4"/>
+          <rect x="440" y="46" width="260" height="180" rx="14" fill="#0f2422" stroke="#3fd0c4" stroke-width="1.8"/><text x="456" y="70" class="t1" style="font-size:14px;font-weight:700">One service</text><text x="456" y="87" class="t2">every integration, one codebase</text>
+          <rect x="456" y="100" width="40" height="28" rx="7" fill="#132e2b" stroke="#3fd0c4" stroke-opacity=".45"/><text x="476" y="118.5" text-anchor="middle" class="t1" style="font-size:12px;fill:#bff3ec">A</text>
+          <rect x="502" y="100" width="40" height="28" rx="7" fill="#132e2b" stroke="#3fd0c4" stroke-opacity=".45"/><text x="522" y="118.5" text-anchor="middle" class="t1" style="font-size:12px;fill:#bff3ec">B</text>
+          <rect x="548" y="100" width="40" height="28" rx="7" fill="#132e2b" stroke="#3fd0c4" stroke-opacity=".45"/><text x="568" y="118.5" text-anchor="middle" class="t1" style="font-size:12px;fill:#bff3ec">C</text>
+          <rect x="594" y="100" width="40" height="28" rx="7" fill="#132e2b" stroke="#3fd0c4" stroke-opacity=".45"/><text x="614" y="118.5" text-anchor="middle" class="t1" style="font-size:12px;fill:#bff3ec">D</text>
+          <rect x="640" y="100" width="40" height="28" rx="7" fill="#132e2b" stroke="#3fd0c4" stroke-opacity=".45"/><text x="660" y="118.5" text-anchor="middle" class="t1" style="font-size:12px;fill:#bff3ec">E</text>
+          <path d="M456 144 H684" stroke="#3fd0c4" stroke-opacity=".18"/><text x="456" y="164" class="t2">tasks scale with load</text>
+          <rect x="456" y="176" width="44" height="34" rx="7" fill="#3fd0c4" fill-opacity=".35" stroke="#3fd0c4" stroke-opacity=".6"/>
+          <rect x="508" y="176" width="44" height="34" rx="7" fill="#3fd0c4" fill-opacity=".35" stroke="#3fd0c4" stroke-opacity=".6"/>
+          <rect x="560" y="176" width="44" height="34" rx="7" fill="#3fd0c4" fill-opacity="0" stroke="#3fd0c4" stroke-opacity=".6" stroke-dasharray="3 3"/>
+          <text x="618" y="197" class="t2" style="fill:#3fd0c4">+ on demand</text>
+          <rect x="20" y="252" width="680" height="68" rx="14" fill="#0d0f12" stroke="#1c2027"/>
+          <text x="40" y="284" class="t1" style="font-size:16px;font-weight:700;fill:#3fd0c4">5 → 1</text><text x="40" y="304" class="t2">load balancers</text>
+          <path d="M190 266 V306" stroke="#1c2027"/>
+          <text x="210" y="284" class="t1" style="font-size:16px;font-weight:700;fill:#3fd0c4">5 → 1</text><text x="210" y="304" class="t2">services</text>
+          <path d="M360 266 V306" stroke="#1c2027"/>
+          <text x="380" y="284" class="t1" style="font-size:16px;font-weight:700;fill:#3fd0c4">5 → 1</text><text x="380" y="304" class="t2">deploys</text>
+          <path d="M530 266 V306" stroke="#1c2027"/>
+          <text x="550" y="284" class="t1" style="font-size:16px;font-weight:700;fill:#3fd0c4">24/7 → auto</text><text x="550" y="304" class="t2">compute</text>
+        </svg></div>
       </div>
+    </div>
+  </section>
 
-      <div class="role">
-        <div class="role-header">
-          <span class="role-title">Microsoft Coding Program — MBSSKL Leaderonomics Club</span>
-          <span class="role-dates">2012 &ndash; 2014</span>
-        </div>
-        <p class="ach">Built a website that was presented to <strong>U.S. President Barack Obama</strong> at the opening of the Malaysian Global Innovation &amp; Creativity Centre (MaGIC), 2014.</p>
-      </div>
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="sh"><h2>Experience</h2><span class="ln"></span></div>
 
-      <div class="role">
-        <div class="role-header">
-          <span class="role-title">Concert Band — 1st Kuala Lumpur Boys' Brigade Company</span>
-          <span class="role-dates">2012 &ndash; 2016</span>
-        </div>
-        <p class="ach">National Concert Band Champion (21st BB Pesta, 2014) and Gold Medalist (BB Concert Band Festival, 2013).</p>
-      </div>
-    </section>
+    <div class="role rv">
+      <div class="rh"><h4>Lead Software Engineer</h4><span class="dt">Dec 2024 — Present</span></div>
+      <div class="co"><a href="https://adra.ai" target="_blank" rel="noopener">Adravision</a> · AI dental diagnostics · 100 clinics · ~3,000 X-rays a day</div>
+      <ul>
+        <li><span><strong>Sole engineer</strong> owning and operating the full stack — React frontends, Django/PostgreSQL backend and AWS (Pulumi IaC) — keeping a platform of 100 clinics and 500 users daily, processing ~3,000 X-rays a day</span></li>
+        <li><span><strong>AI-augmented engineering</strong> — use Claude and LLM coding tools day-to-day to ship faster and harden security (AI-assisted code and security review), keeping a one-person team at a larger team&rsquo;s output</span></li>
+        <li><span><strong>Automated the build, test and deploy pipeline and instrumented the platform</strong> — GitLab CI/CD, Playwright E2E and pre-commit gates, plus Sentry, CloudWatch and PostHog for errors, infra metrics and product analytics — shipping features every quarter with zero extended downtime</span></li>
+        <li><span><strong>Secured a platform handling patient health data</strong>: encryption at rest and in transit, scoped IAM roles, secrets management and 2FA</span></li>
+        <li><span><strong>Engineered the integration layer end-to-end</strong> — connected to multiple management systems behind one internal model, embedded the product inside partner systems and shipped a desktop uploader that auto-syncs X-rays off clinic machines — so clinics adopt without leaving their existing software</span></li>
+        <li><span><strong>Forward-deployed on clinic and partner rollouts</strong> — tailored each onboarding to the client&rsquo;s existing systems and data: bespoke per-clinic configuration (tooth-numbering schemes, pixel calibration, report formats), hands-on production data migration, and export contracts to partner systems</span></li>
+        <li><span><strong>Right-sized an over-fragmented architecture</strong> — consolidated 5 per-integration microservices into one and eliminated 4 redundant load balancers and always-on idle compute, cutting monthly AWS spend while simplifying every deploy</span></li>
+        <li><span><strong>Built internal tooling for the product and ML teams</strong> — a cross-tenant admin console and model-review / annotation tools to manage customers, inspect diagnoses and validate model outputs across every clinic</span></li>
+      </ul>
+      <div class="rstack"><span class="k">Stack</span><div class="legend grp"><span class="g"><span class="ch cbe">Python Django</span><span class="ch cbe">PostgreSQL</span></span><span class="g"><span class="ch cfe">React</span><span class="ch cfe">TypeScript</span></span><span class="g"><span class="ch cinf">ECS Fargate</span><span class="ch cinf">RDS</span><span class="ch cinf">S3</span><span class="ch cinf">CloudWatch</span></span><span class="g"><span class="ch cops">Pulumi</span><span class="ch cops">GitLab CI/CD</span><span class="ch cops">Playwright</span></span><span class="g"><span class="ch cml">Modal</span><span class="ch cml">BentoML</span></span><span class="g"><span class="ch cint">Partner APIs</span><span class="ch cint">Webhooks</span><span class="ch cint">Sentry</span><span class="ch cint">PostHog</span><span class="ch cint">Claude</span></span></div></div>
+    </div>
 
-    <footer>
-      Justin Khor &copy; <script>document.write(new Date().getFullYear())</script>
-    </footer>
-  </body>
+    <div class="role rv">
+      <div class="rh"><h4>Founding Software Engineer</h4><span class="dt">Dec 2021 — Dec 2024</span></div>
+      <div class="co"><a href="https://adra.ai" target="_blank" rel="noopener">Adravision</a> · Employee #2, joined at seed stage</div>
+      <ul>
+        <li><span><strong>Architected and built the entire backend from zero</strong> — delivered the Django services and PostgreSQL data layer the product runs on, taking the company from no platform to serving its first clinics</span></li>
+        <li><span><strong>Designed the multi-tenant clinical data model</strong> — the schema for patients, radiographs, diagnoses and treatment plans, with the tenant isolation the whole platform still runs on</span></li>
+        <li><span><strong>Owned deployments and infrastructure end-to-end</strong> — 100% of CI/CD and cloud infrastructure; shipped ML to production via Modal and BentoML</span></li>
+        <li><span><strong>Established the engineering foundations</strong> — IaC, deploy process and testing — that kept the platform shippable as it grew and that the team still builds on today</span></li>
+        <li><span><strong>Designed and orchestrated a full GCP → AWS migration</strong> — re-architected and re-platformed onto ECS Fargate, S3 and RDS with zero extended downtime and zero data loss, onto infrastructure that scaled cleanly from a handful of clinics to 100</span></li>
+      </ul>
+      <div class="rstack"><span class="k">Stack</span><div class="legend grp"><span class="g"><span class="ch cbe">Python Django</span><span class="ch cbe">PostgreSQL</span><span class="ch cbe">REST APIs</span></span><span class="g"><span class="ch cinf">GCP</span><span class="ch cinf">AWS</span></span><span class="g"><span class="ch cops">Pulumi</span><span class="ch cops">Docker</span><span class="ch cops">GitLab CI/CD</span></span><span class="g"><span class="ch cml">Modal</span><span class="ch cml">BentoML</span><span class="ch cml">OpenCV</span></span></div></div>
+    </div>
+
+    <div class="role rv">
+      <div class="rh"><h4>Backend Engineer Intern</h4><span class="dt">Jun — Sep 2021</span></div>
+      <div class="co"><a href="https://500.co" target="_blank" rel="noopener">500 Startups</a> · Investments data team</div>
+      <ul>
+        <li><span><strong>Developed internal data tooling</strong> — no-SQL query tools that let the Data team pull investment data without writing SQL, plus serverless GCP pipelines that automated manual data work</span></li>
+        <li><span><strong>Proposed an ML approach</strong> for predicting investment outcomes — initiative beyond the intern scope</span></li>
+      </ul>
+      <div class="rstack"><span class="k">Stack</span><div class="legend grp"><span class="g"><span class="ch cbe">Python</span></span><span class="g"><span class="ch cinf">GCP serverless</span></span><span class="g"><span class="ch cml">Data pipelines</span><span class="ch cml">ML</span></span></div></div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="sh"><h2>Skills</h2><span class="ln"></span></div>
+    <div class="stack rv">
+      <div class="srow"><div class="lb"><i style="background:var(--be)"></i>Backend</div><div class="chips"><span class="ch cbe">Python Django</span><span class="ch cbe">Ruby on Rails</span><span class="ch cbe">PostgreSQL</span><span class="ch cbe">REST APIs</span></div></div>
+      <div class="srow"><div class="lb"><i style="background:var(--fe)"></i>Frontend</div><div class="chips"><span class="ch cfe">React</span><span class="ch cfe">TypeScript</span><span class="ch cfe">JavaScript</span></div></div>
+      <div class="srow"><div class="lb"><i style="background:var(--inf)"></i>Cloud</div><div class="chips"><span class="ch cinf">ECS Fargate</span><span class="ch cinf">RDS</span><span class="ch cinf">S3</span><span class="ch cinf">Lambda</span><span class="ch cinf">IAM</span><span class="ch cinf">Auto Scaling</span><span class="ch cinf">ALB</span><span class="ch cinf">CloudWatch</span><span class="ch cinf">GCP</span></div></div>
+      <div class="srow"><div class="lb"><i style="background:var(--ops)"></i>DevOps &amp; IaC</div><div class="chips"><span class="ch cops">Pulumi</span><span class="ch cops">Terraform</span><span class="ch cops">Docker</span><span class="ch cops">GitLab CI/CD</span><span class="ch cops">GitHub Actions</span><span class="ch cops">Playwright E2E</span><span class="ch cops">Pre-commit</span></div></div>
+      <div class="srow"><div class="lb"><i style="background:var(--ml)"></i>Data &amp; ML</div><div class="chips"><span class="ch cml">Modal</span><span class="ch cml">BentoML</span><span class="ch cml">ML model serving</span><span class="ch cml">Image processing (OpenCV)</span><span class="ch cml">Data pipelines</span></div></div>
+      <div class="srow"><div class="lb"><i style="background:var(--int)"></i>Practices</div><div class="chips"><span class="ch cint">System design</span><span class="ch cint">Microservices</span><span class="ch cint">Cloud migration</span><span class="ch cint">Partner integrations</span><span class="ch cint">API design</span><span class="ch cint">Security</span><span class="ch cint">Observability</span><span class="ch cint">Code review</span><span class="ch cint">AI-assisted development</span></div></div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="sh"><h2>Education</h2><span class="ln"></span></div>
+    <div class="g2">
+      <div class="card rv"><div class="top"><h4>Bachelor of Computer Science (Data Science)</h4><span class="yr">2019 — 2021</span></div><div class="sc">Monash University Malaysia</div><p class="ds">WAM 82 · CGPA 3.9</p></div>
+      <div class="card rv"><div class="top"><h4>Cambridge A-Levels</h4><span class="yr">2017 — 2018</span></div><div class="sc">Methodist College Kuala Lumpur</div></div>
+      <div class="card rv"><div class="top"><h4>Full-Stack Web Development (Certified)</h4><span class="yr">2017</span></div><div class="sc">Next Academy Kuala Lumpur</div><p class="ds">Intensive full-stack bootcamp — hands-on shipping web apps end to end.</p></div>
+      <div class="card rv"><div class="top"><h4>Malaysian Certificate of Education (SPM)</h4><span class="yr">2012 — 2016</span></div><div class="sc">Methodist Boys' School Kuala Lumpur</div></div>
+    </div>
+  </section>
+
+  <!-- LEADERSHIP -->
+  <section id="leadership">
+    <div class="sh"><h2>Leadership &amp; Achievements</h2><span class="ln"></span></div>
+    <div class="g2">
+      <div class="card rv"><div class="top"><h4>Tech Lead</h4><span class="yr">2019 — 2021</span></div><div class="sc">Google Developer Student Club, Monash</div><p class="ds">Led the web-development track as a pioneer member; ran Google Cloud Study Jams as a Quest Facilitator.</p></div>
+      <div class="card rv"><div class="top"><h4>President</h4><span class="yr">2014 — 2016</span></div><div class="sc">MBSSKL Scrabble Club</div><p class="ds">Founded the club (President 2016, VP 2015); represented <strong>Malaysia at the WESPA World Youth Scrabble Championship</strong> (Perth) and organized the 1st MBSSKL Scrabble Open.</p></div>
+      <div class="card rv"><div class="top"><h4>Microsoft Coding Program</h4><span class="yr">2012 — 2014</span></div><div class="sc">MBSSKL Leaderonomics Club</div><p class="ds">Built a website that was presented to <strong>U.S. President Barack Obama</strong> at the opening of the Malaysian Global Innovation &amp; Creativity Centre (MaGIC), 2014.</p></div>
+      <div class="card rv"><div class="top"><h4>Concert Band</h4><span class="yr">2012 — 2016</span></div><div class="sc">1st Kuala Lumpur Boys' Brigade Company</div><p class="ds">National Concert Band Champion (21st BB Pesta, 2014) and Gold Medalist (BB Concert Band Festival, 2013).</p></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <div class="cta rv" id="contact">
+    <div>
+      <h2>Let's build something.</h2>
+      <p>Open to lead and founding engineering roles, remote or in Kuala Lumpur.</p>
+    </div>
+    <div class="ctas" style="margin-top:0">
+      <a class="b p" href="mailto:khorchengee@gmail.com"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>Email me</a>
+      <a class="b" href="https://www.linkedin.com/in/justinkhor/" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>LinkedIn</a>
+      <a class="b" href="cv.html"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>CV</a>
+    </div>
+  </div>
+
+  <footer><span>Justin Khor &copy; <span id="yr">2027</span></span><span>Kuala Lumpur, Malaysia</span></footer>
+</main>
+
+<script>
+document.getElementById('yr').textContent=Math.max(2027,new Date().getFullYear());
+const nav=document.getElementById('nav');
+addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>8),{passive:true});
+// active pill
+const links=[...document.querySelectorAll('#pill a')];
+const secs=links.map(a=>document.querySelector(a.dataset.go));
+function mark(id){links.forEach(a=>a.classList.toggle('on',a.dataset.go==='#'+id))}
+// in-page links have no href, so the browser doesn't show a URL in the corner on hover
+function go(sel){if(sel==='#top'){scrollTo({top:0,behavior:'smooth'});return}document.querySelector(sel)?.scrollIntoView({behavior:'smooth'})}
+document.querySelectorAll('a[data-go]').forEach(a=>{a.addEventListener('click',e=>{e.preventDefault();go(a.dataset.go)});
+  a.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go(a.dataset.go)}})});
+// active nav link = last section whose top has passed 40% of the screen
+function spyNow(){const line=innerHeight*.4;let cur='';secs.forEach(x=>{if(x&&x.getBoundingClientRect().top<=line)cur=x.id});mark(scrollY<300?'':cur)}
+addEventListener('scroll',spyNow,{passive:true});addEventListener('resize',spyNow);
+spyNow();
+// reveal
+const rv=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rv.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>rv.observe(el));
+// light up the work piece nearest the middle of the screen
+const works=[...document.querySelectorAll('.work')];let litRaf=0;
+function lightWork(){litRaf=0;const mid=innerHeight/2;let best=null,bd=Infinity;
+  works.forEach(w=>{const r=w.getBoundingClientRect();if(r.bottom<innerHeight*.35||r.top>innerHeight*.65)return;const d=Math.abs((r.top+r.bottom)/2-mid);if(d<bd){bd=d;best=w}});
+  works.forEach(w=>w.classList.toggle('lit',w===best))
+  const dml=document.getElementById('dml');if(dml){const r=dml.getBoundingClientRect();const vis=Math.max(0,Math.min(r.bottom,innerHeight)-Math.max(r.top,0))/r.height;dml.classList.toggle('lit',!best&&vis>=.5)}}
+addEventListener('scroll',()=>{if(!litRaf)litRaf=requestAnimationFrame(lightWork)},{passive:true});
+addEventListener('resize',lightWork);lightWork();
+// diagrams build in left to right the first time they come into view
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.querySelectorAll('.dg').forEach(svg=>{
+  if(RM)return;
+  const W=svg.viewBox.baseVal.width||720,units=[];
+  const walk=el=>[...el.children].forEach(c=>{const tag=c.tagName.toLowerCase();if(tag==='defs'||tag==='title')return;
+    if(c.parentNode===svg&&tag==='rect'&&+c.getAttribute('width')>=W)return;
+    let b;try{b=c.getBBox()}catch(e){return}
+    if(tag==='g'&&!c.getAttribute('transform')&&c.children.length>1&&b.width>W*.4)return walk(c);
+    units.push([c,b.x+b.width/2])});
+  walk(svg);
+  units.forEach(([c,x])=>{c.classList.add('bi');c.style.setProperty('--d',(.05+Math.max(0,Math.min(1,x/W))*.9).toFixed(2)+'s')});
+});
+const playIO=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const f=e.target;playIO.unobserve(f);
+  f.querySelector('.dg')?.classList.add('play');
+  const sc=f.querySelector('.dgs');if(!RM&&sc&&sc.scrollWidth>sc.clientWidth+4)setTimeout(()=>{sc.scrollTo({left:90,behavior:'smooth'});setTimeout(()=>sc.scrollTo({left:0,behavior:'smooth'}),700)},1100)
+}),{threshold:.45});
+document.querySelectorAll('.film').forEach(f=>{playIO.observe(f);const sc=f.querySelector('.dgs');if(!sc)return;
+  const upd=()=>{f.classList.toggle('sx',sc.scrollWidth>sc.clientWidth+4);f.classList.toggle('end',sc.scrollLeft+sc.clientWidth>=sc.scrollWidth-4)};
+  sc.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd()});
+// reduced motion: freeze SVG animations
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){document.querySelectorAll('svg').forEach(s=>s.pauseAnimations&&s.pauseAnimations())}
+// draw my life
+(function(){
+  const root=document.getElementById('dml'); if(!root) return;
+  const scenes=[...root.querySelectorAll('.scene')], dots=[...root.querySelectorAll('#dmlDots button')];
+  const cap=document.getElementById('dmlCap'), num=document.getElementById('dmlN'), play=document.getElementById('dmlPlay');
+  const CAPS=["Built a website in a Microsoft coding program. It got shown to President Obama.", "Did the full-stack web development bootcamp at Next Academy and got certified.", "Studied Computer Science (Data Science) at Monash. Finished with a 3.9 CGPA.", "Interned at 500 Startups, building data tools and pipelines.", "Joined Adravision as employee #2 and built the backend from scratch.", "Took the platform from nothing to onboarding its first clinics.", "Moved the whole platform from GCP to AWS on my own. Zero data loss.", "Plugged the product into partner systems, so clinics never had to switch software.", "Sat with each clinic to learn how they really work, then customised the product to fit them.", "Today I lead engineering for 100 clinics and ~3,000 X-rays a day."];
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  scenes.forEach(sc=>{const els=[...sc.querySelectorAll('.d,.t')];const step=Math.min(.12,1.7/els.length);
+    els.forEach((el,i)=>{if(el.classList.contains('d'))el.setAttribute('pathLength','1');el.style.setProperty('--dl',(i*step).toFixed(2)+'s')})});
+  if(reduce)root.querySelectorAll('.d,.t').forEach(e=>{e.style.animation='none';e.style.strokeDashoffset=0;e.style.opacity=1});
+  let i=0,timer=null,paused=false,hover=false;
+  function show(n){i=(n+scenes.length)%scenes.length;
+    scenes.forEach(sc=>sc.classList.remove('on'));void root.offsetWidth;scenes[i].classList.add('on');
+    dots.forEach((d,k)=>d.classList.toggle('on',k===i));
+    num.textContent=String(i+1).padStart(2,'0')+' / '+String(scenes.length).padStart(2,'0');
+    cap.classList.add('fade');setTimeout(()=>{cap.textContent=CAPS[i];cap.classList.remove('fade')},180);
+    schedule()}
+  function schedule(){clearTimeout(timer);if(!paused&&!hover&&!reduce)timer=setTimeout(()=>show(i+1),5200)}
+  document.getElementById('dmlNext').onclick=()=>show(i+1);
+  document.getElementById('dmlPrev').onclick=()=>show(i-1);
+  dots.forEach((d,k)=>d.onclick=()=>show(k));
+  play.onclick=()=>{paused=!paused;play.title=paused?'Play':'Pause';play.setAttribute('aria-label',play.title);
+    play.querySelector('.ip').setAttribute('d',paused?'M8 5l11 7-11 7z':'M9 5v14M15 5v14');schedule()};
+  root.addEventListener('mouseenter',()=>{hover=true;clearTimeout(timer)});
+  root.addEventListener('mouseleave',()=>{hover=false;schedule()});
+  let inView=false;new IntersectionObserver(es=>{inView=es[0].isIntersecting},{threshold:.3}).observe(root);
+  addEventListener('keydown',e=>{if(!inView||e.altKey||e.metaKey||e.ctrlKey||e.shiftKey)return;const t=e.target;
+    if(t&&(t.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)))return;
+    if(e.key==='ArrowRight'){e.preventDefault();show(i+1)}else if(e.key==='ArrowLeft'){e.preventDefault();show(i-1)}});
+  if(reduce){paused=true;play.querySelector('.ip').setAttribute('d','M8 5l11 7-11 7z')}
+  schedule();
+})();
+</script>
+</body>
 </html>

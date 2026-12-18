@@ -12,13 +12,14 @@
   --border: #262d38;
   --text: #e8ecf3;
   --text-muted: #a0a8b4;
-  --accent: #6ea8ff;
-  --accent-hover: #9ac0ff;
+  --accent: #3fd0c4;
+  --accent-hover: #7fe3da;
   --nav-bg: rgba(10, 10, 10, 0.85);
 }
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 60px;
 }
 
 body {
@@ -52,7 +53,7 @@ nav {
 }
 
 nav .nav-inner {
-  max-width: 960px;
+  max-width: calc(960px - 4rem);
   margin: 0 auto;
   display: flex;
   align-items: center;
@@ -216,6 +217,12 @@ section:first-of-type {
   left: 0;
   color: var(--accent);
   font-weight: 600;
+}
+
+.role .ach {
+  margin-top: 0.5rem;
+  color: var(--text-muted);
+  font-size: 0.95rem;
 }
 
 /* Skills */
