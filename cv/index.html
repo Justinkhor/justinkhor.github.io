@@ -1,418 +1,195 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>CV — Justin Khor</title>
-<meta name="description" content="CV of Justin Khor, lead software engineer: AI dental-imaging platform behind 100 clinics, GCP → AWS migration, partner integrations and full-stack ownership." />
-<link rel="canonical" href="https://justinkhor.github.io/cv/" />
-<meta property="og:type" content="profile" />
-<meta property="og:url" content="https://justinkhor.github.io/cv/" />
-<meta property="og:title" content="CV — Justin Khor, Lead Software Engineer" />
-<meta property="og:description" content="CV of Justin Khor, lead software engineer: AI dental-imaging platform behind 100 clinics, GCP → AWS migration, partner integrations and full-stack ownership." />
-<meta property="og:image" content="https://justinkhor.github.io/og.png" />
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:image" content="https://justinkhor.github.io/og.png" />
-<link rel="icon" type="image/svg+xml" href="../favicon.svg" />
-<link rel="apple-touch-icon" href="../apple-touch-icon.png" />
-<meta name="theme-color" content="#0b0d10" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Caveat:wght@500;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
-<style>
-:root{
-  --bg:#000;--grid:#161a1f;--line:#1f242b;--line2:#2a3038;--panel:#0f1215;--panel2:#13171b;
-  --ink:#e8ebee;--mid:#aab2bc;--muted:#6f7883;--teal:#3fd0c4;
-  --be:#d7a6ff;--fe:#ffa057;--inf:#f2c25b;--ml:#ff8fb1;--int:#8ec2ff;--ops:#a6df6f;
-  --sans:'Inter',-apple-system,'Helvetica Neue',Arial,sans-serif;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
-/* nav jumps: land the section heading just under the sticky nav, not under the section's top padding */
-section[id]{scroll-margin-top:-50px}
-#work{scroll-margin-top:-34px}
-@media (max-width:640px){section[id]{scroll-margin-top:-34px}}
-body{background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased;line-height:1.5}
-main,header{position:relative;z-index:1}
-::-webkit-scrollbar{width:10px;height:10px}
-::-webkit-scrollbar-track{background:var(--bg)}
-::-webkit-scrollbar-thumb{background:#262c33;border-radius:10px;border:2px solid var(--bg)}
-::-webkit-scrollbar-thumb:hover{background:#353c45}
-html{scrollbar-color:#262c33 var(--bg);scrollbar-width:thin}
-a{color:inherit;text-decoration:none}
-a[data-go]{cursor:pointer}
-.wrap{max-width:1140px;margin:0 auto;padding:0 40px}
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Justin Khor</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
 
-/* nav */
-.nav{position:sticky;top:0;z-index:20;background:transparent;border-bottom:1px solid transparent;transition:background .25s,border-color .25s}
-.nav.scrolled{background:rgba(0,0,0,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom-color:var(--line)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
-.lg{font-weight:800;color:var(--teal);letter-spacing:.5px;font-size:17px}
-.brand{display:flex;align-items:center;gap:11px}
-.brand .lg{width:32px;height:32px;border-radius:9px;display:flex;align-items:center;justify-content:center;background:#0f2a27;border:1px solid #1f4642;font-size:13px}
-.brand .nm{font-size:14.5px;font-weight:700;letter-spacing:-.2px}
-.brand .nm small{display:block;font-size:11.5px;font-weight:500;color:var(--muted);letter-spacing:0;margin-top:-1px}
-.right{display:flex;align-items:center;gap:16px}
-.pill{display:flex;gap:4px}
-.pill a{padding:7px 13px;border-radius:8px;font-size:13.5px;color:var(--mid);font-weight:500;transition:color .15s,background .15s}
-.pill a:hover{color:var(--teal);background:#12191b}
-.pill a.on{color:var(--teal);background:#12191b}
-.vsep{width:1px;height:20px;background:var(--line2)}
-.soc{display:flex;gap:6px}
-.soc a{width:32px;height:32px;border-radius:8px;display:flex;align-items:center;justify-content:center;color:var(--mid);transition:color .15s,background .15s}
-.soc a:hover{color:var(--teal);background:#12191b}
-.soc a{position:relative}
-.soc a[data-tip]:after{content:attr(data-tip);position:absolute;top:calc(100% + 8px);left:50%;transform:translate(-50%,-3px);padding:5px 9px;border-radius:7px;background:#14181c;border:1px solid var(--line2);color:var(--ink);font-size:12px;font-weight:600;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .15s,transform .15s}
-.soc a[data-tip]:hover:after,.soc a[data-tip]:focus-visible:after{opacity:1;transform:translate(-50%,0)}
-@media (hover:none){.soc a[data-tip]:after{display:none}}
-
-/* hero */
-.hero{display:grid;grid-template-columns:1.12fr .92fr;gap:48px;align-items:center;padding:36px 0 0}
-.tag{font-size:12px;font-weight:600;letter-spacing:1.2px;color:var(--teal);display:flex;gap:9px;align-items:center;text-transform:uppercase}
-.tag i{width:7px;height:7px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px rgba(63,208,196,.15);animation:pulse 2.4s ease-in-out infinite}
-@keyframes pulse{50%{box-shadow:0 0 0 7px rgba(63,208,196,.05)}}
-h1{font-size:clamp(44px,4.5vw,58px);line-height:1.05;letter-spacing:-2px;font-weight:800;margin:0 0 18px}
-h1 em{font-style:normal;color:var(--teal)}
-h1 .nb{white-space:nowrap;display:inline-block}
-.lead{font-size:17px;line-height:1.6;color:var(--mid);max-width:480px}
-.ctas{display:flex;gap:10px;margin-top:28px;flex-wrap:wrap}
-.b{font-size:13.5px;font-weight:600;padding:11px 18px;border-radius:9px;border:1px solid var(--line2);color:var(--ink);background:#121519;display:inline-flex;gap:8px;align-items:center;transition:transform .15s,border-color .15s}
-.b:hover{transform:translateY(-1px);border-color:#3a424c}
-.b.p{background:var(--teal);color:#05201d;border-color:var(--teal)}
-
-/* window frame */
-.film{position:relative;border-radius:14px;overflow:hidden;background:#0a0a0b;
-  border:1px solid rgba(255,255,255,.08);
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.05),0 40px 90px -50px rgba(63,208,196,.28),0 20px 40px -30px rgba(0,0,0,.9);
-  transition:border-color .3s,box-shadow .3s}
-.film:hover,.work.lit .film{border-color:rgba(63,208,196,.22);box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 40px 100px -45px rgba(63,208,196,.4),0 20px 40px -30px rgba(0,0,0,.9)}
-.wbar{position:relative;display:flex;align-items:center;justify-content:center;height:38px;padding:0 14px;
-  background:linear-gradient(180deg,#141416,#0f0f11);border-bottom:1px solid rgba(255,255,255,.06)}
-.wd{position:absolute;left:14px;display:flex;gap:7px}
-.wd i{width:10px;height:10px;border-radius:50%;background:#2a2a2e;transition:background .25s}
-.film:hover .wd i:nth-child(1),.work.lit .wd i:nth-child(1){background:#ff5f57}.film:hover .wd i:nth-child(2),.work.lit .wd i:nth-child(2){background:#febc2e}.film:hover .wd i:nth-child(3),.work.lit .wd i:nth-child(3){background:#28c840}
-.wt1{font-size:12.5px;font-weight:500;color:#8b9097;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:calc(100% - 120px)}
-.film svg{display:block;width:100%;height:auto}
-.legend{display:flex;gap:7px;flex-wrap:wrap;margin-top:14px}
-.ch{font-size:11.5px;font-weight:600;padding:3px 9px;border-radius:5px;white-space:nowrap}
-.cbe{background:#2c1b40;color:var(--be)}.cfe{background:#3a2210;color:var(--fe)}.cinf{background:#3a2c12;color:var(--inf)}.cml{background:#3d1726;color:var(--ml)}.cint{background:#152538;color:var(--int)}.cops{background:#1d2c14;color:var(--ops)}
-
-.strip{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:12px;background:rgba(14,17,20,.88);margin:26px 0 0;overflow:hidden}
-.strip div{padding:18px 20px;border-right:1px solid var(--line)}
-.strip div:last-child{border-right:none}
-.strip b{font-size:28px;font-weight:800;letter-spacing:-.5px}
-.strip b span{color:var(--teal)}
-.strip small{display:block;font-size:11px;font-weight:600;letter-spacing:1px;color:var(--muted);margin-top:3px;text-transform:uppercase}
-
-
-/* draw my life card */
-.dml{border:1px solid #1d1d1f;border-radius:18px;background:#0a0a0a;padding:16px 20px 14px;box-shadow:0 30px 80px -40px rgba(63,208,196,.18);transition:border-color .3s,box-shadow .3s}
-.dml:hover,.dml.lit{border-color:rgba(63,208,196,.22);box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 40px 100px -45px rgba(63,208,196,.4),0 20px 40px -30px rgba(0,0,0,.9)}
-.dml-top{display:flex;justify-content:space-between;font-size:11px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#5d636a}
-.dml-top span:last-child{display:flex;gap:10px;align-items:center;letter-spacing:.5px;color:#7a8088}
-.dml-top b{font-weight:700}
-.dml-stage{margin:6px -4px 0;aspect-ratio:400/240}
-.dml-svg{width:100%;height:100%;display:block}
-.dml-svg .scene{display:none}
-.dml-svg .scene.on{display:inline}
-.dml-svg .d{fill:none;stroke:#ececec;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1}
-.dml-svg .d.a{stroke:var(--teal)}
-.dml-svg .d.g{stroke:#3a3a3d}
-.dml-svg .d.dash{stroke-dasharray:.02 .025}
-.dml-svg .t{font-family:'Caveat',cursive;font-weight:700;fill:#ececec;opacity:0}
-.dml-svg .t.a{fill:var(--teal)}
-.dml-svg .scene.on .d{animation:draw .7s ease forwards;animation-delay:var(--dl,0s)}
-.dml-svg .scene.on .d.dash{animation:none;stroke-dashoffset:0;opacity:0;animation:fadein .5s ease forwards;animation-delay:var(--dl,0s)}
-.dml-svg .scene.on .t{animation:fadein .5s ease forwards;animation-delay:var(--dl,0s)}
-@keyframes draw{to{stroke-dashoffset:0}}
-@keyframes fadein{to{opacity:1}}
-.dml-cap{font-family:'Caveat',cursive;font-size:25px;line-height:1.2;color:#f1f1f1;min-height:60px;margin:2px 0 8px;transition:opacity .3s}
-.dml-cap.fade{opacity:0}
-.dml-ctl{display:flex;justify-content:space-between;align-items:center;padding-top:10px;border-top:1px solid #1a1a1c}
-.dml-dots{display:flex;gap:0;margin-left:-3px}
-.dml-dots button{width:13px;height:28px;border:none;background:none;cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center;transition:width .2s}
-.dml-dots button:after{content:"";width:7px;height:7px;border-radius:4px;background:#2c2c30;transition:background .2s,width .2s}
-.dml-dots button.on{width:26px}.dml-dots button.on:after{width:20px;background:var(--teal)}
-.dml-btns{display:flex;gap:4px}
-.dml-btns button{width:32px;height:32px;border-radius:8px;border:1px solid #222226;background:#111113;color:#b5bac0;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:color .15s,border-color .15s}
-.dml-btns button:hover{color:var(--teal);border-color:#244a46}
-
-/* sections */
-section{padding:72px 0 0}
-#work{padding-top:56px}
-.sh{display:flex;align-items:baseline;gap:16px;margin-bottom:40px}
-.sh h2{font-size:13px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:var(--teal)}
-.sh .ln{flex:1;height:1px;background:var(--line)}
-.sh .ct{font-size:12px;color:var(--muted);font-weight:600}
-
-/* work items */
-.work{display:grid;grid-template-columns:.82fr 1.18fr;gap:52px;align-items:center;margin-bottom:72px}
-.work:last-of-type{margin-bottom:0}
-section>:last-child,section>:last-child>:last-child{margin-bottom:0}
-.cta{margin-top:72px!important}
-.work.flip{grid-template-columns:1.18fr .82fr}
-.work.flip .wt{order:2}
-.wt .no{font-size:12px;font-weight:700;letter-spacing:1.4px;color:var(--muted);text-transform:uppercase}
-.wt .no span{color:var(--teal);margin-right:8px}
-.wt h3{font-size:32px;line-height:1.12;letter-spacing:-.9px;font-weight:800;margin:12px 0 14px}
-.wt p{color:var(--mid);font-size:15.5px;line-height:1.65}
-.wt ul{list-style:none;margin:18px 0 0;display:flex;flex-direction:column;gap:9px}
-.wt li{display:flex;gap:10px;color:var(--mid);font-size:14.5px;line-height:1.5}
-.wt li:before{content:"";flex:none;width:6px;height:6px;border-radius:2px;background:var(--teal);margin-top:8px}
-.wt .legend{margin-top:20px}
-.dgs{position:relative}
-.dg .bi{opacity:0;transition:opacity .5s ease}
-.dg.play .bi{opacity:1;transition-delay:var(--d,0s)}
-
-/* svg diagram text */
-.dg text{font-family:'Plus Jakarta Sans',var(--sans)}
-.dg .t1{font-size:13px;font-weight:600;fill:#e8ebee}
-.dg .t2{font-size:11px;font-weight:500;fill:#8a929c}
-.dg .t3{font-size:11px;font-weight:700;letter-spacing:1.2px;fill:#6f7883}
-.dg .flow{stroke-dasharray:5 6;animation:dash 1.2s linear infinite}
-@keyframes dash{to{stroke-dashoffset:-22}}
-
-/* experience */
-.role{border:1px solid var(--line);border-radius:14px;background:rgba(15,18,21,.92);padding:24px 26px;margin-bottom:16px}
-.rh{display:flex;justify-content:space-between;align-items:baseline;gap:6px 16px;flex-wrap:wrap}
-.rh .dt{color:var(--teal);font-weight:700;font-size:12.5px;letter-spacing:.6px;text-transform:uppercase;white-space:nowrap}
-.bd{font-size:10.5px;padding:2px 7px;border-radius:4px;font-weight:800;letter-spacing:.6px}
-.bd.lead{background:#13283f;color:#7fb4ff}.bd.fnd{background:#3a1717;color:#ff8a8a}.bd.int{background:#3a3214;color:#f2cf5b}
-.role h4{font-size:20px;font-weight:700;letter-spacing:-.3px;margin:0 0 2px}
-.role .co{color:var(--muted);font-size:14px}
-.role .co a{color:var(--mid);border-bottom:1px solid var(--line2)}
-.role .co a:hover{color:var(--teal);border-color:var(--teal)}
-.role ul{list-style:none;margin-top:16px;display:flex;flex-direction:column;gap:10px}
-.role li{display:flex;gap:12px;color:var(--mid);font-size:14.5px;line-height:1.6}
-.role li:before{content:"";flex:none;width:5px;height:5px;border-radius:50%;background:#3d4650;margin-top:9px}
-.role li strong{color:var(--ink);font-weight:600}
-.rstack{display:flex;gap:16px;align-items:flex-start;margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
-.rstack .k{font-size:11px;font-weight:700;letter-spacing:1.2px;color:var(--muted);text-transform:uppercase;padding-top:4px;flex:none;width:44px}
-.dml-top,.sh h2,.wt .no,.rh .dt,.rstack .k{font-family:'Plus Jakarta Sans',sans-serif}
-.rstack .legend{margin-top:0}
-.legend.grp{gap:10px 16px}
-.legend.grp .g{display:flex;flex-wrap:wrap;gap:6px}
-
-/* stack */
-.stack{border:1px solid var(--line);border-radius:14px;background:rgba(15,18,21,.92);overflow:hidden}
-.srow{display:grid;grid-template-columns:170px 1fr;gap:20px;padding:18px 24px;border-top:1px solid var(--line);align-items:start}
-.srow:first-child{border-top:none}
-.srow .lb{font-size:13px;font-weight:700;display:flex;align-items:center;gap:9px;padding-top:3px}
-.srow .lb i{width:9px;height:9px;border-radius:3px}
-.chips{display:flex;flex-wrap:wrap;gap:7px}
-.chips .ch{font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:6px}
-
-/* edu + leadership */
-.g2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.card{border:1px solid var(--line);border-radius:14px;background:rgba(15,18,21,.92);padding:20px 22px}
-.card .top{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
-.card h4{font-size:16px;font-weight:700;letter-spacing:-.2px}
-.card .yr{font-size:12.5px;color:var(--teal);font-weight:700;letter-spacing:.6px;white-space:nowrap;font-family:'Plus Jakarta Sans',sans-serif}
-.card .sc{color:var(--mid);font-size:14px;margin-top:4px}
-.card .gr{display:inline-block;margin-top:10px;font-size:12px;font-weight:700;color:var(--teal);background:#0f2a27;padding:3px 9px;border-radius:5px}
-.card .ds{color:var(--mid);font-size:13.5px;line-height:1.6;margin-top:10px}
-.card .ds strong{color:var(--ink,#ececec);font-weight:600}
-.card ul{list-style:none;margin-top:10px;display:flex;flex-direction:column;gap:6px}
-.card li{display:flex;gap:10px;color:var(--mid);font-size:13.5px;line-height:1.55}
-.card li:before{content:"";flex:none;width:5px;height:5px;border-radius:50%;background:#3d4650;margin-top:8px}
-
-/* contact */
-.cta{margin:80px 0 0;border:1px solid var(--line);border-radius:18px;background:radial-gradient(80% 140% at 85% 0%,rgba(63,208,196,.12),transparent 60%),rgba(15,18,21,.95);padding:56px 48px;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
-.cta h2{font-size:40px;font-weight:800;letter-spacing:-1.2px;line-height:1.1}
-.cta p{color:var(--mid);margin-top:10px;font-size:15.5px}
-footer{padding:40px 0 50px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between}
-
-/* reveal */
-.rv{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
-.rv.in{opacity:1;transform:none}
-
-@media (max-width:960px){
-  .hero,.work,.work.flip{grid-template-columns:1fr;gap:30px}
-  .work.flip .wt{order:0}
-  h1{font-size:48px}
-  .pill,.vsep{display:none}
-}
-@media (max-width:640px){
-  .wrap{padding:0 20px}
-  h1{font-size:38px;letter-spacing:-1.2px}
-  h1 .nb{white-space:normal;display:inline}
-  .strip{grid-template-columns:1fr 1fr}
-  .strip div:nth-child(2){border-right:none}
-  .strip div:nth-child(-n+2){border-bottom:1px solid var(--line)}
-  .srow{grid-template-columns:1fr;gap:10px}
-  .g2{grid-template-columns:1fr}
-  .wt h3{font-size:26px}
-  .cta{padding:36px 26px}
-  .cta h2{font-size:30px}
-  section{padding-top:56px}
-  .work{margin-bottom:56px}
-  .work,.work.flip{gap:24px}
-  .wt h3{margin:10px 0 12px}
-  /* diagrams: keep readable, swipe sideways inside the window */
-  .dgs{overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-  .dgs::-webkit-scrollbar{display:none}
-  .dgs svg{width:600px;max-width:none}
-  .film.sx .wbar:after{content:"";position:absolute;right:12px;width:16px;height:16px;opacity:.55;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238b9097' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 7l-5 5 5 5M16 7l5 5-5 5M3 12h18'/%3E%3C/svg%3E") center/contain no-repeat}
-  .film:after{content:"";position:absolute;right:0;top:35px;bottom:0;width:44px;background:linear-gradient(90deg,rgba(10,10,11,0),#0a0a0b);pointer-events:none;opacity:0;transition:opacity .3s}
-  .film.sx:after{opacity:1}.film.sx.end:after{opacity:0}
-  .wbar{height:35px;justify-content:flex-start;padding-left:62px}
-  .wd{gap:5px}.wd i{width:8px;height:8px}
-  .wt1{font-size:11.5px;max-width:calc(100% - 26px)}
-  .role{padding:20px 18px}
-  .role li{font-size:14px}
-  .rstack{flex-direction:column;gap:10px}
-  .rstack .k{width:auto;padding-top:0}
-  .card{padding:18px}
-  .srow{padding:16px 18px}
-}
-@media (prefers-reduced-motion:reduce){
-  .dg .flow,.tag i,.ph .st i{animation:none}
-  .slab{animation:none;opacity:1;transform:none}.trk b.now{animation:none}
-  .rv{opacity:1;transform:none;transition:none}
-  html{scroll-behavior:auto}
-}
-
-/* CV page header */
-.cvh{padding:40px 0 0}
-.cvk{font-family:'Plus Jakarta Sans',sans-serif;font-size:12px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:var(--teal)}
-.cvh h1{margin:14px 0 18px}
-.cvh .lead{max-width:780px}
-@media (max-width:640px){.cvh{padding-top:28px}}
-@media print{.nav,.ctas,footer{display:none}.rv{opacity:1;transform:none}}
-</style>
-</head>
-<body>
-<header class="nav" id="nav">
-  <div class="wrap">
-    <a href="../" class="brand" aria-label="Back to portfolio"><span class="lg">JK</span><span class="nm">Justin Khor<small>Lead Software Engineer</small></span></a>
-    <div class="right">
-    <nav class="pill" id="pill">
-      <a data-go="#experience" role="link" tabindex="0">Experience</a>
-      <a data-go="#skills" role="link" tabindex="0">Skills</a>
-      <a data-go="#education" role="link" tabindex="0">Education</a>
-      <a data-go="#leadership" role="link" tabindex="0">Leadership</a>
+  <body>
+    <nav>
+      <div class="nav-inner">
+        <a class="logo" href="../" aria-label="Back to portfolio">JK</a>
+        <ul>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#leadership">Leadership</a></li>
+        </ul>
+        <div class="nav-socials">
+          <a href="mailto:khorchengee@gmail.com" title="Email">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 4l-10 8L2 4"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/justinkhor/" target="_blank" title="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="https://github.com/Justinkhor" target="_blank" title="GitHub">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+          <a href="https://gitlab.com/justinkhor" target="_blank" rel="noopener" title="GitLab">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="m23.6 9.59-.03-.09L20.3.98a.85.85 0 0 0-.34-.4.87.87 0 0 0-1 .05.87.87 0 0 0-.29.44l-2.2 6.75H7.54L5.33 1.07a.86.86 0 0 0-.29-.44.87.87 0 0 0-1-.05.86.86 0 0 0-.34.4L.43 9.5l-.03.09a6.07 6.07 0 0 0 2.01 7.01l.01.01.03.02 4.98 3.73 2.46 1.86 1.5 1.13a1.01 1.01 0 0 0 1.22 0l1.5-1.13 2.46-1.86 5.01-3.75.01-.01a6.07 6.07 0 0 0 2.01-7z"/></svg>
+          </a>
+        </div>
+      </div>
     </nav>
-    <span class="vsep"></span>
-    <div class="soc">
-      <a href="mailto:khorchengee@gmail.com" aria-label="Email" data-tip="Email"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg></a>
-      <a href="https://www.linkedin.com/in/justinkhor/" target="_blank" rel="noopener" aria-label="LinkedIn" data-tip="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
-      <a href="https://github.com/Justinkhor" target="_blank" rel="noopener" aria-label="GitHub" data-tip="GitHub"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a>
-      <a href="https://gitlab.com/justinkhor" target="_blank" rel="noopener" aria-label="GitLab" data-tip="GitLab"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.65 14.39L12 22.13 1.35 14.39a.84.84 0 0 1-.3-.94l1.22-3.78 2.44-7.51A.42.42 0 0 1 4.82 2a.43.43 0 0 1 .58 0 .42.42 0 0 1 .11.18l2.44 7.49h8.1l2.44-7.51A.42.42 0 0 1 18.6 2a.43.43 0 0 1 .58 0 .42.42 0 0 1 .11.18l2.44 7.51L23 13.45a.84.84 0 0 1-.35.94z"/></svg></a>
-    </div>
-    </div>
-  </div>
-</header>
 
-<main class="wrap" id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <h1>Justin Khor</h1>
+      <p class="tagline">Building systems from zero to production</p>
+      <p class="subtitle">
+        Lead engineer who designed, built and owns an AI dental-imaging platform
+        end-to-end — the computer-vision product, multiple partner integrations, and the
+        AWS infrastructure-as-code beneath it. Employee #2 at a health-tech startup: built
+        the backend and infrastructure from zero, led a company-wide GCP → AWS migration,
+        and run the full stack behind 100 clinics at 99.9% uptime.
+      </p>
+    </section>
 
-  <!-- CV HEADER -->
-  <div class="cvh">
-    <div class="cvk">Building systems from zero to production</div>
-    <h1>Justin Khor</h1>
-    <p class="lead">Lead engineer who designed, built and owns an AI dental-imaging platform end-to-end — the computer-vision product, multiple partner integrations, and the AWS infrastructure-as-code beneath it. Employee #2 at a health-tech startup: built the backend and infrastructure from zero, led a company-wide GCP → AWS migration, and run the full stack behind 100 clinics at 99.9% uptime.</p>
-    <div class="ctas">
-      <a class="b p" href="Justin-Khor-CV.pdf" download><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>Download PDF</a>
-      <a class="b" href="mailto:khorchengee@gmail.com"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>Email me</a>
-      <a class="b" href="../"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>Portfolio</a>
-    </div>
-  </div>
+    <!-- Experience -->
+    <section id="experience">
+      <p class="section-title">Experience</p>
 
-  <!-- EXPERIENCE -->
-  <section id="experience">
-    <div class="sh"><h2>Experience</h2><span class="ln"></span></div>
+      <div class="role">
+        <div class="role-header">
+          <span class="role-title">Lead Software Engineer — <a href="https://adra.ai" target="_blank" class="role-company">Adravision</a></span>
+          <span class="role-dates">Dec 2024 &ndash; Present</span>
+        </div>
+        <p class="role-sub">AI dental diagnostics platform — reads X-rays with ML to automate dental workflows. 100 clinics · ~3,000 X-rays/day.</p>
+        <ul>
+          <li><strong>Sole engineer</strong> owning and operating the full stack — React frontends, Django/PostgreSQL backend and AWS (Pulumi IaC) — keeping a platform of 100 clinics and 500 users daily, processing ~3,000 X-rays a day</li>
+          <li><strong>AI-augmented engineering</strong> — use Claude and LLM coding tools day-to-day to ship faster and harden security (AI-assisted code and security review), keeping a one-person team at a larger team&rsquo;s output</li>
+          <li><strong>Automated the build, test and deploy pipeline and instrumented the platform</strong> — GitLab CI/CD, Playwright E2E and pre-commit gates, plus Sentry, CloudWatch and PostHog for errors, infra metrics and product analytics — shipping features every quarter with zero extended downtime</li>
+          <li><strong>Secured a platform handling patient health data</strong>: encryption at rest and in transit, scoped IAM roles, secrets management and 2FA</li>
+          <li><strong>Engineered the integration layer end-to-end</strong> — connected to multiple management systems behind one internal model, embedded the product inside partner systems and shipped a desktop uploader that auto-syncs X-rays off clinic machines — so clinics adopt without leaving their existing software</li>
+          <li><strong>Forward-deployed on clinic and partner rollouts</strong> — tailored each onboarding to the client&rsquo;s existing systems and data: bespoke per-clinic configuration (tooth-numbering schemes, pixel calibration, report formats), hands-on production data migration, and export contracts to partner systems</li>
+          <li><strong>Right-sized an over-fragmented architecture</strong> — consolidated 5 per-integration microservices into one and eliminated 4 redundant load balancers and always-on idle compute, cutting monthly AWS spend while simplifying every deploy</li>
+          <li><strong>Built internal tooling for the product and ML teams</strong> — a cross-tenant admin console and model-review / annotation tools to manage customers, inspect diagnoses and validate model outputs across every clinic</li>
+        </ul>
+      </div>
 
-    <div class="role rv">
-      <div class="rh"><h4>Lead Software Engineer</h4><span class="dt">Dec 2024 — Present</span></div>
-      <div class="co"><a href="https://adra.ai" target="_blank" rel="noopener">Adravision</a> · AI dental diagnostics · 100 clinics · ~3,000 X-rays a day</div>
-      <ul>
-        <li><span><strong>Sole engineer</strong> owning and operating the full stack — React frontends, Django/PostgreSQL backend and AWS (Pulumi IaC) — keeping a platform of 100 clinics and 500 users daily, processing ~3,000 X-rays a day</span></li>
-        <li><span><strong>AI-augmented engineering</strong> — use Claude and LLM coding tools day-to-day to ship faster and harden security (AI-assisted code and security review), keeping a one-person team at a larger team&rsquo;s output</span></li>
-        <li><span><strong>Automated the build, test and deploy pipeline and instrumented the platform</strong> — GitLab CI/CD, Playwright E2E and pre-commit gates, plus Sentry, CloudWatch and PostHog for errors, infra metrics and product analytics — shipping features every quarter with zero extended downtime</span></li>
-        <li><span><strong>Secured a platform handling patient health data</strong>: encryption at rest and in transit, scoped IAM roles, secrets management and 2FA</span></li>
-        <li><span><strong>Engineered the integration layer end-to-end</strong> — connected to multiple management systems behind one internal model, embedded the product inside partner systems and shipped a desktop uploader that auto-syncs X-rays off clinic machines — so clinics adopt without leaving their existing software</span></li>
-        <li><span><strong>Forward-deployed on clinic and partner rollouts</strong> — tailored each onboarding to the client&rsquo;s existing systems and data: bespoke per-clinic configuration (tooth-numbering schemes, pixel calibration, report formats), hands-on production data migration, and export contracts to partner systems</span></li>
-        <li><span><strong>Right-sized an over-fragmented architecture</strong> — consolidated 5 per-integration microservices into one and eliminated 4 redundant load balancers and always-on idle compute, cutting monthly AWS spend while simplifying every deploy</span></li>
-        <li><span><strong>Built internal tooling for the product and ML teams</strong> — a cross-tenant admin console and model-review / annotation tools to manage customers, inspect diagnoses and validate model outputs across every clinic</span></li>
-      </ul>
-      <div class="rstack"><span class="k">Stack</span><div class="legend grp"><span class="g"><span class="ch cbe">Python Django</span><span class="ch cbe">PostgreSQL</span></span><span class="g"><span class="ch cfe">React</span><span class="ch cfe">TypeScript</span></span><span class="g"><span class="ch cinf">ECS Fargate</span><span class="ch cinf">RDS</span><span class="ch cinf">S3</span><span class="ch cinf">CloudWatch</span></span><span class="g"><span class="ch cops">Pulumi</span><span class="ch cops">GitLab CI/CD</span><span class="ch cops">Playwright</span></span><span class="g"><span class="ch cml">Modal</span><span class="ch cml">BentoML</span></span><span class="g"><span class="ch cint">Partner APIs</span><span class="ch cint">Webhooks</span><span class="ch cint">Sentry</span><span class="ch cint">PostHog</span><span class="ch cint">Claude</span></span></div></div>
-    </div>
+      <div class="role">
+        <div class="role-header">
+          <span class="role-title">Founding Software Engineer — <a href="https://adra.ai" target="_blank" class="role-company">Adravision</a></span>
+          <span class="role-dates">Dec 2021 &ndash; Dec 2024</span>
+        </div>
+        <p class="role-sub">Employee #2, joined at seed stage.</p>
+        <ul>
+          <li><strong>Architected and built the entire backend from zero</strong> — delivered the Django services and PostgreSQL data layer the product runs on, taking the company from no platform to serving its first clinics</li>
+          <li><strong>Designed the multi-tenant clinical data model</strong> — the schema for patients, radiographs, diagnoses and treatment plans, with the tenant isolation the whole platform still runs on</li>
+          <li><strong>Owned deployments and infrastructure end-to-end</strong> — 100% of CI/CD and cloud infrastructure; shipped ML to production via Modal and BentoML</li>
+          <li><strong>Established the engineering foundations</strong> — IaC, deploy process and testing — that kept the platform shippable as it grew and that the team still builds on today</li>
+          <li><strong>Designed and orchestrated a full GCP → AWS migration</strong> — re-architected and re-platformed onto ECS Fargate, S3 and RDS with zero extended downtime and zero data loss, onto infrastructure that scaled cleanly from a handful of clinics to 100</li>
+        </ul>
+      </div>
 
-    <div class="role rv">
-      <div class="rh"><h4>Founding Software Engineer</h4><span class="dt">Dec 2021 — Dec 2024</span></div>
-      <div class="co"><a href="https://adra.ai" target="_blank" rel="noopener">Adravision</a> · Employee #2, joined at seed stage</div>
-      <ul>
-        <li><span><strong>Architected and built the entire backend from zero</strong> — delivered the Django services and PostgreSQL data layer the product runs on, taking the company from no platform to serving its first clinics</span></li>
-        <li><span><strong>Designed the multi-tenant clinical data model</strong> — the schema for patients, radiographs, diagnoses and treatment plans, with the tenant isolation the whole platform still runs on</span></li>
-        <li><span><strong>Owned deployments and infrastructure end-to-end</strong> — 100% of CI/CD and cloud infrastructure; shipped ML to production via Modal and BentoML</span></li>
-        <li><span><strong>Established the engineering foundations</strong> — IaC, deploy process and testing — that kept the platform shippable as it grew and that the team still builds on today</span></li>
-        <li><span><strong>Designed and orchestrated a full GCP → AWS migration</strong> — re-architected and re-platformed onto ECS Fargate, S3 and RDS with zero extended downtime and zero data loss, onto infrastructure that scaled cleanly from a handful of clinics to 100</span></li>
-      </ul>
-      <div class="rstack"><span class="k">Stack</span><div class="legend grp"><span class="g"><span class="ch cbe">Python Django</span><span class="ch cbe">PostgreSQL</span><span class="ch cbe">REST APIs</span></span><span class="g"><span class="ch cinf">GCP</span><span class="ch cinf">AWS</span></span><span class="g"><span class="ch cops">Pulumi</span><span class="ch cops">Docker</span><span class="ch cops">GitLab CI/CD</span></span><span class="g"><span class="ch cml">Modal</span><span class="ch cml">BentoML</span><span class="ch cml">OpenCV</span></span></div></div>
-    </div>
+      <div class="role">
+        <div class="role-header">
+          <span class="role-title">Backend Engineer Intern — <a href="https://500.co" target="_blank" class="role-company">500 Startups</a></span>
+          <span class="role-dates">Jun &ndash; Sep 2021</span>
+        </div>
+        <p class="role-sub">Investments data team.</p>
+        <ul>
+          <li><strong>Developed internal data tooling</strong> — no-SQL query tools that let the Data team pull investment data without writing SQL, plus serverless GCP pipelines that automated manual data work</li>
+          <li><strong>Proposed an ML approach</strong> for predicting investment outcomes — initiative beyond the intern scope</li>
+        </ul>
+      </div>
 
-    <div class="role rv">
-      <div class="rh"><h4>Backend Engineer Intern</h4><span class="dt">Jun — Sep 2021</span></div>
-      <div class="co"><a href="https://500.co" target="_blank" rel="noopener">500 Startups</a> · Investments data team</div>
-      <ul>
-        <li><span><strong>Developed internal data tooling</strong> — no-SQL query tools that let the Data team pull investment data without writing SQL, plus serverless GCP pipelines that automated manual data work</span></li>
-        <li><span><strong>Proposed an ML approach</strong> for predicting investment outcomes — initiative beyond the intern scope</span></li>
-      </ul>
-      <div class="rstack"><span class="k">Stack</span><div class="legend grp"><span class="g"><span class="ch cbe">Python</span></span><span class="g"><span class="ch cinf">GCP serverless</span></span><span class="g"><span class="ch cml">Data pipelines</span><span class="ch cml">ML</span></span></div></div>
-    </div>
-  </section>
+    </section>
 
-  <!-- SKILLS -->
-  <section id="skills">
-    <div class="sh"><h2>Skills</h2><span class="ln"></span></div>
-    <div class="stack rv">
-      <div class="srow"><div class="lb"><i style="background:var(--be)"></i>Backend</div><div class="chips"><span class="ch cbe">Python Django</span><span class="ch cbe">Ruby on Rails</span><span class="ch cbe">PostgreSQL</span><span class="ch cbe">REST APIs</span></div></div>
-      <div class="srow"><div class="lb"><i style="background:var(--fe)"></i>Frontend</div><div class="chips"><span class="ch cfe">React</span><span class="ch cfe">TypeScript</span><span class="ch cfe">JavaScript</span></div></div>
-      <div class="srow"><div class="lb"><i style="background:var(--inf)"></i>Cloud</div><div class="chips"><span class="ch cinf">ECS Fargate</span><span class="ch cinf">RDS</span><span class="ch cinf">S3</span><span class="ch cinf">Lambda</span><span class="ch cinf">IAM</span><span class="ch cinf">Auto Scaling</span><span class="ch cinf">ALB</span><span class="ch cinf">CloudWatch</span><span class="ch cinf">GCP</span></div></div>
-      <div class="srow"><div class="lb"><i style="background:var(--ops)"></i>DevOps &amp; IaC</div><div class="chips"><span class="ch cops">Pulumi</span><span class="ch cops">Terraform</span><span class="ch cops">Docker</span><span class="ch cops">GitLab CI/CD</span><span class="ch cops">GitHub Actions</span><span class="ch cops">Playwright E2E</span><span class="ch cops">Pre-commit</span></div></div>
-      <div class="srow"><div class="lb"><i style="background:var(--ml)"></i>Data &amp; ML</div><div class="chips"><span class="ch cml">Modal</span><span class="ch cml">BentoML</span><span class="ch cml">ML model serving</span><span class="ch cml">Image processing (OpenCV)</span><span class="ch cml">Data pipelines</span></div></div>
-      <div class="srow"><div class="lb"><i style="background:var(--int)"></i>Practices</div><div class="chips"><span class="ch cint">System design</span><span class="ch cint">Microservices</span><span class="ch cint">Cloud migration</span><span class="ch cint">Partner integrations</span><span class="ch cint">API design</span><span class="ch cint">Security</span><span class="ch cint">Observability</span><span class="ch cint">Code review</span><span class="ch cint">AI-assisted development</span></div></div>
-    </div>
-  </section>
+    <!-- Skills -->
+    <section id="skills">
+      <p class="section-title">Skills</p>
+      <div class="skills-list">
+        <div class="skill-row"><span class="skill-label">Backend</span><span class="skill-val">Python Django, Ruby on Rails, PostgreSQL, REST APIs</span></div>
+        <div class="skill-row"><span class="skill-label">Frontend</span><span class="skill-val">React, TypeScript, JavaScript</span></div>
+        <div class="skill-row"><span class="skill-label">Cloud</span><span class="skill-val">AWS (ECS Fargate, RDS, S3, Lambda, IAM, Auto Scaling, ALB, CloudWatch), GCP</span></div>
+        <div class="skill-row"><span class="skill-label">DevOps &amp; IaC</span><span class="skill-val">Pulumi, Terraform, Docker, GitLab CI/CD, GitHub Actions, Playwright E2E, Pre-commit</span></div>
+        <div class="skill-row"><span class="skill-label">Data &amp; ML</span><span class="skill-val">Modal, BentoML, ML model serving, Image processing (OpenCV), Data pipelines</span></div>
+        <div class="skill-row"><span class="skill-label">Practices</span><span class="skill-val">System design, Microservices, Cloud migration, Third-party &amp; partner integrations, API design, Security, Observability (Sentry, CloudWatch, PostHog), Code review, AI-assisted development (Claude)</span></div>
+      </div>
+    </section>
 
-  <!-- EDUCATION -->
-  <section id="education">
-    <div class="sh"><h2>Education</h2><span class="ln"></span></div>
-    <div class="g2">
-      <div class="card rv"><div class="top"><h4>Bachelor of Computer Science (Data Science)</h4><span class="yr">2019 — 2021</span></div><div class="sc">Monash University Malaysia</div><p class="ds">WAM 82 · CGPA 3.9</p></div>
-      <div class="card rv"><div class="top"><h4>Cambridge A-Levels</h4><span class="yr">2017 — 2018</span></div><div class="sc">Methodist College Kuala Lumpur</div></div>
-      <div class="card rv"><div class="top"><h4>Full-Stack Web Development (Certified)</h4><span class="yr">2017</span></div><div class="sc">Next Academy Kuala Lumpur</div><p class="ds">Intensive full-stack bootcamp — hands-on shipping web apps end to end.</p></div>
-      <div class="card rv"><div class="top"><h4>Malaysian Certificate of Education (SPM)</h4><span class="yr">2012 — 2016</span></div><div class="sc">Methodist Boys' School Kuala Lumpur</div></div>
-    </div>
-  </section>
+    <!-- Education -->
+    <section id="education">
+      <p class="section-title">Education</p>
 
-  <!-- LEADERSHIP -->
-  <section id="leadership">
-    <div class="sh"><h2>Leadership &amp; Achievements</h2><span class="ln"></span></div>
-    <div class="g2">
-      <div class="card rv"><div class="top"><h4>Tech Lead</h4><span class="yr">2019 — 2021</span></div><div class="sc">Google Developer Student Club, Monash</div><p class="ds">Led the web-development track as a pioneer member; ran Google Cloud Study Jams as a Quest Facilitator.</p></div>
-      <div class="card rv"><div class="top"><h4>President</h4><span class="yr">2014 — 2016</span></div><div class="sc">MBSSKL Scrabble Club</div><p class="ds">Founded the club (President 2016, VP 2015); represented <strong>Malaysia at the WESPA World Youth Scrabble Championship</strong> (Perth) and organized the 1st MBSSKL Scrabble Open.</p></div>
-      <div class="card rv"><div class="top"><h4>Microsoft Coding Program</h4><span class="yr">2012 — 2014</span></div><div class="sc">MBSSKL Leaderonomics Club</div><p class="ds">Built a website that was presented to <strong>U.S. President Barack Obama</strong> at the opening of the Malaysian Global Innovation &amp; Creativity Centre (MaGIC), 2014.</p></div>
-      <div class="card rv"><div class="top"><h4>Concert Band</h4><span class="yr">2012 — 2016</span></div><div class="sc">1st Kuala Lumpur Boys' Brigade Company</div><p class="ds">National Concert Band Champion (21st BB Pesta, 2014) and Gold Medalist (BB Concert Band Festival, 2013).</p></div>
-    </div>
-  </section>
+      <div class="edu-item">
+        <div class="edu-header">
+          <h3>Bachelor of Computer Science (Data Science)</h3>
+          <span class="role-dates">2019 &ndash; 2021</span>
+        </div>
+        <p class="school">Monash University Malaysia</p>
+        <p class="detail">WAM 82 · CGPA 3.9</p>
+      </div>
 
-  <footer><span>Justin Khor &copy; <span id="yr">2027</span></span><span>Kuala Lumpur, Malaysia</span></footer>
-</main>
+      <div class="edu-item">
+        <div class="edu-header">
+          <h3>Cambridge A-Levels</h3>
+          <span class="role-dates">2017 &ndash; 2018</span>
+        </div>
+        <p class="school">Methodist College Kuala Lumpur</p>
+      </div>
 
-<script>
-document.getElementById('yr').textContent=Math.max(2027,new Date().getFullYear());
-const nav=document.getElementById('nav');
-addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>8),{passive:true});
-const links=[...document.querySelectorAll('#pill a')];
-const secs=links.map(a=>document.querySelector(a.dataset.go));
-function mark(id){links.forEach(a=>a.classList.toggle('on',a.dataset.go==='#'+id))}
-function go(sel){document.querySelector(sel)?.scrollIntoView({behavior:'smooth'})}
-document.querySelectorAll('a[data-go]').forEach(a=>{a.addEventListener('click',e=>{e.preventDefault();go(a.dataset.go)});
-  a.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go(a.dataset.go)}})});
-function spyNow(){const line=innerHeight*.4;let cur='';secs.forEach(x=>{if(x&&x.getBoundingClientRect().top<=line)cur=x.id});
-  if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)cur=secs[secs.length-1].id;mark(scrollY<200?'':cur)}
-addEventListener('scroll',spyNow,{passive:true});addEventListener('resize',spyNow);spyNow();
-const rv=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rv.unobserve(e.target)}})},{threshold:.12});
-document.querySelectorAll('.rv').forEach(el=>rv.observe(el));
-</script>
-</body>
+      <div class="edu-item">
+        <div class="edu-header">
+          <h3>Full-Stack Web Development (Certified)</h3>
+          <span class="role-dates">2017</span>
+        </div>
+        <p class="school">Next Academy Kuala Lumpur</p>
+        <p class="detail">Intensive full-stack bootcamp — hands-on shipping web apps end to end.</p>
+      </div>
+
+      <div class="edu-item">
+        <div class="edu-header">
+          <h3>Malaysian Certificate of Education (SPM)</h3>
+          <span class="role-dates">2012 &ndash; 2016</span>
+        </div>
+        <p class="school">Methodist Boys' School Kuala Lumpur</p>
+      </div>
+    </section>
+
+    <!-- Leadership & Activities -->
+    <section id="leadership">
+      <p class="section-title">Leadership &amp; Achievements</p>
+
+      <div class="role">
+        <div class="role-header">
+          <span class="role-title">Tech Lead — Google Developer Student Club, Monash</span>
+          <span class="role-dates">2019 &ndash; 2021</span>
+        </div>
+        <p class="ach">Led the web-development track as a pioneer member; ran Google Cloud Study Jams as a Quest Facilitator.</p>
+      </div>
+
+      <div class="role">
+        <div class="role-header">
+          <span class="role-title">President — MBSSKL Scrabble Club</span>
+          <span class="role-dates">2014 &ndash; 2016</span>
+        </div>
+        <p class="ach">Founded the club (President 2016, VP 2015); represented <strong>Malaysia at the WESPA World Youth Scrabble Championship</strong> (Perth) and organized the 1st MBSSKL Scrabble Open.</p>
+      </div>
+
+      <div class="role">
+        <div class="role-header">
+          <span class="role-title">Microsoft Coding Program — MBSSKL Leaderonomics Club</span>
+          <span class="role-dates">2012 &ndash; 2014</span>
+        </div>
+        <p class="ach">Built a website that was presented to <strong>U.S. President Barack Obama</strong> at the opening of the Malaysian Global Innovation &amp; Creativity Centre (MaGIC), 2014.</p>
+      </div>
+
+      <div class="role">
+        <div class="role-header">
+          <span class="role-title">Concert Band — 1st Kuala Lumpur Boys' Brigade Company</span>
+          <span class="role-dates">2012 &ndash; 2016</span>
+        </div>
+        <p class="ach">National Concert Band Champion (21st BB Pesta, 2014) and Gold Medalist (BB Concert Band Festival, 2013).</p>
+      </div>
+    </section>
+
+    <footer>
+      Justin Khor &copy; <script>document.write(Math.max(2027,new Date().getFullYear()))</script>
+    </footer>
+  </body>
 </html>
