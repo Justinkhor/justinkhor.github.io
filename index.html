@@ -110,7 +110,7 @@ h1 .nb{white-space:nowrap;display:inline-block}
 
 
 /* draw my life card */
-.dml{border:1px solid #1d1d1f;border-radius:18px;background:#0a0a0a;padding:16px 20px 14px;box-shadow:0 30px 80px -40px rgba(63,208,196,.18);transition:border-color .3s,box-shadow .3s}
+.dml{touch-action:manipulation;border:1px solid #1d1d1f;border-radius:18px;background:#0a0a0a;padding:16px 20px 14px;box-shadow:0 30px 80px -40px rgba(63,208,196,.18);transition:border-color .3s,box-shadow .3s}
 .dml:hover,.dml.lit{border-color:rgba(63,208,196,.22);box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 40px 100px -45px rgba(63,208,196,.4),0 20px 40px -30px rgba(0,0,0,.9)}
 .dml-top{display:flex;justify-content:space-between;font-size:11px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#5d636a}
 .dml-top span:last-child{display:flex;gap:10px;align-items:center;letter-spacing:.5px;color:#7a8088}
@@ -194,7 +194,7 @@ section>:last-child,section>:last-child>:last-child{margin-bottom:0}
 .rstack .k{font-size:11px;font-weight:700;letter-spacing:1.2px;color:var(--muted);text-transform:uppercase;padding-top:4px;flex:none;width:44px}
 .dml-top,.sh h2,.wt .no,.rh .dt,.rstack .k{font-family:'Plus Jakarta Sans',sans-serif}
 .rstack .legend{margin-top:0}
-.legend.grp{gap:10px 16px}
+.legend.grp{gap:6px}
 .legend.grp .g{display:flex;flex-wrap:wrap;gap:6px}
 
 /* stack */
@@ -252,22 +252,20 @@ footer{padding:40px 0 50px;color:var(--muted);font-size:13px;display:flex;justif
   .work{margin-bottom:56px}
   .work,.work.flip{gap:24px}
   .wt h3{margin:10px 0 12px}
-  /* diagrams: keep readable, swipe sideways inside the window */
-  .dgs{overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-  .dgs::-webkit-scrollbar{display:none}
-  .dgs svg{width:600px;max-width:none}
-  .film.sx .wbar:after{content:"";position:absolute;right:12px;width:16px;height:16px;opacity:.55;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238b9097' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 7l-5 5 5 5M16 7l5 5-5 5M3 12h18'/%3E%3C/svg%3E") center/contain no-repeat}
-  .film:after{content:"";position:absolute;right:0;top:35px;bottom:0;width:44px;background:linear-gradient(90deg,rgba(10,10,11,0),#0a0a0b);pointer-events:none;opacity:0;transition:opacity .3s}
-  .film.sx:after{opacity:1}.film.sx.end:after{opacity:0}
   .wbar{height:35px;justify-content:flex-start;padding-left:62px}
   .wd{gap:5px}.wd i{width:8px;height:8px}
-  .wt1{font-size:11.5px;max-width:calc(100% - 26px)}
+  .wt1{font-size:11.5px;max-width:100%}
   .role{padding:20px 18px}
   .role li{font-size:14px}
   .rstack{flex-direction:column;gap:10px}
   .rstack .k{width:auto;padding-top:0}
   .card{padding:18px}
   .srow{padding:16px 18px}
+}
+@media (max-width:420px){
+  .soc{gap:0}.soc a{width:28px}
+  .brand{gap:9px}
+  .brand .nm small{white-space:nowrap}
 }
 @media (prefers-reduced-motion:reduce){
   .dg .flow,.tag i,.ph .st i{animation:none}
@@ -626,7 +624,7 @@ footer{padding:40px 0 50px;color:var(--muted);font-size:13px;display:flex;justif
 
     <div class="role rv">
       <div class="rh"><h4>Lead Software Engineer</h4><span class="dt">Dec 2024 — Present</span></div>
-      <div class="co"><a href="https://adra.ai" target="_blank" rel="noopener">Adravision</a> · AI dental diagnostics · 100 clinics · ~3,000 X-rays a day</div>
+      <div class="co"><a href="https://adra.ai" target="_blank" rel="noopener">Adravision</a> · Full-Stack &amp; DevOps</div>
       <ul>
         <li><span><strong>Sole engineer</strong> owning and operating the full stack — React frontends, Django/PostgreSQL backend and AWS (Pulumi IaC) — keeping a platform of 100 clinics and 500 users daily, processing ~3,000 X-rays a day</span></li>
         <li><span><strong>AI-augmented engineering</strong> — use Claude and LLM coding tools day-to-day to ship faster and harden security (AI-assisted code and security review), keeping a one-person team at a larger team&rsquo;s output</span></li>
@@ -642,7 +640,7 @@ footer{padding:40px 0 50px;color:var(--muted);font-size:13px;display:flex;justif
 
     <div class="role rv">
       <div class="rh"><h4>Founding Software Engineer</h4><span class="dt">Dec 2021 — Dec 2024</span></div>
-      <div class="co"><a href="https://adra.ai" target="_blank" rel="noopener">Adravision</a> · Employee #2, joined at seed stage</div>
+      <div class="co"><a href="https://adra.ai" target="_blank" rel="noopener">Adravision</a> · Employee #2</div>
       <ul>
         <li><span><strong>Architected and built the entire backend from zero</strong> — delivered the Django services and PostgreSQL data layer the product runs on, taking the company from no platform to serving its first clinics</span></li>
         <li><span><strong>Designed the multi-tenant clinical data model</strong> — the schema for patients, radiographs, diagnoses and treatment plans, with the tenant isolation the whole platform still runs on</span></li>
@@ -660,7 +658,7 @@ footer{padding:40px 0 50px;color:var(--muted);font-size:13px;display:flex;justif
         <li><span><strong>Developed internal data tooling</strong> — no-SQL query tools that let the Data team pull investment data without writing SQL, plus serverless GCP pipelines that automated manual data work</span></li>
         <li><span><strong>Proposed an ML approach</strong> for predicting investment outcomes — initiative beyond the intern scope</span></li>
       </ul>
-      <div class="rstack"><span class="k">Stack</span><div class="legend grp"><span class="g"><span class="ch cbe">Python</span></span><span class="g"><span class="ch cinf">GCP serverless</span></span><span class="g"><span class="ch cml">Data pipelines</span><span class="ch cml">ML</span></span></div></div>
+      <div class="rstack"><span class="k">Stack</span><div class="legend grp"><span class="g"><span class="ch cbe">Python</span></span><span class="g"><span class="ch cinf">GCP</span></span><span class="g"><span class="ch cml">Data pipelines</span><span class="ch cml">ML</span></span></div></div>
     </div>
   </section>
 
@@ -670,7 +668,7 @@ footer{padding:40px 0 50px;color:var(--muted);font-size:13px;display:flex;justif
     <div class="stack rv">
       <div class="srow"><div class="lb"><i style="background:var(--be)"></i>Backend</div><div class="chips"><span class="ch cbe">Python Django</span><span class="ch cbe">Ruby on Rails</span><span class="ch cbe">PostgreSQL</span><span class="ch cbe">REST APIs</span></div></div>
       <div class="srow"><div class="lb"><i style="background:var(--fe)"></i>Frontend</div><div class="chips"><span class="ch cfe">React</span><span class="ch cfe">TypeScript</span><span class="ch cfe">JavaScript</span></div></div>
-      <div class="srow"><div class="lb"><i style="background:var(--inf)"></i>Cloud</div><div class="chips"><span class="ch cinf">ECS Fargate</span><span class="ch cinf">RDS</span><span class="ch cinf">S3</span><span class="ch cinf">Lambda</span><span class="ch cinf">IAM</span><span class="ch cinf">Auto Scaling</span><span class="ch cinf">ALB</span><span class="ch cinf">CloudWatch</span><span class="ch cinf">GCP</span></div></div>
+      <div class="srow"><div class="lb"><i style="background:var(--inf)"></i>Cloud</div><div class="chips"><span class="ch cinf">AWS</span><span class="ch cinf">ECS Fargate</span><span class="ch cinf">RDS</span><span class="ch cinf">S3</span><span class="ch cinf">Lambda</span><span class="ch cinf">IAM</span><span class="ch cinf">Auto Scaling</span><span class="ch cinf">ALB</span><span class="ch cinf">CloudWatch</span><span class="ch cinf">GCP</span></div></div>
       <div class="srow"><div class="lb"><i style="background:var(--ops)"></i>DevOps &amp; IaC</div><div class="chips"><span class="ch cops">Pulumi</span><span class="ch cops">Terraform</span><span class="ch cops">Docker</span><span class="ch cops">GitLab CI/CD</span><span class="ch cops">GitHub Actions</span><span class="ch cops">Playwright E2E</span><span class="ch cops">Pre-commit</span></div></div>
       <div class="srow"><div class="lb"><i style="background:var(--ml)"></i>Data &amp; ML</div><div class="chips"><span class="ch cml">Modal</span><span class="ch cml">BentoML</span><span class="ch cml">ML model serving</span><span class="ch cml">Image processing (OpenCV)</span><span class="ch cml">Data pipelines</span></div></div>
       <div class="srow"><div class="lb"><i style="background:var(--int)"></i>Practices</div><div class="chips"><span class="ch cint">System design</span><span class="ch cint">Microservices</span><span class="ch cint">Cloud migration</span><span class="ch cint">Partner integrations</span><span class="ch cint">API design</span><span class="ch cint">Security</span><span class="ch cint">Observability</span><span class="ch cint">Code review</span><span class="ch cint">AI-assisted development</span></div></div>
@@ -757,11 +755,8 @@ document.querySelectorAll('.dg').forEach(svg=>{
 });
 const playIO=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const f=e.target;playIO.unobserve(f);
   f.querySelector('.dg')?.classList.add('play');
-  const sc=f.querySelector('.dgs');if(!RM&&sc&&sc.scrollWidth>sc.clientWidth+4)setTimeout(()=>{sc.scrollTo({left:90,behavior:'smooth'});setTimeout(()=>sc.scrollTo({left:0,behavior:'smooth'}),700)},1100)
 }),{threshold:.45});
-document.querySelectorAll('.film').forEach(f=>{playIO.observe(f);const sc=f.querySelector('.dgs');if(!sc)return;
-  const upd=()=>{f.classList.toggle('sx',sc.scrollWidth>sc.clientWidth+4);f.classList.toggle('end',sc.scrollLeft+sc.clientWidth>=sc.scrollWidth-4)};
-  sc.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd()});
+document.querySelectorAll('.film').forEach(f=>playIO.observe(f));
 // reduced motion: freeze SVG animations
 if(matchMedia('(prefers-reduced-motion: reduce)').matches){document.querySelectorAll('svg').forEach(s=>s.pauseAnimations&&s.pauseAnimations())}
 // draw my life
@@ -774,6 +769,11 @@ if(matchMedia('(prefers-reduced-motion: reduce)').matches){document.querySelecto
   scenes.forEach(sc=>{const els=[...sc.querySelectorAll('.d,.t')];const step=Math.min(.12,1.7/els.length);
     els.forEach((el,i)=>{if(el.classList.contains('d'))el.setAttribute('pathLength','1');el.style.setProperty('--dl',(i*step).toFixed(2)+'s')})});
   if(reduce)root.querySelectorAll('.d,.t').forEach(e=>{e.style.animation='none';e.style.strokeDashoffset=0;e.style.opacity=1});
+  function fitCap(){const m=cap.cloneNode(false);m.removeAttribute('id');m.removeAttribute('aria-live');
+    m.style.cssText='position:absolute;visibility:hidden;pointer-events:none;min-height:0;width:'+cap.clientWidth+'px';
+    cap.parentNode.appendChild(m);let h=0;CAPS.forEach(t=>{m.textContent=t;h=Math.max(h,m.offsetHeight)});m.remove();
+    cap.style.minHeight=h+'px'}
+  fitCap();addEventListener('resize',fitCap);document.fonts&&document.fonts.ready.then(fitCap);
   let i=0,timer=null,paused=false,hover=false;
   function show(n){i=(n+scenes.length)%scenes.length;
     scenes.forEach(sc=>sc.classList.remove('on'));void root.offsetWidth;scenes[i].classList.add('on');
