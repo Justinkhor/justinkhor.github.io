@@ -312,27 +312,15 @@ footer {
 
 /* Responsive */
 @media (max-width: 640px) {
-  nav .nav-inner {
-    flex-wrap: wrap;
-    height: auto;
-    padding: 0.75rem 0;
-    gap: 0.5rem;
+  nav {
+    padding: 0 1.25rem;
   }
 
-  nav ul {
-    gap: 0.75rem;
-    order: 3;
-    width: 100%;
-    justify-content: center;
-  }
-
-  nav ul a {
-    font-size: 0.7rem;
-  }
-
+  nav ul,
   .nav-socials {
-    gap: 0.75rem;
+    display: none;
   }
+
 
   .role-header {
     flex-direction: column;
@@ -359,4 +347,51 @@ footer {
   section:first-of-type {
     padding-top: 6rem;
   }
+}
+
+/* Phone menu */
+.mbtn {
+  display: none;
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  border-radius: 9px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.mbtn path { transition: transform 0.2s ease, opacity 0.15s; transform-box: view-box; transform-origin: 12px 12px; }
+.mbtn.x .m1 { transform: rotate(45deg) translateY(5px); }
+.mbtn.x .m2 { opacity: 0; }
+.mbtn.x .m3 { transform: rotate(-45deg) translateY(-5px); }
+.mpanel {
+  position: fixed;
+  top: 68px;
+  right: 12px;
+  width: min(340px, calc(100vw - 24px));
+  z-index: 110;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 8px;
+  box-shadow: 0 30px 70px -20px rgba(0, 0, 0, 0.9);
+  opacity: 0;
+  transform: translateY(-6px);
+  pointer-events: none;
+  transition: opacity 0.18s, transform 0.18s;
+}
+.mpanel.open { opacity: 1; transform: none; pointer-events: auto; }
+.mlinks { display: flex; flex-direction: column; }
+.mlinks a { padding: 13px 14px; border-radius: 10px; font-size: 15px; font-weight: 600; color: var(--text); }
+.mlinks a:active { background: rgba(63, 208, 196, 0.1); color: var(--accent); }
+.msoc { display: flex; gap: 4px; margin-top: 6px; padding: 8px 4px 2px; border-top: 1px solid var(--border); }
+.msoc a { width: 44px; height: 44px; border-radius: 10px; display: flex; align-items: center; justify-content: center; color: var(--text-muted); }
+.msoc a:active { color: var(--accent); background: rgba(63, 208, 196, 0.1); }
+
+@media (max-width: 640px) {
+  .mbtn { display: flex; }
 }
